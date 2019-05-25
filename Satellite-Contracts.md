@@ -1,0 +1,187 @@
+This document is a design proposal; the contracts described here are not yet available in game, and, for the most part, cannot even be written in the existing state of the relevant mods.
+
+#### Rationale
+
+The overall goal is to leave mission design (orbit choice, constellation design) to the player, instead of forcing a particular solution (such as a specific orbit specified by the contract).
+
+# Orbits and missions
+
+In this section, we propose some contracts mirroring real-life mission objectives, highlighting relevant mission constraints and providing examples of the ways in which the objectives have been met in various missions.
+
+Where a particular approach requires 𝑛-body or extended-body gravitation, we make a note of this; however, there are always alternative approaches, so that none of these contracts are Principia-specific.
+
+We group the missions in three main categories:
+- space observatories;
+- Earth observation;
+- infrastructure.
+
+A fourth section contains miscellaneous missions that did not really fit into that classification.
+
+## Space observatories
+
+### Solar observation
+
+The primary constraint for a solar observatory is, obviously, that the spacecraft have a direct line of sight to the Sun.
+
+A spacecraft which spends a significant amount of time in the dark can perform solar observation (e.g., the [SOLAR](https://en.wikipedia.org/wiki/SOLAR_(ISS)) experiment on the ISS), but this is less efficient.
+Note however that even some dedicated solar observatories (especially older ones) have used such orbits: [OSO](https://en.wikipedia.org/wiki/Orbiting_Solar_Observatory)-1 through -8 were in low-Earth orbits inclined 33°, [SOLRAD](https://en.wikipedia.org/wiki/SOLRAD)-8 through -10 were inclined between 50° and 60° (Capderou 2012).
+
+Further, solar observatories can also have a space weather monitoring mission: the goal is then that the Sun be observed *at all times*, or at least most of the time.
+
+For better monitoring, it may be required that the Sun be observed *from multiple angles* at all times.
+
+the [STEREO-A and STEREO-B spacecraft](https://en.wikipedia.org/wiki/STEREO) achieve that by being on heliocentric orbits below and above the Earth respectively. Combined with L<sub>1</sub> or Earth orbit satellites, they can sometimes achieve [a nearly complete view of the Sun](https://upload.wikimedia.org/wikipedia/commons/b/b6/STEREO_EUV_Feb10_rotating.gif).
+
+One constraint can be continuity with previous missions.
+
+To quote the [PROBA2/SWAP & LYRA Science Management Plan](http://www.issibern.ch/teams/SCSL/Documentation/SMP.html):
+> Continuity. The EUV corona has been continuously imaged by EIT onboard SOHO since the beginning of the present solar cycle. SDO will be launched at the beginning of the next solar cycle. The risk is non-negligible that the SOHO or EIT operations fail before the launch of SDO. Without a temporal overlap between the two EUV imaging missions it will be hard to compare two solar cycles. This is the same problem as the measurement of the Solar Constant over several solar cycles. PROBA2/SWAP will provide an extra chance for continuously overlapping EUV observations from SOHO to SDO.
+
+Many orbits are used for dedicated solar observatories.
+
+Some orbit choices minimize or eliminate eclipse.
+- Sun-synchronous crepuscular orbit; requires the least Δv, but, because of the axial tilt of the Earth, the spacecraft will still experience (short, up to 20 min per revolution) eclipse near the solstices. *Requires extended-body gravity.*
+
+  Examples:
+  - [TRACE](https://en.wikipedia.org/wiki/TRACE);
+  - [ACRIMSAT](https://en.wikipedia.org/wiki/ACRIMSAT);
+  - [IRIS](https://en.wikipedia.org/wiki/Interface_Region_Imaging_Spectrograph);
+  - [ひので](https://en.wikipedia.org/wiki/Hinode_(satellite));
+  - [Picard](https://en.wikipedia.org/wiki/Picard_(satellite));
+  - [PROBA-2](https://en.wikipedia.org/wiki/PROBA-2);
+- Earth-Sun L<sub>1</sub>; no eclipse, requires less Δv than going to a heliocentric orbit; however at this distance, the DSN is required for the downlink. *Requires* 𝑛-*body gravity.*
+  
+  Examples:
+  - [SOHO](https://en.wikipedia.org/wiki/Solar_and_Heliospheric_Observatory);
+  - [ACE](https://en.wikipedia.org/wiki/Advanced_Composition_Explorer);
+  - [DSCOVR](https://en.wikipedia.org/wiki/Deep_Space_Climate_Observatory) (also does Earth observation);
+  - [Wind](https://en.wikipedia.org/wiki/Wind_(spacecraft));
+  - [Aditya](https://en.wikipedia.org/wiki/Aditya-L1) (planned).
+
+- Heliocentric orbit; requires lots of Δv, can observe the sun from places other than Earth. The main example is [STEREO](https://en.wikipedia.org/wiki/STEREO).
+  Note that probes such as [Helios](https://en.wikipedia.org/wiki/Helios_(spacecraft)), [Ulysses](https://en.wikipedia.org/wiki/Ulysses_(spacecraft)), or [Parker Solar Probe](https://en.wikipedia.org/wiki/Parker_Solar_Probe) are in heliocentric orbits, but are designed for altitude (and, for Ulysses, latitude coverage) constraints that are more akin to planetary science missions than to sustained solar observation missions.
+
+- Inclined geosynchronous orbit; eclipse season (up to 72 min per revolution) twice a year. Example: [SDO](https://en.wikipedia.org/wiki/Solar_Dynamics_Observatory).
+
+Other solar observatories are in miscellaneous low-Earth orbits that do not seek to minimize eclipse. Examples:
+- [OSO](https://en.wikipedia.org/wiki/Orbiting_Solar_Observatory) missions, inclined 33°;
+- [SOLRAD](https://en.wikipedia.org/wiki/SOLRAD), inclined between 50° and 60°;
+- [Коронас-Фотон](https://en.wikipedia.org/wiki/Koronas-Foton), inclined 82°;
+- [ようこう](https://en.wikipedia.org/wiki/Yohkoh), inclined 31°;
+- [SORCE](https://en.wikipedia.org/wiki/Solar_Radiation_and_Climate_Experiment), inclined 40°.
+
+#### Example contracts:
+
+All these contracts should be renewable, with better rewards for renewal, to encourage continuity.
+
+> The Sun must be observed with an X-ray photometer for a total of six months over one year.
+
+> The Sun must be observed with an extreme ultraviolet telescope 95 % of the time over one year.
+
+> The Sun must be observed with an ultraviolet spectrometer 100 % of the time over one year.
+
+> 70 % of the surface of the Sun must be observed with a white-light coronagraph 95 % of the time over one year.
+
+
+
+### Solar system observation
+
+### Deep sky observation
+
+#### Survey telescopes
+The most important features of a survey telescope are field of view and exposure duration. Orbits are chosen based off of a balance of availability of portions of the sky and ease of bringing data back down.
+
+#### Special considerations for infrared astronomy
+Compared with optical telescopes, the primary problem is cooling. Aside perhaps from [Hubble](https://en.wikipedia.org/wiki/Hubble_Space_Telescope) (which only goes out to 1.6 μm, and only gained that ability after the second servicing mission) and early iterations of [SIRTF](https://en.wikipedia.org/wiki/Spitzer_Space_Telescope) (which would have been brought back to earth for maintenance and refilling coolant every few weeks), infrared instruments make extensive use of passive cooling, and are exclusively placed in orbits to mitigate heating from the Earth and Sun. Several orbits are used to this end.
+
+- Sun-Synchronous orbit; Requires the least ΔV, and keeps the sun in a consistent location (if somewhat away from the earth). *Requires extended-body gravity.*
+  Examples:
+  - [IRAS](https://en.wikipedia.org/wiki/IRAS);
+  - [COBE](https://en.wikipedia.org/wiki/Cosmic_Background_Explorer);
+  - [明かり](https://en.wikipedia.org/wiki/Akari_(satellite));
+  - [WISE](https://en.wikipedia.org/wiki/Wide-field_Infrared_Survey_Explorer);
+- Earth-Sun L<sub>2</sub>; Keeps the Earth and Sun (and Moon!) all in one direction, so that they can be easily blocked with a sunshield. Earth is also always in the same direction, making pointing and antenna design easier. The greater distance requires using the DSN for downlink. *Requires 𝑛-body gravity.*
+
+  Examples:
+  - [Herschel](https://en.wikipedia.org/wiki/Herschel_Space_Observatory);
+  - [JWST](https://en.wikipedia.org/wiki/James_Webb_Space_Telescope);
+- Earth-Trailing orbit; At sufficiently large distances from Earth, it can be ignored as a thermal source, so the spacecraft merely has to deal with the Sun. Requires less station-keeping than a Lagrange point and less ΔV than HEO, but requires using the DSN, and regularly repointing the spacecraft to downlink. Long duration missions present problems of increasing distances (reduced data rates in real life, probably just DSN upgrades here), and increasingly unfavorable pointings. (Sun angle presents both heating and power issues in the case of Spitzer's Beyond Phase)
+
+  Examples:
+  - [Spitzer](https://en.wikipedia.org/wiki/Spitzer_Space_Telescope);
+
+TODO: discuss misc orbits (ISO's highly eccentric 24 hour orbit, [the high earth orbit planned at one point for Spitzer](https://appel.nasa.gov/2006/10/01/finding-a-way-the-spitzer-space-telescope-story/)), better research sun-synchronous ones. (These seem to also be crepuscular?), radiation effects on sensors (both IR and X-ray sats have periods of uselessness from passing through the van Allen belts)
+
+## Earth observation
+
+### General considerations
+
+Many kinds of instruments are involved in Earth observation, and some of the constraints that affect the choice of orbit come from intrinsic properties of the instruments.
+
+#### Altitude
+
+High resolution imaging, as well as most non-imaging Earth observation instruments (radars, scatterometers, lidars, etc.) require that the satellite be at LEO altitudes; while some sets of constraints (especially in meteorology) are better satisfied by GEO, most solutions are LEO.
+
+#### Power
+
+Some instruments are power-hungry (radars, [scatterometers](https://en.wikipedia.org/wiki/Scatterometer)), and require that eclipse (where the solar panels cannot provide power) be rare and brief.  For low orbits, this favours a crepuscular sun-synchronous orbit.
+
+#### Instrument swath
+
+Together with considerations of cycle and sub-cycle length, this is one of the main constraints on phasing: one generally requires that most of the Earth be observed at regular interval, so that the interval between neighbouring ground tracks should be less than the swath.
+
+#### Altimetric oceanography
+
+For some satellites, the orbit should *not* be sun-synchronous: in particular oceanographic satellites that perform altimetry, such as TOPEX/Poséidon, Jason-1 and -2, or SWOT (planned), need to observe the oceans under varied solar angles so as not to be biased by tides.
+
+#### Illumination of the observed area
+
+This is one of the main reason for non-crepuscular sun-synchronous orbits: imaging requires sunlight at a reasonably high angle (minimal solar elevations considered usable range from 10° to 30° depending on the application).
+
+At latitudes far from the equator, there is a narrower window of mean solar time around noon that is suitable to observation, so the satellite should pass there at local noon to observe these latitudes.
+
+When the observation targets are in the northern hemisphere, this favours either of two choices for the (local) mean solar time of the ascending node—see figure:
+- around 22:30, with a descending node around 10:30, going *down* the northern latitudes between 11:30 and 10:30, with good *morning* illuminations towards the *descending* node;
+- around 13:30, with a descending node around 01:30, going *up* the northern latitudes between 13:30 and 12:30, with good *afternoon* illuminations towards the *ascending* node.
+
+These have sunlit imaging passes crossing the equator either side of noon, and closer to noon in the north.
+
+![](https://i.imgur.com/e3FsydK.png)
+
+The morning option (ascending node around 22:30) is the one most often chosen, to avoid afternoon clouds.
+
+Note that solar elevation not only depends on latitude and mean solar time, but also varies with the seasons; observation is possible at higher latitudes during northern summer (but images will be more affected by glint; see the next section).
+
+![](https://i.imgur.com/T3L1cTp.png)
+
+#### Sun glint
+
+### Monitoring
+
+#### Meteorology
+
+### Targeted observation
+
+### Applicability to planetary science
+
+## Infrastructure
+
+### Navigation satellite systems
+
+https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation)
+
+### Telecommunications
+
+## Miscellaneous
+
+### Microgravity
+
+### Gravitational wave observatories (?)
+
+### Satellite geodesy (?)
+
+# Implementation
+
+TODO(egg): this section should list the features that are needed in the relevant mods in order to make it possible to express the contracts from the preceding section.
+
+TODO(egg): The proper orientation of radiation belts in the presence of Principia (tldr: base it off of the scaledBody).
