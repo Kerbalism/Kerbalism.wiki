@@ -154,6 +154,20 @@ Note that solar elevation not only depends on latitude and mean solar time, but 
 
 ![](https://i.imgur.com/T3L1cTp.png)
 
+#### Night-time imaging
+
+Some (but not all) instruments can be used for imaging at night as well as in sunlight.
+
+Thermal infrared on MODIS or the day/night panchromatic band on VIIRS are examples.
+
+Note that night-time imaging is also subject to nontrivial solar elevation constraints; it is not enough for the sun to be below the horizon, twilight has to be over, which means that there is a (negative) maximum solar elevation. See the figure below for the civil (-6°), nautical (-12°) and astronomical (-18°) twilights along the orbit of EROS B on the equinoxes and solstices.
+
+![](https://i.imgur.com/uww5g7k.png)
+
+Night-time imagery from EROS B is commercially available. [This chart](https://apollomapping.com/wp-content/user_uploads/2012/10/EROSB_nighttime_imaging_periods.pdf) lists the availability of this product by latitude over the year; comparing the solstices with the figure above hints to a maximum solar elevation of about -18°.
+
+Night-time imaging should probably be considered a separate experiment from the KSP point of view: even if done in the same band, the products of nighttime observation generally have distinct uses, and are not substitutes for daytime imaging; daytime imaging has broader uses, and should probably be worth more in contracts and science all other things being equal.
+
 #### Sun glint
 
 ### Monitoring
