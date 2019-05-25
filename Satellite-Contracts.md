@@ -164,7 +164,7 @@ Note that night-time imaging is also subject to nontrivial solar elevation const
 
 ![](https://i.imgur.com/uww5g7k.png)
 
-Night-time imagery from EROS B is commercially available. [This chart](https://apollomapping.com/wp-content/user_uploads/2012/10/EROSB_nighttime_imaging_periods.pdf) lists the availability of this product by latitude over the year; comparing the solstices with the figure above hints to a maximum solar elevation of about -18°.
+Night-time imagery from EROS B is commercially available. [This chart](https://apollomapping.com/wp-content/user_uploads/2012/10/EROSB_nighttime_imaging_periods.pdf) lists the availability of this product by latitude over the year; comparing the solstices with the figure above hints to a maximum solar elevation of about -15°.
 
 Night-time imaging should probably be considered a separate experiment from the KSP point of view: even if done in the same band, the products of nighttime observation generally have distinct uses, and are not substitutes for daytime imaging; daytime imaging has broader uses, and should probably be worth more in contracts and science all other things being equal.
 
