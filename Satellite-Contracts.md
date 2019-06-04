@@ -182,6 +182,10 @@ Night-time imaging should probably be considered a separate experiment from the 
 
 ### Navigation satellite systems
 
+#### Exotic systems (TRANSIT, 北斗一号)
+
+#### Systems based on timing and ranging
+
 https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation)
 
 ### Telecommunications
