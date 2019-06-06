@@ -6,7 +6,7 @@ Kerbalism 3.0 introduces new game mechanics to Kerbal Space Program that will ch
 
 As in real life, science doesn't come for free. Experiments use time, potentially a lot of time. They generate data that needs to be stored and transmitted, usually a lot of data. So much in fact, that during the later stages of your campaign it can literally take years to do and transmit a planet scan, even on low resolution!
 
-## New Science System
+## Science System
 
 The principle is quite simple. Instead of completing right away, each experiment should be started, and it will complete over time if the conditions are good. Experiments can take a lot of time, some need years to complete. The good news is that once started, an experiment will automatically record data whenever it is scientifically valuable. And experiments will continue to do so even when it's not the currently active vessel. Put a probe in polar orbit for long enough, and it will run all experiments in all biomes. It might be slow, but it is automatic. You don't even have to look at it.
 
