@@ -67,4 +67,6 @@ Kerbalism is split in two packages:
 - Kerbalism-Core: contains binaries and configuration for supported mods
 - Kerbalism-Config: contains the profile and profile configuration, and can be replaced by a different configuration set (like Realism Overhaul).
 
-Make sure to download and install both packages. You can download them here on [GitHub](https://github.com/Kerbalism/Kerbalism/releases).
+Make sure to download and install both packages. 
+
+Download link: [GitHub](https://github.com/Kerbalism/Kerbalism/releases).
