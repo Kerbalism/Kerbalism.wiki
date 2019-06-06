@@ -4,6 +4,33 @@ These are some notes / thoughts about game balancing. Feel free to comment/edit.
 
 [Tips + Tricks for new players](https://github.com/SirMortimer/Kerbalism/wiki/New-to-Kerbalism-3%3F-Tips---Tricks)
 
+## Introduction
+Kerbalism 3.0 brings in a whole new level of realism to the science experiments. As in real life, experiments now don't come free. They use time and space. Potentially a lot of time and space. So much time, that during the later stages of your campaign it can take literal years to do and transmit a planet scan, even on low resolution!
+
+## Basics
+
+The principle is quite simple. Instead of completing right away, each experiment should be started, and it will complete over time if the conditions are good. There're two types of experiments:
+
+* __Experiments that produce data straight away__. This data should be stored on the vessel's hard drives or can be transmitted straight away. __Examples__: Crew Report, Temperature scan, Telemetry Report, etc.
+* __Experiments that produce samples__. These samples have actual weight (that affects the vessel's mass) and should be stored for later analysis in a lab (or brought back home). __Examples__: Surface Sample, Mystery Goo observation, etc. 
+
+For _data_ there should be enough hard drive space, while _samples_ should have free slots. Additionally, experiments should have a steady supply of Electric Charge so that the experiment may continue. 
+
+![The progress of each experiment may be visualized next in the context menu](https://imgur.com/pgT1xC2.png) 
+
+## File Manager
+
+File manager is a new UI to assist you in managing your science experiments. With it, you can: 
+
+* Review currently stored data and samples. 
+* Toggle queue data for transmission (default on).
+* Toggle mark samples for lab analysis (default on).
+* Dump (destroy) unnecessary data and samples. 
+
+Data transmission happens automatically from top to bottom, provided there's active connection to DSN. 
+
+![Each sample shows where it's coming from](https://imgur.com/kCSmZ02.png)
+
 ## Storage Capacity
 
 In the beginning of the game, storage capacity should be just enough to do the first 1-2 experiments without transmitting, we want to avoid the first-impression of "ohmygod this is too much of a grind". The first Mk-1 pod on the launch pad should be able to hold a crew report and a EVA report, but not much more.
