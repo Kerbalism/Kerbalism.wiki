@@ -1,9 +1,5 @@
 # Kerbalism 3.0: For Science!
 
-These are some notes / thoughts about game balancing. Feel free to comment/edit.
-
-[Tips + Tricks for new players](https://github.com/SirMortimer/Kerbalism/wiki/New-to-Kerbalism-3%3F-Tips---Tricks)
-
 ## Introduction
 Kerbalism 3.0 brings in a whole new level of realism to the science experiments. As in real life, experiments now don't come free. They use time and space. Potentially a lot of time and space. So much time, that during the later stages of your campaign it can take literal years to do and transmit a planet scan, even on low resolution!
 
