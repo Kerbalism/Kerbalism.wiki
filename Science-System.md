@@ -62,8 +62,10 @@ For a complete list, please look at the [change log](https://github.com/Kerbalis
 
 ## Installation
 
-Kerbalism is split in two packages:
+You need to install:
 
+- Module Manager
+- CommunityResourcePack
 - Kerbalism-Core: contains binaries and configuration for supported mods
 - Kerbalism-Config: contains the profile and profile configuration, and can be replaced by a different configuration set (like Realism Overhaul).
 
