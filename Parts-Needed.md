@@ -1,4 +1,33 @@
+# New Parts Wishlist
+
+## Most important:
+
+* Better parts for the chemical plant and external ECLSS modules. Currently we're using a scaled stock ISRU model with adjusted textures. Better for life support system and chemical processors. Less bulky ones.
+* The existing supply containers need a texture revamp. Especially the small supply container doesn't look anything like the bigger ones.
+
+## For science:
+
 Kerbalism adds a couple of new experiments and experiment groups. Currently we have to slap our stuff onto existing (stock) parts because we don't have our own parts.
+
+
+* Orbital sensor array (currently we're using the stock orbital survey scanner). Something that looks like it could any one or more of Geiger counters, thermometers, gravioli detectors and stuff like that.
+* Atmospheric multi-purpose science instrument (currently we're using the stock spectro-variometer). Runs atmospheric analysis of all sorts.
+* Something similar for submerged (oceanic) situations.
+
+## Longer term science:
+
+* Cameras and imaging equipment of all sorts. Stuff that one would find on a weather satellite, or maybe on [new horizons](https://en.wikipedia.org/wiki/New_Horizons)
+* Sun observation equipment (telescope)
+* Telescopes of all sizes. Small to Hubble.
+
+
+## These could be poached from elsewhere, or done with reconfiguration of existing ones:
+
+* Radially attachable supply containers. Please!
+* Inline tanks for gases (oxygen, helium etc) - currently we have radially attachable tanks only.
+
+
+
 
 An experiment group is basically a part that lets you select 1-3 experiments out of a list of available experiments. The selected are installed and can be run during the mission.
 
