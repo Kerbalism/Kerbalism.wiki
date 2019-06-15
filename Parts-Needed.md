@@ -3,7 +3,7 @@
 ## Most important:
 
 * Better parts for the chemical plant and external ECLSS modules. Currently we're using a scaled stock ISRU model with adjusted textures. Better for life support system and chemical processors. Less bulky ones.
-* The existing supply containers need a texture revamp. Especially the small supply container doesn't look anything like the bigger ones.
+* The existing supply containers need a texture revamp. The small supply container doesn't look anything like the bigger ones, and the bigger ones look like someone tried to wipe dirt off a cogwheel.
 
 ## For science:
 
