@@ -8,6 +8,7 @@ Currently, these mods are supported (in no particular order):
 * CommunityTechTree
 * ProbesBeforeCrew
 * UnkerballedStart
+* SCANSat
 * SSPX
 * SoundingRockets
 * UniversalStorage2
