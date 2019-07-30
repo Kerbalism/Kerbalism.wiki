@@ -112,6 +112,8 @@ Compared with optical telescopes, the primary problem is cooling. Aside perhaps 
 
 TODO: discuss misc orbits (ISO's highly eccentric 24 hour orbit, [the high earth orbit planned at one point for Spitzer](https://appel.nasa.gov/2006/10/01/finding-a-way-the-spitzer-space-telescope-story/)), better research sun-synchronous ones. (These seem to also be crepuscular?), radiation effects on sensors (both IR and X-ray sats have periods of uselessness from passing through the van Allen belts)
 
+TODO: the constraints for CoRoT are well documented, e.g., https://corot.cnes.fr/fr/COROT/Fr/contraintes_mission.htm; mention that.
+
 ## Earth observation
 
 ### General considerations
