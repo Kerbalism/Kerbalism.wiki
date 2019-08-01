@@ -9,34 +9,34 @@
 
 .. |gamedata|: https://github.com/Kerbalism/Kerbalism/tree/master/GameData
 
-.. |sun-black| image:: |gamedata|/Kerbalism/Textures/sun-black.png
-.. |storm-yellow| image:: ../GameData/Kerbalism/Textures/storm-yellow.png
-.. |storm-red| image:: ../GameData/Kerbalism/Textures/storm-red.png
-.. |radiation-yellow| image:: ../GameData/Kerbalism/Textures/radiation-yellow.png
-.. |radiation-red| image:: ../GameData/Kerbalism/Textures/radiation-red.png
-.. |health-yellow| image:: ../GameData/Kerbalism/Textures/health-yellow.png
-.. |health-red| image:: ../GameData/Kerbalism/Textures/health-red.png
-.. |brain-yellow| image:: ../GameData/Kerbalism/Textures/brain-yellow.png
-.. |brain-red| image:: ../GameData/Kerbalism/Textures/brain-red.png
-.. |recycle-yellow| image:: ../GameData/Kerbalism/Textures/recycle-yellow.png
-.. |recycle-red| image:: ../GameData/Kerbalism/Textures/recycle-red.png
-.. |plant-yellow| image:: ../GameData/Kerbalism/Textures/plant-yellow.png
+.. |sun-black| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/sun-black.png
+.. |storm-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/storm-yellow.png
+.. |storm-red| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/storm-red.png
+.. |radiation-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/radiation-yellow.png
+.. |radiation-red| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/radiation-red.png
+.. |health-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/health-yellow.png
+.. |health-red| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/health-red.png
+.. |brain-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/brain-yellow.png
+.. |brain-red| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/brain-red.png
+.. |recycle-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/recycle-yellow.png
+.. |recycle-red| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/recycle-red.png
+.. |plant-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/plant-yellow.png
 
-.. |battery-white| image:: ../GameData/Kerbalism/Textures/battery-white.png
-.. |battery-yellow| image:: ../GameData/Kerbalism/Textures/battery-yellow.png
-.. |battery-red| image:: ../GameData/Kerbalism/Textures/battery-red.png
+.. |battery-white| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/battery-white.png
+.. |battery-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/battery-yellow.png
+.. |battery-red| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/battery-red.png
 
-.. |box-white| image:: ../GameData/Kerbalism/Textures/box-white.png
-.. |box-yellow| image:: ../GameData/Kerbalism/Textures/box-yellow.png
-.. |box-red| image:: ../GameData/Kerbalism/Textures/box-red.png
+.. |box-white| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/box-white.png
+.. |box-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/box-yellow.png
+.. |box-red| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/box-red.png
 
-.. |wrench-white| image:: ../GameData/Kerbalism/Textures/wrench-white.png
-.. |wrench-yellow| image:: ../GameData/Kerbalism/Textures/wrench-yellow.png
-.. |wrench-red| image:: ../GameData/Kerbalism/Textures/wrench-red.png
+.. |wrench-white| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/wrench-white.png
+.. |wrench-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/wrench-yellow.png
+.. |wrench-red| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/wrench-red.png
 
-.. |signal-white| image:: ../GameData/Kerbalism/Textures/signal-white.png
-.. |signal-yellow| image:: ../GameData/Kerbalism/Textures/signal-yellow.png
-.. |signal-red| image:: ../GameData/Kerbalism/Textures/signal-red.png
+.. |signal-white| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/signal-white.png
+.. |signal-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/signal-yellow.png
+.. |signal-red| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/signal-red.png
 
 Planner
 -------
