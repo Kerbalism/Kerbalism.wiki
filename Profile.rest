@@ -1,13 +1,8 @@
-.. _profile:
-
-Modding Kerbalism's Profiles
-============================
+.. _settings: ../Settings
 
 Profiles
 --------
-A profile is a named set of rules, supplies and processes. Multiple profiles can coexist in the same install and can be defined anywhere inside the GameData folder. At any time only the one specified in the Profile parameter in `Settings <../settings.html>`_ is used.
-
-------
+A profile is a named set of rules, supplies and processes. Multiple profiles can coexist in the same install and can be defined anywhere inside the GameData folder. At any time only the one specified in the Profile parameter in settings_ is used.
 
 Supply
 ------
@@ -39,8 +34,6 @@ Supply details about a resource are described by a Supply definition. These reso
 +----------------+--------------------------------------------------------------------------------------------+---------+
 | refill_message | messages shown when level goes back above low threshold, you can use *message macros* here |         |
 +----------------+--------------------------------------------------------------------------------------------+---------+
-
-------
 
 Rule
 ----
@@ -88,8 +81,6 @@ A rule describes a mechanic that increments an accumulator per-kerbal based on t
 | relax_message     | messages shown when degeneration goes back below warning threshold, you can use *message macros* here                              |         |
 +-------------------+------------------------------------------------------------------------------------------------------------------------------------+---------+
 
-------
-
 Process
 -------
 Processes are 'vessel-wide' resource producers/consumers, with rates that can be influenced by the environment, habitat conditions, and level of resources.
@@ -107,8 +98,6 @@ Processes are 'vessel-wide' resource producers/consumers, with rates that can be
 +----------------+----------------------------------------------------------------------------------------+---------+
 | dump           | comma-separated list of resources to dump excess output of overboard                   | false   |
 +----------------+----------------------------------------------------------------------------------------+---------+
-
-------
 
 Modifiers
 ---------
@@ -148,8 +137,6 @@ Rule and Process rates can be influenced by the environment, habitat conditions 
 | *resource name* | the level of resource specified                                                                              |
 +-----------------+--------------------------------------------------------------------------------------------------------------+
 
-------
-
 Message macros
 --------------
 The messages specified in a *Rule* or a *Supply* can contain macros.
@@ -167,8 +154,6 @@ The messages specified in a *Rule* or a *Supply* can contain macros.
 +---------------+----------------------------------------------------------------------------------------------+
 | $HIS_HER      | Replaced by 'his' or 'her' based on Kerbal gender                                            |
 +---------------+----------------------------------------------------------------------------------------------+
-
-------
 
 Unplanned events
 ----------------
