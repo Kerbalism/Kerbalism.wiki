@@ -10,10 +10,10 @@
 
 * [Tutorial : Going to the Mun](Basic-Tutorial)
 * [Tutorial : Doing science](Science-Tutorial)
-* [GUI](GUI)
+* [User interface (GUI)](GUI)
 * [Life support](Life-Support)
 * [Habitat](Habitat)
-* [Environment](Environment)
+* [Environment & radiation](Environment)
 * [Processes and resources](Resources)
 * [Science](Science)
 * [Signal](Signal)
