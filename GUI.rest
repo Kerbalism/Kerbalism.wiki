@@ -36,6 +36,12 @@
 .. |signal-yellow| image:: common_img/gui/Textures/signal-yellow.png
 .. |signal-red| image:: common_img/gui/Textures/signal-red.png
 
+Body info
+---------
+When in the tracking station or map view, press **B** to open the *body info window*. Here some information is shown about the body atmosphere and radiation environment, also the rendering of the radiation fields can be controlled here.
+
+|body-info|
+
 Planner
 -------
 A planner is provided in the editors to help design around the mechanics introduced in Kerbalism.
@@ -158,7 +164,7 @@ This panel allows you to visualize files stored in the vessels hard drive, flag 
 
 Device manager
 --------------
-This panel will show the control status of all components in a vessel, it is also used as the editor for the `automation <automation.html>`_ scripts.
+This panel will show the control status of all components in a vessel, it is also used as the editor for the automation scripts.
 
 |dev-manager|
 
@@ -167,10 +173,3 @@ Configuration manager
 This panel allows you to set what messages will be shown for the vessel.
 
 |config-man|
-
-Body info
----------
-When in the tracking station or map view, press **B** to open the *body info window*. Here some information is shown about the body atmosphere and radiation environment, also the rendering of the radiation fields can be controlled here.
-
-|body-info|
-
