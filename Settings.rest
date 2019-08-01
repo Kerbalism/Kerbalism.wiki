@@ -1,8 +1,3 @@
-.. _settings:
-
-Settings
-========
-
 The settings for Kerbalism are stored in the GameData/Kerbalism folder and are in the Settings.cfg file.
 
 These settings can be used to select a profile, enable/disable features, fine-tune the environment etc, and customize the UI.
