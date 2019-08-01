@@ -7,9 +7,7 @@
 .. |config-man| image:: common_img/gui/config-man.png
 .. |body-info| image:: common_img/gui/body-info.png
 
-.. |gamedata|: https://github.com/Kerbalism/Kerbalism/tree/master/GameData
-
-.. |sun-black| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/sun-black.png
+.. |sun-black| image:: common_img/gui/Textures/sun-black.png
 .. |storm-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/storm-yellow.png
 .. |storm-red| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/storm-red.png
 .. |radiation-yellow| image:: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Textures/radiation-yellow.png
