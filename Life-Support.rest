@@ -1,8 +1,3 @@
-.. _kerbals:
-
-Kerbals
-=======
-
 Biological needs
 ----------------
 Kerbals need a constant supply of basic resources, Food, Water and Oxygen otherwise they will eventually perish.
@@ -19,17 +14,13 @@ Kerbals need a constant supply of basic resources, Food, Water and Oxygen otherw
 
 Individual consumption may vary.
 
----------
-
 Psychological needs
 -------------------
 Kerbals will suffer mental breakdown after some time, it can be increased by providing.
 
 - More habitat volume per-capita.
 - A pressurized habitat.
-- Basic `comforts <habitat.html#comforts>`_.
-
----------
+- Basic comforts.
 
 Environmental hazards
 ---------------------
@@ -42,8 +33,6 @@ Kerbals will die if environmental conditions get out of hand, such as.
 - Exposed to temperatures outside of the *survivable range*. The internal temperature in a vessel is maintained constantly within the *survivable range* if there is enough *ElectricCharge* present. The climatization system uses *ElectricCharge* in proportion to the volume of the habitat to climatize and the difference between the *external* temperature and the *survivable range*.
 
 - Exposed to extreme levels of *radiation*. Radiation belts have extremely high levels, and *solar storms* will dramatically increase the radiation for all vessels in a region temporarily. *Shielding* can be specified per-part in the VAB to reduce the environmental radiation reaching the internal habitat.
-
----------
 
 LSS
 ---
@@ -64,8 +53,6 @@ Each pod or the External LSS Unit (ECLSS) can be configured with Life Support Sy
 +---------------------+---------------------------------------------------------------------------------+-----------------------+
 | Monoprop fuel cell  | Burn monoprop and O2, producing EC with by-products of water and nitrogen       | Advanced Electrics    |
 +---------------------+---------------------------------------------------------------------------------+-----------------------+
-
----------
 
 Greenhouse
 ----------
