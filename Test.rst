@@ -169,7 +169,7 @@ level of support depends on the specific module, and may include: simulation of 
 unloaded vessels, fixing of timewarp issues in loaded vessels, the ability to disable the module after malfunctions,
 and also the means to start and stop the module in an automation script.
 
-.. |Kerbalism| image:: ../misc/img/banner.png
+.. |Kerbalism| image:: common_img/banner.png
 
 .. |docs| image:: https://readthedocs.org/projects/kerbalism/badge/?version=latest
     :alt: Documentation Status
