@@ -1,4 +1,7 @@
-.. _tutorial:
+.. |lss_light| image:: common_img/lss_light.png
+.. |lss_full| image:: common_img/lss_full.png
+
+.. |RadiationField| image:: common_img/rdr/radiation-fields-0.png
 
 So, you're about to go to Mun?
 ==============================
@@ -63,14 +66,14 @@ You can recycle O2 and water using Kerbalisms life support systems and chemical 
 
 While this method is highly effective in reducing the mass of your vessel, it also is very risky. You now have 3 components that can break down, and if any one of them cannot be repaired, your crew will use up what little O2 is stored in the tanks and then die. So think about redundancy when using this method!
 
-.. image:: lss_light.png
-   :align: center
+|lss_light|
+:align: center
 
 You can do more...
 ------------------
 
 There are many processes available in Kerbalism, and you can do any number of things with them. This chart will help you navigate the various processes and resources.
 
-.. image:: lss_full.png
-   :align: center
+|lss_full|
+:align: center
 
