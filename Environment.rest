@@ -1,8 +1,3 @@
-.. _environment:
-
-Environment
-===========
-
 Temperature
 -----------
 Temperatures in space range from ridiculously low to extremely high. The temperature model in Kerbalism considers
@@ -24,27 +19,25 @@ This is modeled with *radiation fields*, regions of space around a celestial bod
 
 These fields are rendered in map view or the tracking station. They can be toggled by pressing *Keypad 0/1/2/3*, or by using the *Body Info* window.
 
-.. image:: ../misc/img/rdr/radiation-fields-0.png
+.. image:: common_img/rdr/radiation-fields-0.png
 
-.. image:: ../misc/img/rdr/radiation-fields-1.png
+.. image:: common_img/rdr/radiation-fields-1.png
    :height: 276
    :align: left
 
-.. image:: ../misc/img/rdr/radiation-fields-2.png
+.. image:: common_img/rdr/radiation-fields-2.png
    :height: 276
    :align: right
 
-.. image:: ../misc/img/rdr/radiation-fields-3.png
+.. image:: common_img/rdr/radiation-fields-3.png
    :height: 244
    :align: left
 
-.. image:: ../misc/img/rdr/radiation-fields-4.png
+.. image:: common_img/rdr/radiation-fields-4.png
    :height: 244
    :align: right
 
-Radiation Models can be modified, see the `Modding Kerbalism's Radiation Models <modders/radiation.html>`_ section for more details.
-
-----------
+Radiation Models can be modified, see the "Modding Kerbalism's Radiation Models" section for more details.
 
 Space weather
 -------------
