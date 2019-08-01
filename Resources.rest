@@ -1,7 +1,11 @@
-.. _resources:
+.. |lss_full| image:: common_img/lss_full.png
 
-Resources
-=========
+Overview
+----------
+
+There are many processes available in Kerbalism, and you can do any number of things with them. This chart will help you navigate the various processes and resources.
+
+|lss_full|
 
 Containers
 ----------
@@ -22,8 +26,6 @@ The radial pressurized containers can store.
 - Ammonia gas
 - CarbonDioxide gas
 - Xenon gas
-
------------
 
 ISRU
 ----
@@ -61,8 +63,6 @@ LiquidFuel, Oxidizer and MonoPropellant chemical components regarding the proces
 | Selective catalytic oxidation | EC, Ammonia, Oxygen             | Nitrogen, Water        | Experimental Science  |
 +-------------------------------+---------------------------------+------------------------+-----------------------+
 
------------
-
 Harvesters
 ----------
 Crustal, Oceanic and Atmospheric harvesters can be configured to extract one among a set of resources.
@@ -90,8 +90,6 @@ Crustal, Oceanic and Atmospheric harvesters can be configured to extract one amo
 +-------------+---------------+
 | Atmospheric | Ammonia       |
 +-------------+---------------+
-
------------
 
 Fuel cells
 ----------
