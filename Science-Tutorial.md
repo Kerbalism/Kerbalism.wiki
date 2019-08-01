@@ -47,30 +47,3 @@ The good news is that data transmission is constant, permanent and works for all
 ## Data Storage
 
 ...is limited, and the cramped storage will haunt you throughout the game. As the game progresses, experiments will yield more scientific value, but also more data, and hard drive sizes will grow accordingly. Still, you'll have to transmit when you can, as much as you can. Very soon it won't be possible to do more than one or two experiments without having to transmit.
-
-
-## Other Changes
-
-Besides the new science system, this version comes with a lot of small bug fixes and enhancements. A short summary:
-
-- Configuration adjustments (new habitats, nitrogen leakage)
-- Performance optimizations
-- Preemptive maintenance: EVA can service components before they break
-- We got our own flag!
-- New API for communication and part failures
-- Various bugfixes
-
-For a complete list, please look at the [change log](https://github.com/Kerbalism/Kerbalism/blob/master/CHANGELOG.md).
-
-## Installation
-
-You need to install:
-
-- Module Manager
-- CommunityResourcePack
-- Kerbalism-Core: contains binaries and configuration for supported mods
-- Kerbalism-Config: contains the profile and profile configuration, and can be replaced by a different configuration set (like Realism Overhaul).
-
-Make sure to download and install both packages. 
-
-Download link: [GitHub](https://github.com/Kerbalism/Kerbalism/releases).
