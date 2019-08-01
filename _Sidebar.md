@@ -1,5 +1,5 @@
-##### [Home](Home)
-##### [Installation](Faq)
+### [Home](Home)
+### [Installation](Faq)
 
 [Mod compatibility](Faq)
 
