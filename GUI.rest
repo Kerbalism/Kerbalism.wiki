@@ -1,7 +1,40 @@
-.. _gui:
+.. |planner| image:: common_img/gui/planner.png
+.. |monitor| image:: common_img/gui/monitor.png
+.. |monitor-filter| image:: common_img/gui/monitor-filter.gif
+.. |telemetry| image:: common_img/gui/telemetry.png
+.. |file-manager| image:: common_img/gui/file-manager.png
+.. |dev-manager| image:: common_img/gui/dev-manager.png
+.. |config-man| image:: common_img/gui/config-man.png
+.. |body-info| image:: common_img/gui/body-info.png
 
-Graphics User Interface (GUI)
-=============================
+.. |sun-black| image:: ../GameData/Kerbalism/Textures/sun-black.png
+.. |storm-yellow| image:: ../GameData/Kerbalism/Textures/storm-yellow.png
+.. |storm-red| image:: ../GameData/Kerbalism/Textures/storm-red.png
+.. |radiation-yellow| image:: ../GameData/Kerbalism/Textures/radiation-yellow.png
+.. |radiation-red| image:: ../GameData/Kerbalism/Textures/radiation-red.png
+.. |health-yellow| image:: ../GameData/Kerbalism/Textures/health-yellow.png
+.. |health-red| image:: ../GameData/Kerbalism/Textures/health-red.png
+.. |brain-yellow| image:: ../GameData/Kerbalism/Textures/brain-yellow.png
+.. |brain-red| image:: ../GameData/Kerbalism/Textures/brain-red.png
+.. |recycle-yellow| image:: ../GameData/Kerbalism/Textures/recycle-yellow.png
+.. |recycle-red| image:: ../GameData/Kerbalism/Textures/recycle-red.png
+.. |plant-yellow| image:: ../GameData/Kerbalism/Textures/plant-yellow.png
+
+.. |battery-white| image:: ../GameData/Kerbalism/Textures/battery-white.png
+.. |battery-yellow| image:: ../GameData/Kerbalism/Textures/battery-yellow.png
+.. |battery-red| image:: ../GameData/Kerbalism/Textures/battery-red.png
+
+.. |box-white| image:: ../GameData/Kerbalism/Textures/box-white.png
+.. |box-yellow| image:: ../GameData/Kerbalism/Textures/box-yellow.png
+.. |box-red| image:: ../GameData/Kerbalism/Textures/box-red.png
+
+.. |wrench-white| image:: ../GameData/Kerbalism/Textures/wrench-white.png
+.. |wrench-yellow| image:: ../GameData/Kerbalism/Textures/wrench-yellow.png
+.. |wrench-red| image:: ../GameData/Kerbalism/Textures/wrench-red.png
+
+.. |signal-white| image:: ../GameData/Kerbalism/Textures/signal-white.png
+.. |signal-yellow| image:: ../GameData/Kerbalism/Textures/signal-yellow.png
+.. |signal-red| image:: ../GameData/Kerbalism/Textures/signal-red.png
 
 Planner
 -------
@@ -13,15 +46,13 @@ Target body, situation and whether in shadow or not can be changed by clicking o
 
 Hover the mouse over an entry to show related tooltips with explanations and additional information.
 
-.. image:: ../misc/img/gui/planner.png
-
-----------
+|planner|
 
 Monitor
 -------
 The *vessel monitor* is available in the space center, the tracking station and in flight. It shows the state of your vessels and the Kerbals inside them.
 
-.. image:: ../misc/img/gui/monitor.png
+|monitor|
 
 The monitor will show a list of vessels, and a summary of its state represented with indicator icons.
 
@@ -43,7 +74,7 @@ In the vessel details view, select what panel to display by left-clicking on the
 
 The last bottom menu button in *vessel details* allows you to see and change the *group* a vessel is assigned to. When at least one of the vessels is assigned to a group, the *filter bar* will appear at the bottom of the monitor. Click on it and type a group to hide all vessels except the members of that group.
 
-.. image:: ../misc/img/gui/monitor-filter.gif
+|monitor-filter|
 
 **Problem icons**
 
@@ -113,21 +144,17 @@ The last bottom menu button in *vessel details* allows you to see and change the
 | |signal-red|       | No signal / Blackout           |
 +--------------------+--------------------------------+
 
-----------
-
 Telemetry
 ---------
 This panel shows readings from the vessel, including crew vitals, resource supply levels, habitat and environmental information. 
 
-.. image:: ../misc/img/gui/telemetry.png
-
-----------
+|telemetry|
 
 File manager
 ------------
 This panel allows you to visualize files stored in the vessels hard drive, flag them for transmission or analysis, or delete them. Hovering over a file will display a tooltip with additional information.
 
-.. image:: ../misc/img/gui/file-manager.png
+|file-manager|
 
 ----------
 
@@ -135,7 +162,7 @@ Device manager
 --------------
 This panel will show the control status of all components in a vessel, it is also used as the editor for the `automation <automation.html>`_ scripts.
 
-.. image:: ../misc/img/gui/dev-manager.png
+|dev-manager|
 
 ----------
 
@@ -143,7 +170,7 @@ Configuration manager
 ---------------------
 This panel allows you to set what messages will be shown for the vessel.
 
-.. image:: ../misc/img/gui/config-man.png
+|config-man|
 
 ----------
 
@@ -151,33 +178,5 @@ Body info
 ---------
 When in the tracking station or map view, press **B** to open the *body info window*. Here some information is shown about the body atmosphere and radiation environment, also the rendering of the radiation fields can be controlled here.
 
-.. image:: ../misc/img/gui/body-info.png
+|body-info|
 
-.. |sun-black| image:: ../GameData/Kerbalism/Textures/sun-black.png
-.. |storm-yellow| image:: ../GameData/Kerbalism/Textures/storm-yellow.png
-.. |storm-red| image:: ../GameData/Kerbalism/Textures/storm-red.png
-.. |radiation-yellow| image:: ../GameData/Kerbalism/Textures/radiation-yellow.png
-.. |radiation-red| image:: ../GameData/Kerbalism/Textures/radiation-red.png
-.. |health-yellow| image:: ../GameData/Kerbalism/Textures/health-yellow.png
-.. |health-red| image:: ../GameData/Kerbalism/Textures/health-red.png
-.. |brain-yellow| image:: ../GameData/Kerbalism/Textures/brain-yellow.png
-.. |brain-red| image:: ../GameData/Kerbalism/Textures/brain-red.png
-.. |recycle-yellow| image:: ../GameData/Kerbalism/Textures/recycle-yellow.png
-.. |recycle-red| image:: ../GameData/Kerbalism/Textures/recycle-red.png
-.. |plant-yellow| image:: ../GameData/Kerbalism/Textures/plant-yellow.png
-
-.. |battery-white| image:: ../GameData/Kerbalism/Textures/battery-white.png
-.. |battery-yellow| image:: ../GameData/Kerbalism/Textures/battery-yellow.png
-.. |battery-red| image:: ../GameData/Kerbalism/Textures/battery-red.png
-
-.. |box-white| image:: ../GameData/Kerbalism/Textures/box-white.png
-.. |box-yellow| image:: ../GameData/Kerbalism/Textures/box-yellow.png
-.. |box-red| image:: ../GameData/Kerbalism/Textures/box-red.png
-
-.. |wrench-white| image:: ../GameData/Kerbalism/Textures/wrench-white.png
-.. |wrench-yellow| image:: ../GameData/Kerbalism/Textures/wrench-yellow.png
-.. |wrench-red| image:: ../GameData/Kerbalism/Textures/wrench-red.png
-
-.. |signal-white| image:: ../GameData/Kerbalism/Textures/signal-white.png
-.. |signal-yellow| image:: ../GameData/Kerbalism/Textures/signal-yellow.png
-.. |signal-red| image:: ../GameData/Kerbalism/Textures/signal-red.png
