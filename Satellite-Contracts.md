@@ -190,6 +190,8 @@ Night-time imaging should probably be considered a separate experiment from the 
 
 https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation)
 
+TODO(egg): Note in particular the difference in stationkeeping strategies between GPS, whose orbits are heavily perturbed by resonances with the geopotential, and whose planes are not kept (variation in Ω by a couple of degrees within satellites that are nominally part of the same plane, irregular spacing along-plane), and the more tightly-controlled ГЛОНАСС and Galileo (which have longer recurrence cycles). This makes it clear that a contract ought not require closely adhering to specific orbits (lest the real GPS fail such a contract). 
+
 ### Telecommunications
 
 ## Miscellaneous
