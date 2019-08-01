@@ -1,8 +1,3 @@
-.. _modules:
-
-Kerbalism's Part Modules
-========================
-
 Comfort
 -------
 The part provides comforts for the crew.
