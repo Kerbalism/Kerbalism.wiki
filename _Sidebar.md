@@ -1,39 +1,39 @@
 [contributing]: https://github.com/Kerbalism/Kerbalism/blob/master/CONTRIBUTING.md
 
-* [Introduction](Home-#-Intro)
-* [Installation & FAQ](Home-#-Installation-and-FAQ)
-* [Mod compatibility](Home-#-Mod-Support)
+* [Introduction](Home-++-Intro)
+* [Installation & FAQ](Home-++-Installation-and-FAQ)
+* [Mod compatibility](Home-++-Mod-Support)
 * [Contributing][contributing]
-* [About](Home-#-About)
+* [About](Home-++-About)
 
 <details><summary><b>Play guide</b></summary><br/>
 
-* [Tutorial : Going to the Mun](PlayGuide-#-Basic-Tutorial)
-* [Tutorial : Doing science](PlayGuide-#-Science-Tutorial)
-* [User interface (GUI)](PlayGuide-#-GUI)
-* [Life support](PlayGuide-#-Life-Support)
-* [Habitat](PlayGuide-#-Habitat)
-* [Environment & radiation](PlayGuide-#-Environment)
-* [Processes and resources](PlayGuide-#-Resources)
-* [Science](PlayGuide-#-Science)
-* [Signal](PlayGuide-#-Signal)
-* [Reliability](PlayGuide-#-Reliability)
-* [Automation](PlayGuide-#-Automation)
-* [Parts](PlayGuide-#-Parts)
+* [Tutorial : Going to the Mun](PlayGuide-++-Basic-Tutorial)
+* [Tutorial : Doing science](PlayGuide-++-Science-Tutorial)
+* [User interface (GUI)](PlayGuide-++-GUI)
+* [Life support](PlayGuide-++-Life-Support)
+* [Habitat](PlayGuide-++-Habitat)
+* [Environment & radiation](PlayGuide-++-Environment)
+* [Processes and resources](PlayGuide-++-Resources)
+* [Science](PlayGuide-++-Science)
+* [Signal](PlayGuide-++-Signal)
+* [Reliability](PlayGuide-++-Reliability)
+* [Automation](PlayGuide-++-Automation)
+* [Parts](PlayGuide-++-Parts)
 </details>
 
 <details><summary><b>Technical guide</b></summary><br/>
 
-* [Settings](TechGuide-#-Settings)
-* [Profile](TechGuide-#-Profile)
-* [PartModules](TechGuide-#-PartModules)
-* [Background simulation](TechGuide-#-Background-Simulation)
-* [Radiation](TechGuide-#-Radiation)
+* [Settings](TechGuide-++-Settings)
+* [Profile](TechGuide-++-Profile)
+* [PartModules](TechGuide-++-PartModules)
+* [Background simulation](TechGuide-++-Background-Simulation)
+* [Radiation](TechGuide-++-Radiation)
 </details>
 
 <details><summary><b>Development</b></summary><br/>
 
-* [Parts-Needed](Dev-#-Parts-Needed)
-* [Satellite-Contracts](Dev-#-Satellite-Contracts)
-* [Supporting-Science-Mods](Dev-#-Supporting-Science-Mods)
+* [Parts-Needed](Dev-++-Parts-Needed)
+* [Satellite-Contracts](Dev-++-Satellite-Contracts)
+* [Supporting-Science-Mods](Dev-++-Supporting-Science-Mods)
 </details>
