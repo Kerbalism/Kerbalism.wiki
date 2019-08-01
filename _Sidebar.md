@@ -1,39 +1,39 @@
 [contributing]: https://github.com/Kerbalism/Kerbalism/blob/master/CONTRIBUTING.md
 
-* [Introduction](Home)
-* [Installation & FAQ](Installation-and-FAQ)
-* [Mod compatibility](Mod-Support)
+* [Introduction](Home-+-Intro)
+* [Installation & FAQ](Home-+-Installation-and-FAQ)
+* [Mod compatibility](Home-+-Mod-Support)
 * [Contributing][contributing]
-* [About](About)
+* [About](Home-+-About)
 
 <details><summary><b>Play guide</b></summary><br/>
 
-* [Tutorial : Going to the Mun](Basic-Tutorial)
-* [Tutorial : Doing science](Science-Tutorial)
-* [User interface (GUI)](GUI)
-* [Life support](Life-Support)
-* [Habitat](Habitat)
-* [Environment & radiation](Environment)
-* [Processes and resources](Resources)
-* [Science](Science)
-* [Signal](Signal)
-* [Reliability](Reliability)
-* [Automation](Automation)
-* [Parts](Parts)
+* [Tutorial : Going to the Mun](PlayGuide-+-Basic-Tutorial)
+* [Tutorial : Doing science](PlayGuide-+-Science-Tutorial)
+* [User interface (GUI)](PlayGuide-+-GUI)
+* [Life support](PlayGuide-+-Life-Support)
+* [Habitat](PlayGuide-+-Habitat)
+* [Environment & radiation](PlayGuide-+-Environment)
+* [Processes and resources](PlayGuide-+-Resources)
+* [Science](PlayGuide-+-Science)
+* [Signal](PlayGuide-+-Signal)
+* [Reliability](PlayGuide-+-Reliability)
+* [Automation](PlayGuide-+-Automation)
+* [Parts](PlayGuide-+-Parts)
 </details>
 
 <details><summary><b>Technical guide</b></summary><br/>
 
-* [Settings](Settings)
-* [Profile](Profile)
-* [PartModules](PartModules)
-* [Background simulation](Background-Simulation)
-* [Radiation](Radiation)
+* [Settings](TechGuide-+-Settings)
+* [Profile](TechGuide-+-Profile)
+* [PartModules](TechGuide-+-PartModules)
+* [Background simulation](TechGuide-+-Background-Simulation)
+* [Radiation](TechGuide-+-Radiation)
 </details>
 
 <details><summary><b>Development</b></summary><br/>
 
-* [Parts-Needed](Parts-Needed)
-* [Satellite-Contracts](Satellite-Contracts)
-* [Supporting-Science-Mods](Supporting-Science-Mods)
+* [Parts-Needed](Dev-+-Parts-Needed)
+* [Satellite-Contracts](Dev-+-Satellite-Contracts)
+* [Supporting-Science-Mods](Dev-+-Supporting-Science-Mods)
 </details>
