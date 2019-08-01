@@ -1,8 +1,3 @@
-.. _science:
-
-Science
-=======
-
 The science system in Kerbalism is very different from how you know it in KSP. Science isn't generated at the click of one button any more, most experiments will take time to complete. Some will just take minutes, others will need years. The good news is that experiments will keep running in the background on unloaded vessels while you're busy with other missions, and they will generate a constant stream of scientific value while they're running.
 
 While this doesn't sound like a big thing, it will change the way you build vessels, it will change the way you plan your missions and it will force you to make tough decisions. You will have to choose which experiments to run, because you won't be able to run them all at the same time. Sometimes you will have to delete valuable data to be able to collect new science. And you will have to come up with engineering solutions for problems you never had before. Or when was the last time you had to sustain a base with crew for months, submerged at least 100m deep on the ocean floor?
