@@ -19,7 +19,7 @@ There're two types of experiments:
 
 For _data_ there should be enough hard drive space, while _samples_ should have free slots. Additionally, experiments should have a steady supply of Electric Charge so that the experiment may continue. 
 
-![The progress of each experiment can be seen in the context menu](https://imgur.com/pgT1xC2.png) 
+![The progress of each experiment can be seen in the context menu](common_img/science/sciencePAW.png) 
 
 ## File Manager
 
@@ -32,7 +32,7 @@ The File Manager is a new UI to assist you in managing your science experiments.
 
 Data transmission happens automatically, going through the queued data list top to bottom, provided there's an active connection to DSN.
 
-![Each sample shows where it's coming from](https://imgur.com/kCSmZ02.png)
+![Each sample shows where it's coming from](common_img/science/dataUI.png)
 
 
 ## Communication Data Rates
