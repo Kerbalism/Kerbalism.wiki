@@ -13,7 +13,7 @@
 * [Life support](Life-Support)
 * [Habitat](Habitat)
 * [Environment](Environment)
-* [Resources](Resources)
+* [Processes, ISRU and resources](Resources)
 * [Science](Science)
 * [Signal](Signal)
 * [Reliability](Reliability)
