@@ -8,7 +8,8 @@
 
 <details><summary><b>Play guide</b></summary><br/>
 
-* [So, you're about to go to Mun?](Basic-Tutorial)
+* [Tutorial : Going to the Mun](Basic-Tutorial)
+* [Tutorial : Doing science](Science-Tutorial)
 * [GUI](GUI)
 * [Life support](Life-Support)
 * [Habitat](Habitat)
@@ -34,6 +35,5 @@
 
 * [Parts-Needed](Parts-Needed)
 * [Satellite-Contracts](Satellite-Contracts)
-* [Science-System](Science-System)
 * [Supporting-Science-Mods](Supporting-Science-Mods)
 </details>
