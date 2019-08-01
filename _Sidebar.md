@@ -1,8 +1,9 @@
-* [Home](Home)
-* [Installation](Faq)
-* [Mod compatibility](Faq)
-* [FAQ and support](Faq)
-* [**Contributing**](Faq)
+[contributing]: https://github.com/Kerbalism/Kerbalism/blob/master/CONTRIBUTING.md
+
+* [Introduction](Home)
+* [Installation & FAQ](Faq)
+* [Mod compatibility](Mod-Support)
+* [Contributing][contributing]
 * [About](About)
 
 <details><summary><b>Play guide</b></summary><br/>
