@@ -3,7 +3,7 @@
 Modding Kerbalism's Radiation Models
 ====================================
 
-.. image:: ../../misc/img/rdr/radiation-fields-0.png
+.. image:: common_img/rdr/radiation-fields-0.png
 
 ------
 
