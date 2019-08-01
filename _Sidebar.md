@@ -1,8 +1,7 @@
-### [Home](Home)
+##### [Home](Home)
+##### [Installation](Faq)
 
-### [Installation](Faq)
-
-[**Mod compatibility**](Faq)
+[Mod compatibility](Faq)
 
 [**FAQ and support**](Faq)
 
