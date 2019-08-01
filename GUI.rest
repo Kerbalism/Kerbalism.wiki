@@ -9,7 +9,7 @@
 
 .. |sun-black| image:: common_img/gui/Textures/sun-black.png
 .. |storm-yellow| image:: common_img/gui/Textures/storm-yellow.png
-.. |storm-red| image:: common_img/gui/storm-red.png
+.. |storm-red| image:: common_img/gui/Textures/storm-red.png
 .. |radiation-yellow| image:: common_img/gui/Textures/radiation-yellow.png
 .. |radiation-red| image:: common_img/gui/Textures/radiation-red.png
 .. |health-yellow| image:: common_img/gui/Textures/health-yellow.png
@@ -156,23 +156,17 @@ This panel allows you to visualize files stored in the vessels hard drive, flag 
 
 |file-manager|
 
-----------
-
 Device manager
 --------------
 This panel will show the control status of all components in a vessel, it is also used as the editor for the `automation <automation.html>`_ scripts.
 
 |dev-manager|
 
-----------
-
 Configuration manager
 ---------------------
 This panel allows you to set what messages will be shown for the vessel.
 
 |config-man|
-
-----------
 
 Body info
 ---------
