@@ -1,5 +1,5 @@
-.. |lss_light| image:: common_img/lss_light.png
-.. |lss_full| image:: common_img/lss_full.png
+.. |lss_light| image:: common_img/lss_light.png :align: center
+.. |lss_full| image:: common_img/lss_full.png :align: center
 
 .. |RadiationField| image:: common_img/rdr/radiation-fields-0.png
 
