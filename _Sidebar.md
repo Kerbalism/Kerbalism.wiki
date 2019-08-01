@@ -2,7 +2,7 @@
 * [Installation](Faq)
 * [Mod compatibility](Faq)
 * [FAQ and support](Faq)
-* [Contributing](Faq)
+* [**Contributing**](Faq)
 * [About](About)
 
 <details><summary><b>Play guide</b></summary><br/>
