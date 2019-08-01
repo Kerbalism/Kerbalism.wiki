@@ -6,26 +6,11 @@ Containers
 
 A set of supply resource containers.
 
-|
-|
-|
-|
-
-----------
-
 Greenhouse
 ----------
 .. image:: common_img/parts/greenhouse.png
    :height: 140
    :align: right
-
-
-|
-|
-|
-|
-
-----------
 
 Gravity Ring
 ------------
@@ -35,13 +20,6 @@ Gravity Ring
 
 A rotating ring inflatable habitat.
 
-|
-|
-|
-|
-
-----------
-
 Active Shield
 -------------
 .. image:: common_img/parts/active-shield.png
@@ -49,13 +27,6 @@ Active Shield
    :align: right
 
 A late-game active radiation shield.
-
-|
-|
-|
-|
-
-----------
 
 Geiger Counter
 --------------
@@ -66,13 +37,6 @@ Geiger Counter
 
 An environment radiation sensor.
 
-|
-|
-|
-|
-
-----------
-
 ECLSS Unit
 ----------
 .. image:: common_img/parts/eclss.png
@@ -81,14 +45,6 @@ ECLSS Unit
 
 An External Life Support System.
 
-
-|
-|
-|
-|
-
-----------
-
 Chemical Plant
 --------------
 .. image:: common_img/parts/chemical-plant.png
@@ -96,13 +52,6 @@ Chemical Plant
    :align: right
 
 A very small ISRU/Converter plant.
-
-|
-|
-|
-|
-
-----------
 
 Short Antenna
 -------------
