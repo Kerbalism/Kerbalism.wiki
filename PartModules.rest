@@ -1,3 +1,7 @@
+.. _comforts: ../Habitat#comforts
+.. _process: ../Profile#process
+.. _settings: ../Settings
+
 Comfort
 -------
 The part provides comforts for the crew.
@@ -10,9 +14,7 @@ The part provides comforts for the crew.
 | desc     | short description shown in part tooltip |
 +----------+-----------------------------------------+
 
-see `Comforts <../habitat.html#comforts>`_ for a list of allowed bonus's
-
--------
+see comforts_ for a list of allowed bonus's
 
 Configure
 ---------
@@ -66,8 +68,6 @@ A **MODULE** sub-node, inside a *SETUP* node, associates a specific module (that
 
 A **RESOURCE** sub-node, inside a *SETUP* node, adds a specific resource amount and/or capacity to the setup. The resource definition is the same as the stock one you are familiar with. The resource doesn't need to be defined in the part directly but only in the setup. When the setup is selected, the resource will be added to the part. If the part already contain the same resource, the amount and/or capacity will simply increase when the setup is selected.
 
--------
-
 Emitter
 -------
 The part emits radiation. Use a negative radiation value for absorption.
@@ -83,8 +83,6 @@ The part emits radiation. Use a negative radiation value for absorption.
 +-----------+---------------------------------------------------+---------+
 | active    | name of animation to play when enabling/disabling |         |
 +-----------+---------------------------------------------------+---------+
-
--------
 
 Experiment
 -------
@@ -203,8 +201,6 @@ The following might or might not work for unloaded vessels, please udpate this l
 * AtmDensityMin,AtmDensityMax: current atmospheric density
 * AltAboveGroundMin,AltAboveGroundMax: Altitude above ground. Note that this value can change rapidly as KSP loads/unloads the terrain of a body
 
--------
-
 GravityRing
 -----------
 Used by the *Gravity Ring* part.
@@ -218,8 +214,6 @@ Used by the *Gravity Ring* part.
 +----------+------------------------------------------+
 | rotate   | a rotate loop animation can be specified |
 +----------+------------------------------------------+
-
--------
 
 Greenhouse
 ----------
@@ -265,8 +259,6 @@ Resource requirements and by-products (other than EC for the lamps) are specifie
 	  rate = 0.00463
 	}
 
--------
-
 Habitat
 -------
 The part has an internal habitat.
@@ -282,8 +274,6 @@ The part has an internal habitat.
 +----------+--------------------------------------------------------------------+---------+
 | toggle   | show the enable/disable toggle                                     | true    |
 +----------+--------------------------------------------------------------------+---------+
-
--------
 
 HardDrive
 ---------
@@ -303,9 +293,6 @@ The part has an interface to access the vessel hard drive, where the science dat
 | experiment_id  | If set, restricts write access to the experiment with that |         |
 |                | id ON THE SAME PART with the given experiment_id.          |         |
 +----------------+------------------------------------------------------------+---------+
-
-
--------
 
 Harvester
 ---------
@@ -331,8 +318,6 @@ The part harvests resources, similar to the stock resource harvester. The differ
 | drill         | the drill transform                                                         |         |
 +---------------+-----------------------------------------------------------------------------+---------+
 
--------
-
 Laboratory
 ----------
 The part transforms non-transmissible science samples into transmissible science data over time.
@@ -346,8 +331,6 @@ The part transforms non-transmissible science samples into transmissible science
 +---------------+---------------------------------------------------------+
 | researcher    | required crew for analysis, in the format *trait@level* |
 +---------------+---------------------------------------------------------+
-
--------
 
 PlannerController
 -----------------
@@ -363,13 +346,11 @@ Some modules do not offer any way to toggle them on and off in the VAB/SPH and t
 | considered | default button state                 | false   |
 +------------+--------------------------------------+---------+
 
--------
-
 ProcessController
 -----------------
 The part has resource processing capabilities. This module allows the implementation of a scheme to provide converter-like modules on a vessel, while keeping the computation independent of the number of individual converters.
 
-The trick is by using a `Process <profile.html#process>`_ which uses a hidden pseudo-resource created ad-hoc e.g. \_WaterRecycler\_.
+The trick is by using a process_ which uses a hidden pseudo-resource created ad-hoc e.g. \_WaterRecycler\_.
 
 This module then adds that resource to its part automatically, and provides a way to *start/stop* the process by a part UI button. Under the hood, starting and stopping the process is implemented by merely setting the resource flow to true and false respectively.
 
@@ -388,8 +369,6 @@ This module then adds that resource to its part automatically, and provides a wa
 +----------+----------------------------------+---------+
 | running  | start the process by default     | false   |
 +----------+----------------------------------+---------+
-
--------
 
 Reliability
 -----------
@@ -412,8 +391,6 @@ The part has the capability of module failure. This module disables other module
 +------------+--------------------------------------------------------------------------+------------+
 | extra_mass | extra mass for high-quality, in proportion of part mass                  | 0.0        |
 +------------+--------------------------------------------------------------------------+------------+
-
--------
 
 Sensor
 ------
@@ -441,11 +418,9 @@ The types of sensors available are.
 | gravioli    | number of negative gravioli particles detected                                   |
 +-------------+----------------------------------------------------------------------------------+
 
--------
-
 Patch injection
 ---------------
-Enabled features are specified by the user in the `Settings <../settings.html>`_ file and are detected automatically from the modifiers used in the current profile. They are then used to inject MM patches on-the-fly at loading time, so that it is possible to do conditional MM patching depending on the features enabled by using **:NEEDS[FeatureXXX]**. Likewise it is possible to use **:NEEDS[ProfileXXX]** to do conditional MM patching depending on the current profile.
+Enabled features are specified by the user in the settings_ file and are detected automatically from the modifiers used in the current profile. They are then used to inject MM patches on-the-fly at loading time, so that it is possible to do conditional MM patching depending on the features enabled by using **:NEEDS[FeatureXXX]**. Likewise it is possible to use **:NEEDS[ProfileXXX]** to do conditional MM patching depending on the current profile.
 
 +--------------+---------------------------------+-----------------------------------------------+
 | FEATURE      | HOW IT IS DEFINED               | WHAT DOES IT ENABLE                           |
