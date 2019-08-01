@@ -1,7 +1,5 @@
 .. _settings: ../Settings
 
-Profiles
---------
 A profile is a named set of rules, supplies and processes. Multiple profiles can coexist in the same install and can be defined anywhere inside the GameData folder. At any time only the one specified in the Profile parameter in settings_ is used.
 
 Supply
