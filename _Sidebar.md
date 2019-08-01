@@ -1,7 +1,7 @@
 [contributing]: https://github.com/Kerbalism/Kerbalism/blob/master/CONTRIBUTING.md
 
 * [Introduction](Home)
-* [Installation & FAQ](Faq)
+* [Installation & FAQ](Installation-and-FAQ)
 * [Mod compatibility](Mod-Support)
 * [Contributing][contributing]
 * [About](About)
