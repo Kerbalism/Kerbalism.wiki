@@ -7,17 +7,17 @@
 
 <details><summary>Play guide</summary>
 
-[Basic tutorial](Basic-Tutorial)\
-[GUI](GUI)\
-[Life support](Life-Support)\
-[Habitat](Habitat)\
-[Environment](Environment)\
-[Resources](Resources)\
-[Science](Science)\
-[Signal](Signal)\
-[Reliability](Reliability)\
-[Automation](Automation)\
-[Parts](Parts)
+* [Basic tutorial](Basic-Tutorial)
+* [GUI](GUI)
+* [Life support](Life-Support)
+* [Habitat](Habitat)
+* [Environment](Environment)
+* [Resources](Resources)
+* [Science](Science)
+* [Signal](Signal)
+* [Reliability](Reliability)
+* [Automation](Automation)
+* [Parts](Parts)
 </details>
 
 <details><summary>Technical guide</summary>
