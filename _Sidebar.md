@@ -5,7 +5,7 @@
 * [Contributing](Faq)
 * [About](About)
 
-<details><summary>Play guide</summary>
+<details><summary><b>Play guide</b></summary><br/>
 
 * [Basic tutorial](Basic-Tutorial)
 * [GUI](GUI)
@@ -20,19 +20,19 @@
 * [Parts](Parts)
 </details>
 
-<details><summary>Technical guide</summary>
+<details><summary><b>Technical guide</b></summary><br/>
 
-[Settings](Settings)\
-[Profile](Profile)\
-[PartModules](PartModules)\
-[Background simulation](Background-Simulation)\
-[Radiation](Radiation)
+* [Settings](Settings)
+* [Profile](Profile)
+* [PartModules](PartModules)
+* [Background simulation](Background-Simulation)
+* [Radiation](Radiation)
 </details>
 
-<details><summary>Development</summary>
+<details><summary><b>Development</b></summary><br/>
 
-[Parts-Needed](Parts-Needed)\
-[Satellite-Contracts](Satellite-Contracts)\
-[Science-System](Science-System)\
-[Supporting-Science-Mods](Supporting-Science-Mods)
+* [Parts-Needed](Parts-Needed)
+* [Satellite-Contracts](Satellite-Contracts)
+* [Science-System](Science-System)
+* [Supporting-Science-Mods](Supporting-Science-Mods)
 </details>
