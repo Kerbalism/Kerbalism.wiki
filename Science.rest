@@ -2,13 +2,9 @@ The science system in Kerbalism is very different from how you know it in KSP. S
 
 While this doesn't sound like a big thing, it will change the way you build vessels, it will change the way you plan your missions and it will force you to make tough decisions. You will have to choose which experiments to run, because you won't be able to run them all at the same time. Sometimes you will have to delete valuable data to be able to collect new science. And you will have to come up with engineering solutions for problems you never had before. Or when was the last time you had to sustain a base with crew for months, submerged at least 100m deep on the ocean floor?
 
-----------
-
 Transmission
 ------------
 Science results can be flagged for transmission home and they will be sent to DSN at the first opportunity. The transmission happens over time, even when the vessels are unloaded. Transmission times can range from mere seconds to years, depending on the size of the file transmitted and the transmission rate of the connection.
-
-----------
 
 Samples
 -------
@@ -17,13 +13,9 @@ Some experiment results are not transmissible, these are considered samples and 
 
 Samples have mass. Some Experiments like the Goo Container contain just a few grams of sampling material (mystery goo) that is used up while the goo observation takes place. Once the sampling material is used up, the experiment cannot be rerun. Other experiments will collect samples from the atmosphere or the surface. A surface sample for example will collect 25kg of mass that should be accounted for when it needs to be hauled off the surface.
 
-----------
-
 Supported experiments
 ---------------------
 The Science system supports stock experiments and other experiments that use the Science Dialog. Stock experiments get some tweaks, the data is transmissible completely or not at all, situation and biome combinations have been altered, the need to repeat the same experiment in a situation multiple times has been removed and the science credits returned have been rebalanced.
-
-----------
 
 Tips
 ----
@@ -39,4 +31,4 @@ Tips
 * **How Much?** Generally the longer it takes and the more electrical charge it uses the more science reward you'll get. Those difficult experiments are worth doing.
 * **Automate** Just like everything else in Kerbalism those science experiments can be set to turn on and off depending on situation. Check the auto tab of the Kerbalism panel in flight.
 * **Polar Orbits** You can run biome dependent experiments on a probe in polar orbit. That way your experiment will fly over all the biomes and collect data for all of them.
-----------
+
