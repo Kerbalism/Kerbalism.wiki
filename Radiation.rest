@@ -1,11 +1,10 @@
-.. _radiation:
+.. _settings: ../Settings
+.. |RadiationField| image:: ../common_img/rdr/radiation-fields-0.png
 
 Modding Kerbalism's Radiation Models
 ====================================
 
-.. image:: common_img/rdr/radiation-fields-0.png
-
-------
+|RadiationField|
 
 Radiation Model
 ---------------
@@ -93,5 +92,5 @@ The *RadiationBody* associates a *RadiationModel* to a celestial body and define
 | reference       | Index of the body used to determine radiation fields orientation | 0       |
 +-----------------+------------------------------------------------------------------+---------+
 
-Radiation is *computed* at a point by walking the *body chain* and summing all contributions for that point from all the fields overlapping with that point. When the top of the chain is reached the radiation value parameter *ExternRadiation* from the `Settings <../settings.html>`_ file is added.
+Radiation is *computed* at a point by walking the *body chain* and summing all contributions for that point from all the fields overlapping with that point. When the top of the chain is reached the radiation value parameter *ExternRadiation* from the settings_ file is added.
 
