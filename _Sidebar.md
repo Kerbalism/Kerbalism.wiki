@@ -8,7 +8,7 @@
 
 <details><summary><b>Play guide</b></summary><br/>
 
-* [Basic tutorial](Basic-Tutorial)
+* [So, you're about to go to Mun?](Basic-Tutorial)
 * [GUI](GUI)
 * [Life support](Life-Support)
 * [Habitat](Habitat)
