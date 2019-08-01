@@ -1,12 +1,9 @@
 .. _settings: ../Settings
-.. |RadiationField| image:: ../common_img/rdr/radiation-fields-0.png
-
-Modding Kerbalism's Radiation Models
-====================================
+.. |RadiationField| image:: common_img/rdr/radiation-fields-0.png
 
 |RadiationField|
 
-Radiation Model
+Modding Kerbalism's Radiation Model
 ---------------
 A *RadiationModel* defines the signed distance function parameters that determine the shapes of the inner belt, outer belt and magnetopause. The model can be assigned to one or more celestial bodies using *RadiationBody*.
 
@@ -69,8 +66,6 @@ All values are in body radii.
 +--------------------+-------------------------------------------------------------------------------+---------+
 | pause_quality      | Quality of border for rendering purposes, only influence pre-computation time | 20.0    |
 +--------------------+-------------------------------------------------------------------------------+---------+
-
-------
 
 Radiation Body
 --------------
