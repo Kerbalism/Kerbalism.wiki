@@ -9,8 +9,6 @@ Temperatures in space range from ridiculously low to extremely high. The tempera
 
 The temperature is then obtained according to the `Stefan-Boltzmann law <https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law>`_ assuming the vessel is a perfect `black body <https://en.wikipedia.org/wiki/Black_body>`_. Inside an atmosphere, the stock atmospheric temperature model is used instead.
 
-----------
-
 Radiation
 ---------
 Celestial bodies interact in complex ways with radiation. Some have a magnetopause that shields radiation. Others have regions populated by extremely charged particles. The magnetopause is simply a sphere, possibly deformed along the body->star vector to define a magnetotail.
