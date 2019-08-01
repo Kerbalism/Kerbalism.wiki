@@ -16,7 +16,7 @@
 * [Environment & radiation](PlayGuide-++-Environment)
 * [Processes and resources](PlayGuide-++-Resources)
 * [Science](PlayGuide-++-Science)
-* [Signal](PlayGuide-#-Signal)
+* [Signal](PlayGuide-~-Signal)
 * [Reliability](PlayGuide-++-Reliability)
 * [Automation](PlayGuide-++-Automation)
 * [Parts](PlayGuide-++-Parts)
