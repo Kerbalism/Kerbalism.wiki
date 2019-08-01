@@ -1,8 +1,13 @@
-[**Home**](Home)\
-[**Installation**](Faq)\
-[**Mod compatibility**](Faq)\
-[**FAQ and support**](Faq)\
-[**Contributing**](Faq)\
+[**Home**](Home)
+
+[**Installation**](Faq)
+
+[**Mod compatibility**](Faq)
+
+[**FAQ and support**](Faq)
+
+[**Contributing**](Faq)
+
 [**About**](About)
 
 <details><summary>Play guide</summary>
