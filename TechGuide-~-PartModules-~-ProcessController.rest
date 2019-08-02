@@ -1,3 +1,5 @@
+.. _process: TechGuide-~-Profile#process
+
 ProcessController
 -----------------
 The part has resource processing capabilities. This module allows the implementation of a scheme to provide converter-like modules on a vessel, while keeping the computation independent of the number of individual converters.
