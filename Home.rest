@@ -1,5 +1,3 @@
-.. _index:
-
 |Kerbalism|
 
 Welcome to Kerbalism
@@ -7,7 +5,7 @@ Welcome to Kerbalism
 Hundreds of Kerbals were killed in the making of this mod.
 ----------------------------------------------------------
 
-|docs| |build|
+|build|
 
 INTRODUCTION
 ------------
@@ -170,11 +168,6 @@ unloaded vessels, fixing of timewarp issues in loaded vessels, the ability to di
 and also the means to start and stop the module in an automation script.
 
 .. |Kerbalism| image:: common_img/banner.png
-
-.. |docs| image:: https://readthedocs.org/projects/kerbalism/badge/?version=latest
-    :alt: Documentation Status
-    :scale: 100%
-    :target: https://kerbalism.readthedocs.io/en/latest/?badge=latest
 
 .. |build| image:: https://travis-ci.com/steamp0rt/Kerbalism.svg?style=flat-square&branch=master
     :alt: Build Status
