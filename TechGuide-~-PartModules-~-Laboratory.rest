@@ -1,0 +1,13 @@
+Laboratory
+----------
+The part transforms non-transmissible science samples into transmissible science data over time.
+
++---------------+---------------------------------------------------------+
+| PROPERTY      | DESCRIPTION                                             |
++===============+=========================================================+
+| ec_rate       | EC consumed per-second                                  |
++---------------+---------------------------------------------------------+
+| analysis_rate | analysis speed in Mb/s                                  |
++---------------+---------------------------------------------------------+
+| researcher    | required crew for analysis, in the format *trait@level* |
++---------------+---------------------------------------------------------+
