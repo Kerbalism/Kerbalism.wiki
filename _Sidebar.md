@@ -24,8 +24,6 @@
 
 <details><summary><b>Technical guide</b></summary><br/>
 
-https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-MM-Patch-Injection
-
 * [Settings](TechGuide-~-Settings)
 * [Profile](TechGuide-~-Profile)
 * [MM patch injection](TechGuide-~-MM-Patch-Injection)
