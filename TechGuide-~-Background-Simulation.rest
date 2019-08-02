@@ -57,11 +57,7 @@ Supported PartModules
 
 Solar panels
 ------------
-We have a "patcher module", *SolarPanelFixer* that override the simulation of EC generation for all supported solar panels (stock, NFS, SSTU...). This module uses our own  raytracing, solar flux and atmospheric simulations in order to provide realistic and consistent output at high timewarp speeds for loaded and unloaded vessels.
-
-Solar panels on unloaded vessels are considered in the same orientation as the last time they were loaded to simulate a sun-relative attitude keeping behavior.
-
-This module also support Kopernicus-modified systems with multi-star tracking and selection.
+We have a "patcher module", *SolarPanelFixer* that override the EC generation for all supported solar panels (stock, NFS, SSTU...). This module uses our own raytracing, solar flux and atmospheric simulations in order to provide realistic and consistent output at high timewarp speeds for loaded and unloaded vessels. See the partmodules documentation for details.
 
 Algorithm details
 -----------------
