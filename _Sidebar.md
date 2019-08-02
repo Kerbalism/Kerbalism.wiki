@@ -24,11 +24,30 @@
 
 <details><summary><b>Technical guide</b></summary><br/>
 
+https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-MM-Patch-Injection
+
 * [Settings](TechGuide-~-Settings)
 * [Profile](TechGuide-~-Profile)
-* [PartModules](TechGuide-~-PartModules)
+* [MM patch injection](TechGuide-~-MM-Patch-Injection)
 * [Background simulation](TechGuide-~-Background-Simulation)
 * [Radiation](TechGuide-~-Radiation)
+* PartModules
+  * [Comfort](TechGuide-~-PartModules-~-Comfort)
+  * [Configure](TechGuide-~-PartModules-~-Configure)
+  * [Emitter](TechGuide-~-PartModules-~-Emitter)
+  * [Experiment](TechGuide-~-PartModules-~-Experiment)
+  * [GravityRing](TechGuide-~-PartModules-~-GravityRing)
+  * [Greenhouse](TechGuide-~-PartModules-~-Greenhouse)
+  * [Habitat](TechGuide-~-PartModules-~-Habitat)
+  * [HardDrive](TechGuide-~-PartModules-~-HardDrive)
+  * [Harvester](TechGuide-~-PartModules-~-Harvester)
+  * [Laboratory](TechGuide-~-PartModules-~-Laboratory)
+  * [PlannerController](TechGuide-~-PartModules-~-PlannerController)
+  * [ProcessController](TechGuide-~-PartModules-~-ProcessController)
+  * [Reliability](TechGuide-~-PartModules-~-Reliability)
+  * [Sensor](TechGuide-~-PartModules-~-Sensor)
+  * [SolarPanelFixer](TechGuide-~-PartModules-~-SolarPanelFixer)
+
 </details>
 
 <details><summary><b>Development</b></summary><br/>
