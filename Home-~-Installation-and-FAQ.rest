@@ -56,7 +56,7 @@ This mod is released under the Unlicense_, which mean it's in the public domain.
 .. _CONTRIBUTING.md: https://github.com/Kerbalism/Kerbalism/blob/master/CONTRIBUTING.md
 .. _Kerbalism KSP forums thread: https://forum.kerbalspaceprogram.com/index.php?/topic/172400-131144-kerbalism-v171/
 .. _GitHub Kerbalism Issues: https://github.com/Kerbalism/Kerbalism/issues
-.. _Kerbalism modules: ../TechGuide-~-PartModules
+.. _Kerbalism modules: TechGuide-~-PartModules
 .. _System/API.cs: https://github.com/Kerbalism/Kerbalism/blob/master/src/System/API.cs
 .. _Unlicense: https://github.com/Kerbalism/Kerbalism/blob/master/LICENSE
 
