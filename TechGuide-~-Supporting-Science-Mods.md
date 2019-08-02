@@ -1,23 +1,5 @@
 Making a science mod work with Kerbalism needs a bit of configuration, because there are some numbers that you'll have to come up with. Like how much EC a sensor uses, how much data it generates, how long its going to take, the stuff that stock science doesn't have. It's not too hard, but it's a bit of work to do.
 
-## Supported mods
-
-The configuration files for supported mods are in `GameData/KerbalismConfig/System/ScienceRework/ModSupport`. 
-
-Currently, these mods are supported (in no particular order):
-* CommunityTechTree
-* ProbesBeforeCrew
-* UnkerballedStart
-* SCANSat
-* SSPX
-* SoundingRockets
-* UniversalStorage2
-* DMagicOrbitalScience
-* NearFutureTech
-* RestockPlus
-* SampleReturnCapsule
-* StationScience
-
 ## Adding a new mod
 
 If you would like to add support for another mod to Kerbalism, or maybe want to add Kerbalism configurations to your own mod, I suggest you copy one of the files in `GameData/KerbalismConfig/System/ScienceRework/ModSupport` and start from there. `StationScience.cfg` looks like it's a good start. Please try to follow the configuration principle in those files, they're there for a reason.
