@@ -50,7 +50,7 @@ To inflate an inflatable habitat on a celestial body surface with breathable atm
 
 Comforts
 --------
-Comforts are provided by some vessel conditions, and parts implementing the `Comfort <PlayGuide-~-Habitat#comforts>`_ module.
+Comforts are provided by some vessel conditions, and parts implementing the `Comfort <TechGuide-~-PartModules-~-Comfort>`_ module.
 
 +-------------+---------------------------------------------------------------+---------------+
 | COMFORT     | CONDITION                                                     | PART          |
