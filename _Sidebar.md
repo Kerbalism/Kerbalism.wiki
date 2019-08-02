@@ -29,6 +29,7 @@
 * [MM patch injection](TechGuide-~-MM-Patch-Injection)
 * [Background simulation](TechGuide-~-Background-Simulation)
 * [Radiation](TechGuide-~-Radiation)
+* [Supporting Science Mods](TechGuide-~-Supporting-Science-Mods)
 * PartModules
   * [Comfort](TechGuide-~-PartModules-~-Comfort)
   * [Configure](TechGuide-~-PartModules-~-Configure)
@@ -52,5 +53,4 @@
 
 * [Parts-Needed](Dev-~-Parts-Needed)
 * [Satellite-Contracts](Dev-~-Satellite-Contracts)
-* [Supporting-Science-Mods](Dev-~-Supporting-Science-Mods)
 </details>
