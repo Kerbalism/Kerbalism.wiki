@@ -1,0 +1,19 @@
+HardDrive
+---------
+The part has an interface to access the vessel hard drive, where the science data files are stored.
+Only one HardDrive module can be defined per part.
+
++----------------+------------------------------------------------------------+---------+
+| PROPERTY       | DESCRIPTION                                                | DEFAULT |
++================+============================================================+=========+
+| dataCapacity   | Storage capacity for transmissible data, in Mb (=Mib)      | 102400  |
++----------------+------------------------------------------------------------+---------+
+| sampleCapacity | Capacity for experiment samples, in slots (=Mib).          | 100     |
+|                | Note that Kerbalism will not display sample sizes in Mb,   |         |
+|                | but uses a virtual size unit instead (slots, bags) (TBD)   |         |
++----------------+------------------------------------------------------------+---------+
+| title          | Name displayed in file manager                             |         |
++----------------+------------------------------------------------------------+---------+
+| experiment_id  | If set, restricts write access to the experiment with that |         |
+|                | id ON THE SAME PART with the given experiment_id.          |         |
++----------------+------------------------------------------------------------+---------+
