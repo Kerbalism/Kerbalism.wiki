@@ -52,7 +52,7 @@ Hooks experiments into the Kerbalism science system.
 +-----------------------+-------------------------------------------------------------+---------------+
 
 **Crew** specifications (used in crew_operate, crew_reset or crew_prepare as well as in some
-other Kerbalism mods) have to be given according to `true|trait|[trait]@level`
+other Kerbalism modules) have to be given according to `true|trait|[trait]@level`
 
 Examples:
 
