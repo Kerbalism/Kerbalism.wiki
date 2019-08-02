@@ -4,9 +4,8 @@ This allow consistent simulation of complex resource chains no matter if the ves
 For it to work correctly, this require explicit code support for all stock and other mods modules.
 Using unsupported or partially supported resource producers/consumers in your game can have the following consequences :
 
-- Producers and consumers of resources will not be simulated in the background.
-- Consumers of resources may not work correctly if they use the stock post-facto simulation.
-- Producers of resources will prevent loaded vessels from timewarping faster than 1000x. 
+- For unsupported modules, producers and consumers of resources will not be simulated in the background.
+- **Producers** of resources will prevent loaded vessels from timewarping faster than 1000x if the resource is also consumed or produced by the Kerbalism resource simulation.
 
 This last limitation can be disabled ("EnforceCoherency" in settings.cfg), not recommended unless you are sure that the unsupported producer is using a non-critical resource for the life support resource chain.
 
