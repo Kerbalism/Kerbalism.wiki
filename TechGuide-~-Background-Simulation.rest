@@ -1,3 +1,6 @@
+Resources simulation
+------------
+
 Kerbalism use it's own resource processing system to overcome the limitations of the stock system.
 This allow consistent simulation of complex resource chains no matter if the vessel is loaded or not and no matter what the timewarp speed is.
 
