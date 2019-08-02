@@ -1,5 +1,5 @@
 Most mods work together with Kerbalism, others don't. Such is life. For a complete list of supported mods have a
-look inside the `Support folder`_. Some of the interactions deserve a special mention though:
+look inside the [support folder](https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Support). Some of the interactions deserve a special mention though:
 
 SCANsat
 -------
@@ -32,4 +32,17 @@ OPM/RSS/NewHorizons
 -------------------
 - custom radiation definitions for these planet packs are provided
 
-.. _Support folder: https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Support
+# Mods supported by the science system
+
+* CommunityTechTree
+* ProbesBeforeCrew
+* UnkerballedStart
+* SCANSat
+* SSPX
+* SoundingRockets
+* UniversalStorage2
+* DMagicOrbitalScience
+* NearFutureTech
+* RestockPlus
+* SampleReturnCapsule
+* StationScience
