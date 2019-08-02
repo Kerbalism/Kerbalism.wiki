@@ -1,0 +1,43 @@
+Greenhouse
+----------
+The part simulates a greenhouse. The crop grows over time, then it is harvested as a resource. Growth has lighting requirements that can be satisfied from the environment and/or the integrated lamps. Additional requirements can be specified, such as input resources, minimal pressure and maximal radiation. By-product resources can be produced.
+
++---------------------+-------------------------------------------------------------------------------------------------+
+| PROPERTY            | DESCRIPTION                                                                                     |
++=====================+=================================================================================================+
+| crop_resource       | name of resource produced by harvests                                                           |
++---------------------+-------------------------------------------------------------------------------------------------+
+| crop_size           | amount of resource produced by harvests                                                         |
++---------------------+-------------------------------------------------------------------------------------------------+
+| crop_rate           | growth per-second when all conditions apply                                                     |
++---------------------+-------------------------------------------------------------------------------------------------+
+| ec_rate             | EC/s consumed by the lamp at max capacity, set to 0 to disable the lamp                         |
++---------------------+-------------------------------------------------------------------------------------------------+
+| light_tolerance     | minimum lighting flux required for growth, in W/m^2                                             |
++---------------------+-------------------------------------------------------------------------------------------------+
+| pressure_tolerance  | minimum pressure required for growth, in sea level atmospheres (optional)                       |
++---------------------+-------------------------------------------------------------------------------------------------+
+| radiation_tolerance | maximum radiation allowed for growth in rad/s, considered after shielding is applied (optional) |
++---------------------+-------------------------------------------------------------------------------------------------+
+| lamps               | object with emissive texture used to represent intensity graphically                            |
++---------------------+-------------------------------------------------------------------------------------------------+
+| shutters            | animation to manipulate shutters                                                                |
++---------------------+-------------------------------------------------------------------------------------------------+
+| plants              | animation to represent plant growth graphically                                                 |
++---------------------+-------------------------------------------------------------------------------------------------+
+
+Resource requirements and by-products (other than EC for the lamps) are specified using the stock *resHandler* specification
+
+.. code-block:: C#
+
+	INPUT_RESOURCE
+	{
+	  name = Water
+	  rate = 0.00023148
+	}
+
+	OUTPUT_RESOURCE
+	{
+	  name = Oxygen
+	  rate = 0.00463
+	}
