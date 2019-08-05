@@ -2,6 +2,7 @@
 
 ## Most important:
 
+* Hard drives. Currently we add storage capacity to the KER tape recorder and the KER chip, but we can't tech-gate those without breaking other people's saved vessels.
 * Better parts for the chemical plant and external ECLSS modules. Currently we're using a scaled stock ISRU model with adjusted textures. Better for life support system and chemical processors. Less bulky ones.
 * The existing supply containers need a texture revamp. The small supply container doesn't look anything like the bigger ones, and the bigger ones look like someone tried to wipe dirt off a cogwheel.
 
