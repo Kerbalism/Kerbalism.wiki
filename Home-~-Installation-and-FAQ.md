@@ -49,7 +49,7 @@ Don't combine packs unless there is explicit instructions to do so.
 
 ## Mod compatibility and support
 
-Kerbalism does custom stuff. In some cases this break compatibility with other mods. For a lot of them, we provide support code and configuration files. However in some cases there is too much feature overlap or support is too complex to implement.
+Kerbalism does custom stuff. In some cases this break compatibility with other mods. For a lot of them, we provide support code and configuration files. However sometimes there is too much feature overlap or support is too complex to implement.
 
 See the (WIP) **[mod compatibility]** list, and you can also check the Support folder.
 
