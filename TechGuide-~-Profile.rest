@@ -81,7 +81,7 @@ A rule describes a mechanic that increments an accumulator per-kerbal based on t
 
 Process
 -------
-Processes are 'vessel-wide' resource producers/consumers, with rates that can be influenced by the environment, habitat conditions, and level of resources.
+Processes are 'vessel-wide' resource producers/consumers, with rates that can be influenced by the environment, habitat conditions, and level of resources. All processes will be added to the vessel. To allow players to control a process, use a pseudo-resource as modifier and add ProcessControler PartModules.
 
 +----------------+----------------------------------------------------------------------------------------+---------+
 | PROPERTY       | DESCRIPTION                                                                            | DEFAULT |
