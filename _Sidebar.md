@@ -1,9 +1,11 @@
-[contributing]: https://github.com/Kerbalism/Kerbalism/blob/master/CONTRIBUTING.md
+[Contributing]: https://github.com/Kerbalism/Kerbalism/blob/master/CONTRIBUTING.md
+[Changelog]: https://github.com/Kerbalism/Kerbalism/blob/master/CHANGELOG.md
 
 * [Introduction](Home)
 * [Installation & FAQ](Home-~-Installation-and-FAQ)
 * [Mod compatibility](Home-~-Mod-Support)
-* [Contributing][contributing]
+* [Changelog]
+* [Contributing]
 * [About](Home-~-About)
 
 <details><summary><b>Play guide</b></summary><br/>
