@@ -15,6 +15,11 @@ In addition to this list, you can have a look inside the [support folder](https:
 - **USI-MKS** : Some USI parts sub-mods are supported, but the MKS features are removed. There is too much feature overlap, integration is not possible.
 - **RP-0/RP-1** : Support is provided by [ROKerbalism](https://github.com/Standecco/ROKerbalism), a third-party configuration pack.
 
+## Compatibility list
+List of supported, compatible and incompatible mods. The version is the one against which support configs were made or updated, or the last tested version.
+
+If you encounter an issue with a mod, please let us know on the [official Discord] or report it on [GitHub issues].
+
 ## Tech trees
 | Mod                   | Version  | Compatibility | Notes |
 |-----------------------|----------|---------------|-------|
@@ -109,3 +114,11 @@ TODO : add those to the tables
 * RestockPlus
 * SampleReturnCapsule
 * StationScience
+
+[Github releases]: https://github.com/Kerbalism/Kerbalism/releases
+[Github wiki]: https://github.com/Kerbalism/Kerbalism/wiki
+[GitHub issues]: https://github.com/Kerbalism/Kerbalism/issues
+[Mod Compatibility]: https://github.com/Kerbalism/Kerbalism/wiki/Home-~-Mod-Support
+[System/API.cs]: https://github.com/Kerbalism/Kerbalism/blob/master/src/System/API.cs
+[KSP forums thread]: https://forum.kerbalspaceprogram.com/index.php?/topic/172400-131144-kerbalism-v171/
+[official Discord]: https://discord.gg/3JAE2JE
