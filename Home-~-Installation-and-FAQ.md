@@ -18,9 +18,9 @@ Make sure to install exactly one configuration pack only, don't combine packs un
 - [SIMPLEX Living](https://spacedock.info/mod/2067) by theJesuit
 
 #### Summary : "GameData" folder required contents
-- `CommunityResourcePack` (folder)\
-- `Kerbalism` (folder)\
-- `KerbalismConfig` (folder, can be replaced by a third-party config pack)\
+- `CommunityResourcePack` (folder)
+- `Kerbalism` (folder)
+- `KerbalismConfig` (folder, can be replaced by a third-party config pack)
 - `ModuleManager.X.X.X.dll` (file)
 
 ## Documentation, help and bug-reporting
