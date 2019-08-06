@@ -34,7 +34,7 @@ Make sure to install exactly one configuration pack only, don't combine packs un
 - You **found a bug** ?
   - Maybe it's related to another mod ? Check the [Mod Compatibility] page.
   - Maybe it's a known issue ? Check the [GitHub issues] and ask on the [official Discord].
-  - Try to reproduce it consistently, take screenshots, save your KSP.log file after triggering the bug.
+  - Try to reproduce it consistently, take screenshots, save your KSP.log file.
 
 - You want to **report a bug** ?
 
