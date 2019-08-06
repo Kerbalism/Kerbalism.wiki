@@ -51,7 +51,7 @@ Don't combine packs unless there is explicit instructions to do so.
 
 Kerbalism does custom stuff. In some cases this break compatibility with other mods. For a lot of them, we provide support code and configuration files. However sometimes there is too much feature overlap or support is too complex to implement.
 
-See the (WIP) **[mod compatibility]** list, and you can also check the Support folder.
+See the **[mod compatibility]** list, and you can also check the Support folder.
 
 #### Creating support configs for my part mod
 
