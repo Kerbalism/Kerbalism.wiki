@@ -85,16 +85,16 @@ In addition to this list, you can have a look inside the [support folder](https:
 | Tweakscale              | ?        | Supported        | Plugin is compatible. Config tweaks for habitat surface/volume scaling, other things may not be balanced.                                                         |
 
 ## Planet packs
-|  Mod                            | Version  | Compatibility | Notes                                     |
-| ------------------------------- | -------- | ------------- | ----------------------------------------- |
-| RSS (Real Solar System)         | 16.2     | Supported     | Support configs for radiation definitions |
-| BeyondHome                      | Apr 2019 | Supported     | Support configs for radiation definitions |
-| ExtraSolar                      | Jul 2018 | Supported     | Support configs for radiation definitions |
-| Gameslinx Planet Overhaul (GPO) | Nov 2018 | Supported     | Support configs for radiation definitions |
-| New Horizons                    | Nov 2018 | Supported     | Support configs for radiation definitions |
-| Outer Planets (OPM)             | Jul 2018 | Supported     | Support configs for radiation definitions |
-| Quarter Sized Real Solar System | 1.0      | Supported     | Support configs for radiation definitions |
-| Stock Size Real Solar System    | 0.0.3.1  | Supported     | Support configs for radiation definitions |
+|  Mod                            | Version  | Compatibility | Notes                 |
+| ------------------------------- | -------- | ------------- | --------------------- |
+| RSS (Real Solar System)         | 16.2     | Supported     | Radiation definitions |
+| BeyondHome                      | Apr 2019 | Supported     | Radiation definitions |
+| ExtraSolar                      | Jul 2018 | Supported     | Radiation definitions |
+| Gameslinx Planet Overhaul (GPO) | Nov 2018 | Supported     | Radiation definitions |
+| New Horizons                    | Nov 2018 | Supported     | Radiation definitions |
+| Outer Planets (OPM)             | Jul 2018 | Supported     | Radiation definitions |
+| Quarter Sized Real Solar System | 1.0      | Supported     | Radiation definitions |
+| Stock Size Real Solar System    | 0.0.3.1  | Supported     | Radiation definitions |
 
 ## Science mods
 |  Mod                       | Version | Compatibility | Notes                                |
