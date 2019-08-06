@@ -47,11 +47,11 @@ Don't combine packs unless there is explicit instructions to do so.
   - Steps to reproduce : ...
   - Download link to my KSP.log and Screenshots
 
-## Mod compatibility and support
+## [Mod compatibility] and support
 
 Kerbalism does custom stuff. In some cases this break compatibility with other mods. For a lot of them, we provide support code and configuration files. However sometimes there is too much feature overlap or support is too complex to implement.
 
-See the **[mod compatibility]** list, and you can also check the Support folder.
+See the **[mod compatibility]** page for the full support list.
 
 #### Creating support configs for my part mod
 
