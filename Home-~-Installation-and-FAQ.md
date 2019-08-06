@@ -1,6 +1,6 @@
 ## Downloads and installation
 
-**Download on [Github releases]**, two packages are available :
+**Download on [Github releases].** Since version 3.0, two packages are available :
 - **Kerbalism** is the core plugin, always required.
 - **KerbalismConfig** is the default configuration pack.\
   It can be be replaced by other packs distributed elsewhere.
@@ -41,11 +41,7 @@ Don't combine packs unless there is explicit instructions to do so.
 - You want to **report a bug** ?
 
   Report it on [Github issues] (preferred) or in the [KSP forums thread] (we don't go there often).\
-  A good bug report contain all this :
-  - Expected behavior : ...
-  - What is happening : ...
-  - Steps to reproduce : ...
-  - Download link to my KSP.log and Screenshots
+  A good bug report contain the expected behavior, what is happening, steps to reproduce, download link to your KSP.log and screenshots.
 
 ## [Mod compatibility] and support
 
