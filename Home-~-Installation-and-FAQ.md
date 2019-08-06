@@ -2,7 +2,8 @@
 
 **Download on [Github releases]**, two packages are available :
 - **Kerbalism** is the core plugin, always required.
-- **KerbalismConfig** is the default configuration pack. It can be be replaced by other packs distributed elsewhere.
+- **KerbalismConfig** is the default configuration pack.\
+  It can be be replaced by other packs distributed elsewhere.
 
 **Requirements**
 
@@ -12,7 +13,8 @@
 
 **Third-party configuration packs**
 
-Make sure to install exactly one configuration pack only, don't combine packs unless there is explicit instructions to do so.
+Make sure to install exactly one configuration pack only.\
+Don't combine packs unless there is explicit instructions to do so.
 - [ROKerbalism](https://github.com/Standecco/ROKerbalism) for Realism Overhaul / RP-1 by standecco
 - [SIMPLEX Living](https://spacedock.info/mod/2067) by theJesuit
 
