@@ -6,7 +6,7 @@ This allow consistent simulation of complex resource chains no matter if the ves
 
 The resource simulation is based on **recipes**. They are executed using an iterative algorithm that is **order-less**, **works at arbitrary time steps** and is **not limited by storage capacity**, three major limitations that are present in stock and in most others mods.
 
-For it to work correctly, this require explicit code support for all stock and other mods modules.
+For it to work correctly, explicit code support is required for all stock and other mods modules.
 Using unsupported or partially supported resource producers/consumers in your game can have the following consequences :
 
 - For unsupported modules, producers and consumers of resources will not be simulated in the background.
