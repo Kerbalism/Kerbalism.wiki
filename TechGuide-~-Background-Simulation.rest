@@ -4,7 +4,7 @@ Resources simulation
 Kerbalism use it's own resource processing system to overcome the limitations of the stock system.
 This allow consistent simulation of complex resource chains no matter if the vessel is loaded or not and no matter what the timewarp speed is.
 
-The resource simulation is based on **recipes**. They are executed using an iterative algorithm that is **order-less**, **works at arbitrary time steps** and is **not limited by storage capacity**, three major limitations that are present in stock and usually in most others mods.
+The resource simulation is based on **recipes**. They are executed using an iterative algorithm that is **order-less**, **works at arbitrary time steps** and is **not limited by storage capacity**, three major limitations that are present in stock and in most others mods.
 
 For it to work correctly, this require explicit code support for all stock and other mods modules.
 Using unsupported or partially supported resource producers/consumers in your game can have the following consequences :
