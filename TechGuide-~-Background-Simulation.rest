@@ -61,4 +61,4 @@ We have a "patcher module", *SolarPanelFixer* that override the EC generation fo
 
 Algorithm details
 -----------------
-Dependency information is preserved in *recipes*, all the recipes are executed using an iterative algorithm that is order-less, works at arbitrary time steps and is not limited by storage capacity.
+Dependency information is preserved in *recipes*, all the recipes are executed using an iterative algorithm that is **order-less**, **works at arbitrary time steps** and is **not limited by storage capacity**, three major limitations that are present in stock and usually in most others mods.
