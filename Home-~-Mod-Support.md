@@ -14,11 +14,12 @@ In addition to this list, you can have a look inside the [support folder](https:
 - **USI-MKS** : Some USI parts sub-mods are supported, but the MKS features are removed. There is too much feature overlap, integration is not possible.
 - **RP-0/RP-1** : Support is provided by [ROKerbalism](https://github.com/Standecco/ROKerbalism), a third-party configuration pack.
 
-## Why is Kerbalism messing up with my mods and the stock modules ?
-Kerbalism introduce something that is completely absent from the base game : processing of what happens on unloaded vessels. Unloaded vessels in KSP are a **placeholder object** containing only saved data about the state of the parts and modules.\ 
+## Why is Kerbalism messing with my mods ?
+
+Kerbalism introduce something that is completely absent from the base game : processing of what happens on unloaded vessels. Unloaded vessels in KSP are a **placeholder object** containing only saved data about the state of the parts and modules. 
 The **only** thing that is processed on them is their position. 
 
-To allow our features to work on them we had to recreate everything from scratch, and in particular the **vessel environment conditions evaluation** and the **resource processing system**. We use that to compute the resources consumption and production needed for the life support features. This include ISRU, converters, fuel cells, RTGs...
+To allow our features to work on them we had to recreate everything from scratch, and in particular the **vessel environment conditions evaluation** and the **resource processing system**. We use that to compute the resources consumption and production needed for the life support and others features. This include ISRU, converters, fuel cells, RTGs, reactors...
 
 For that background simulation to work, we can either use our own modules or **hack at runtime** existing (stock and mods) modules and recreate their behavior and rules. This former solution has two major consequences : 
 1. This isn't viable for complex modules and in the case of mods, that mean any change require us to update our support code.
@@ -28,6 +29,8 @@ For that background simulation to work, we can either use our own modules or **h
 So to avoid all these issues and offer a **non-broken game experience**, we often use the first solution : replace stock and mods modules with our own. Depending on what the mod does, we can't always replicate all its features. 
 
 We are constantly improving mod compatibility, but for all the above reasons this is a lot of work. We also have plans to provide a code API so others mods can add support from their side, this is under investigation.
+
+Mod authors are invited to read the [background simulation technical guide](TechGuide-~-Background-Simulation)
 
 ## Compatibility list
 List of supported, compatible and incompatible mods. The version is the one against which support configs were made or updated, or the last tested version.
