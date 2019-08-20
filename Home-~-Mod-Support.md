@@ -30,7 +30,15 @@ This last solution has major drawbacks :
 
 To avoid all these issues and offer a **non-broken game experience**, we often use the first solution : replace stock and mods modules with our own. Depending on what the mod does, we can't always replicate all its features. 
 
-Mod authors are invited to read the [background simulation technical guide](TechGuide-~-Background-Simulation)
+## Creating support configs for mods
+
+If your parts have crew capacity, resource converters, experiments or antennas, you will probably need to create some ModuleManager patches to tweak some values and replace some PartModules with the Kerbalism ones.
+
+In addition to the mod support page, check the technical guide on the [Github wiki], especially the pages on the [profile](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-Profile) and on the [background simulation](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-Background-Simulation).
+
+#### Using the Kerbalism API in my plugin
+
+Have a look at the [System/API.cs] source code on GitHub. Raise an issue to request more functions.
 
 ## Compatibility list
 List of supported, compatible and incompatible mods. The version is the one against which support configs were made or updated, or the last tested version.
