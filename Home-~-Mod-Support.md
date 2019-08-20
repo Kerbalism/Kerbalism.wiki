@@ -2,12 +2,12 @@ Most mods work together with Kerbalism, others don't. Such is life.
 
 In addition to this list, you can have a look inside the [support folder](https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Support).
 
-#### What can go wrong with mods that are not explicitly supported : 
-- Parts that don't use any custom plugin (*.dll file) will be usually fine.
-- Parts that have crew capacity will work, but can be unbalanced (surface/volume, comforts bonuses...)
-- Parts that have custom experiments may have issues and the data sizes of the experiments may be unbalanced.
-- Parts that have stock resource generators or converters can prevent you from timewarping faster than 1000x
-- Parts that have custom resource generators or converters will get the same restriction, and they will not get any background processing, and it's likely they will cause other issues.
+#### Things can go wrong with not explicitly mods. Parts with...
+- No custom plugin usage (*.dll file) will usually be fine.
+- Crew capacity can be unbalanced (surface/volume, comforts bonuses...)
+- Custom experiments may have issues and unbalanced experiment data sizes.
+- **Stock** resource generators or converters can prevent you from timewarping faster than 1000x
+- **Custom** resource generators or converters will get the same restriction, will not have any background processing and may cause other issues
 
 ## Major incompatible mods
 - All **life support mods** (TAC-LS, USI-LS, Snacks...)
