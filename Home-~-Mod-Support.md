@@ -28,8 +28,6 @@ For that background simulation to work, we can either use our own modules or **h
 
 To avoid all these issues and offer a **non-broken game experience**, we often use the first solution : replace stock and mods modules with our own. Depending on what the mod does, we can't always replicate all its features. 
 
-We are constantly improving mod compatibility, but for all the above reasons this is a lot of work.
-
 Mod authors are invited to read the [background simulation technical guide](TechGuide-~-Background-Simulation)
 
 ## Compatibility list
