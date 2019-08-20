@@ -100,11 +100,16 @@ designing missions without the luxury of stopping the flow of time. No suspensio
 
 The environment of space is modeled in a simple yet effective way. Temperature is calculated using the direct solar
 flux, the indirect solar flux bouncing off from celestial bodies, and the radiative infrared cooling of their surfaces.
+
 The simulation of the latter is especially interesting, and contrary to popular models it is able to reproduce
 satisfactory results for both atmospheric and atmospheric-less worlds. Radiation is implemented using an overlapping
 hierarchy of 3D zones, modeled and rendered using signed distance fields. These are used to simulate inner and outer
 belts, magnetosphere and even the heliopause. Solar weather is represented by Coronal Mass Ejection events, that
 happen sporadically, increase radiation and cause communication blackouts.
+
+<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/rdr/radiation-fields-0.png" alt="Radiation model" height="250">
+
+<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/rdr/radiation-fields-2.png" alt="Radiation model" height="250">
 
 ## HABITAT
 
@@ -170,9 +175,11 @@ communication system is simple, yet it also results in more realistic vessel and
 
 ## SCIENCE
 
+<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/gui/file-manager.png" height="300" align="right">
+
 Experiments don't return their science output instantly, they require some time to run. Some complete in minutes, others
 will take months. Not to worry, experiments can run on vessels in the background, you don't have to keep that vessel loaded.
-There are two differnt kinds of experiments: sensor readings and samples. Sensor readings are just plain
+There are two different kinds of experiments: sensor readings and samples. Sensor readings are just plain
 data that can be transferred between vessels without extra vehicular activities, they also can be transmitted back directly.
 Samples however require the delicate handling by kerbals, and cannot be transmitted but have to be recovered instead. They
 also can be analyzed in a lab, which converts it to data that can be transmitted. Analyzing takes a long time, happens
@@ -188,6 +195,10 @@ visible anymore, or retract all solar panels as soon as you enter an atmosphere 
 
 ## USER INTERFACE
 
+<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/gui/monitor.png" height="400" align="left">
+
+<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/gui/planner.png" height="400" align="left">
+
 The UI provided by this mod took more than 5 minutes to write. A planner UI is available in the editor, to help the
 user design around all the new mechanics introduced. The planner analysis include resource estimates, habitat
 informations, redundancy analysis, connectivity simulation, multi-environment radiation details and more. To monitor
@@ -201,6 +212,10 @@ Most stock modules and some third-party ones are emulated for what concerns the 
 level of support depends on the specific module, and may include: simulation of resource consumption and production in
 unloaded vessels, fixing of timewarp issues in loaded vessels, the ability to disable the module after malfunctions,
 and also the means to start and stop the module in an automation script.
+
+
+
+
 
 [Github releases]: https://github.com/Kerbalism/Kerbalism/releases
 [Github wiki]: https://github.com/Kerbalism/Kerbalism/wiki
