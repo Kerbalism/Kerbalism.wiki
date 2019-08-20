@@ -195,9 +195,7 @@ visible anymore, or retract all solar panels as soon as you enter an atmosphere 
 
 ## USER INTERFACE
 
-<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/gui/monitor.png" height="400" align="left">
-
-<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/gui/planner.png" height="400" align="left">
+<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/gui/monitor.png" height="450" align="left">
 
 The UI provided by this mod took more than 5 minutes to write. A planner UI is available in the editor, to help the
 user design around all the new mechanics introduced. The planner analysis include resource estimates, habitat
@@ -205,6 +203,8 @@ informations, redundancy analysis, connectivity simulation, multi-environment ra
 the status of vessels, the monitor UI is also provided. This looks like a simple list of vessels at first, but just
 click on it to discover an ingenuous little organizer that allow to watch vessel telemetry, control components, create
 scripts, manage your science data including transmission and analysis, and configure the alerts per-vessel.
+
+<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/gui/planner.png" height="450" align="right">
 
 ## MODULES EMULATION
 
