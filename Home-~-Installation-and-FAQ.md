@@ -1,6 +1,6 @@
-## Downloads and installation
+## Download and installation
 
-**Download on [Github releases].** Since version 3.0, two packages are available :
+**Download on [Github releases].** Two packages are available :
 - **Kerbalism** is the core plugin, always required.
 - **KerbalismConfig** is the default configuration pack.\
   It can be be replaced by other packs distributed elsewhere.
@@ -36,24 +36,22 @@ Don't combine packs unless there is explicit instructions to do so.
 - You **found a bug** ?
   - Maybe it's related to another mod ? Check the [Mod Compatibility] page.
   - Maybe it's a known issue ? Check the [GitHub issues] and ask on the [official Discord].
-  - Try to reproduce it consistently, take screenshots, save your KSP.log file.
 
 - You want to **report a bug** ?
-
-  Report it on [Github issues] (preferred) or in the [KSP forums thread] (we don't go there often).\
-  A good bug report contain the expected behavior, what is happening, steps to reproduce, download link to your KSP.log and screenshots.
+  - Reproduce it consistently, provide us with screenshots and the `KSP.log`, `modulemanager.configcache` and `persistent.sfs` files.
+  - Report it on [Github issues] (preferred) or in the [KSP forums thread] (we don't go there often).
 
 ## [Mod compatibility] and support
 
-Kerbalism does custom stuff. In some cases this break compatibility with other mods. For a lot of them, we provide support code and configuration files. However sometimes there is too much feature overlap or support is too complex to implement.
+Kerbalism does very custom stuff. This can break other mods. For a lot of mods that breaks or need balancing, we provide support code and configuration patches. However some mods are incompatible because there is too much feature overlap or support is too complex to implement.
 
-See the **[mod compatibility]** page for the full support list.
+Checking the [mod compatibility] page is mandatory before installing Kerbalism on a heavily modded game.
 
 #### Creating support configs for my part mod
 
 If your part have crew capacity, resource converters, experiments or antennas, you will probably need to tweak some values and replace some PartModules with the Kerbalism ones.
 
-Check the technical guide on the [Github wiki], especially the pages on the [profile](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-Profile) and on the [background simulation](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-Background-Simulation).
+In addition to the mod compatibility page, check the technical guide on the [Github wiki], especially the pages on the [profile](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-Profile) and on the [background simulation](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-Background-Simulation).
 
 #### Using the Kerbalism API in my plugin
 
