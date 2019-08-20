@@ -25,6 +25,12 @@ Don't combine packs unless there is explicit instructions to do so.
 - `KerbalismConfig` (folder, can be replaced by a third-party config pack)
 - `ModuleManager.X.X.X.dll` (file)
 
+## Mod compatibility and support
+
+Checking the **[mod compatibility]** page is **mandatory before installing Kerbalism on a heavily modded game**.
+
+Kerbalism does very custom stuff. This can break other mods. For a lot of mods that breaks or need balancing, we provide support code and configuration patches. However some mods are incompatible because there is too much feature overlap or support is too complex to implement.
+
 ## Documentation, help and bug-reporting
 
 - **Tutorials and documentation** are available at the **[Github wiki]**
@@ -40,22 +46,6 @@ Don't combine packs unless there is explicit instructions to do so.
 - You want to **report a bug** ?
   - Reproduce it consistently, provide us with screenshots and the `KSP.log`, `modulemanager.configcache` and `persistent.sfs` files.
   - Report it on [Github issues] (preferred) or in the [KSP forums thread] (we don't go there often).
-
-## [Mod compatibility] and support
-
-Kerbalism does very custom stuff. This can break other mods. For a lot of mods that breaks or need balancing, we provide support code and configuration patches. However some mods are incompatible because there is too much feature overlap or support is too complex to implement.
-
-Checking the [mod compatibility] page is **mandatory before installing Kerbalism on a heavily modded game**.
-
-#### Creating support configs for my part mod
-
-If your part have crew capacity, resource converters, experiments or antennas, you will probably need to tweak some values and replace some PartModules with the Kerbalism ones.
-
-In addition to the mod compatibility page, check the technical guide on the [Github wiki], especially the pages on the [profile](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-Profile) and on the [background simulation](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-Background-Simulation).
-
-#### Using the Kerbalism API in my plugin
-
-Have a look at the [System/API.cs] source code on GitHub. Raise an issue to request more functions.
 
 ## Disclaimer and license
 
