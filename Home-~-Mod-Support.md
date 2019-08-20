@@ -14,7 +14,7 @@ In addition to this list, you can have a look inside the [support folder](https:
 - **USI-MKS** : Some USI parts sub-mods are supported, but the MKS features are removed. There is too much feature overlap, integration is not possible.
 - **RP-0/RP-1** : Support is provided by [ROKerbalism](https://github.com/Standecco/ROKerbalism), a third-party configuration pack.
 
-## Why is Kerbalism messing with mods and stock modules?
+## Why is Kerbalism messing with mods and stock modules ?
 
 Kerbalism introduce something that is absent from the base game : processing of unloaded vessels. Unloaded vessels in KSP are a **placeholder object** containing only saved data about the state of the parts and modules. 
 The **only** thing that is processed on them is their position. 
