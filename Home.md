@@ -24,7 +24,6 @@ Two packages are available :
 
 **Requirements**
 
-- Multiple KSP versions are supported, see which ones on the releases page.
 - [Module Manager] : must be installed in GameData
 - [CommunityResourcePack] : must be installed in GameData
 
