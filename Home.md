@@ -1,25 +1,89 @@
-![KerbalismBanner]
+<img align="left" height="350" src="https://i.imgur.com/yBifOFW.png">
 
-## Welcome to Kerbalism
+# Welcome to Kerbalism
 
 ***Hundreds of Kerbals were killed in the making of this mod.***
 
 # Current version : 3.0.2 
-**Download** and sources : **[Github releases]** or CKAN\
-**Documentation and support** : **[Github wiki]** - **[Official Discord]** - [Github issues] - [KSP forums thread]\
+
+**Download** : **[Github releases]** - **[CKAN]**\
+**Docs and support** : **[Github wiki]** - **[Discord]** - [Github issues] - [KSP forums thread]\
 **License** : [Unlicense] (public domain)\
 **Requires** : KSP 1.4.x to 1.7.x , [Module Manager], [CommunityResourcePack]\
 **[Mod compatibility]** - [Changelog] - [Dev Builds]
+<br/><br/><br/>
 
-## INTRODUCTION
+
+## Download and installation
+
+**Download on [Github releases] or use [CKAN]** 
+
+Two packages are available :
+- **Kerbalism** is the core plugin, always required.
+- **KerbalismConfig** is the default configuration pack.\
+  It can be be replaced by other packs distributed elsewhere.
+
+**Requirements**
+
+- Multiple KSP versions are supported, see which ones on the releases page.
+- [Module Manager] : must be installed in GameData
+- [CommunityResourcePack] : must be installed in GameData
+
+**Third-party configuration packs**
+
+Make sure to install exactly one configuration pack only.\
+Don't combine packs unless there is explicit instructions to do so.
+- [ROKerbalism](https://github.com/Standecco/ROKerbalism) for Realism Overhaul / RP-1 by standecco
+- [SIMPLEX Living](https://spacedock.info/mod/2067) by theJesuit
+
+**Installation checklist** for the "GameData" folder required content : 
+
+- `CommunityResourcePack` (folder)
+- `Kerbalism` (folder)
+- `KerbalismConfig` (folder, can be replaced by a third-party config pack)
+- `ModuleManager.X.X.X.dll` (file)
+
+## Mod compatibility and support
+
+Checking the **[mod compatibility]** page is **mandatory before installing Kerbalism on a heavily modded game**.
+
+Kerbalism does very custom stuff. This can break other mods. For a lot of mods that breaks or need balancing, we provide support code and configuration patches. However some mods are incompatible because there is too much feature overlap or support is too complex to implement.
+
+## Documentation, help and bug-reporting
+
+- **Tutorials and documentation** are available at the **[Github wiki]**
+
+- Need **help** ?
+
+  Ask on **[Discord]** or in the **[KSP forums thread]**
+
+- You **found a bug** ?
+  - Maybe it's related to another mod ? Check the [Mod Compatibility] page.
+  - Maybe it's a known issue ? Check the [GitHub issues] and ask on the [official Discord].
+
+- You want to **report a bug** ?
+  - Reproduce it consistently, provide us with screenshots and the `KSP.log`, `modulemanager.configcache` and `persistent.sfs` files.
+  - Report it on [Github issues] (preferred) or in the [KSP forums thread] (we don't go there often).
+
+- You want to **contribute** or add support for your mod ?
+  - Check the technical guide on the wiki
+  - Pull requests are welcome, especially for mod support configs. For code contributions, it is recommended to talk to us on [Discord] before engaging anything.
+  - Read the [contributing] documentation
+  - To build the plugin from the source code, read the [BuildSystem] documentation
+
+## Disclaimer and license
+
+This mod is released under the [Unlicense], which mean it's in the public domain.
+
+It includes [MiniAVC]. If you opt-in, it will use the Internet to check whether there is a new version available. Data is only read from the Internet and no personal information is sent. For more control, download the full [KSP-AVC Plugin].
+
+# INTRODUCTION
 
 Go beyond the routine of orbital mechanics and experience the full set of engineering challenges that space has to
 offer. This mod extends KSP by simulating the crew, components, resources and environment in a more complex way.
 All mechanics can be configured to some degree, or even disabled if you don't like some of them. A big part of the
 mod is fully data-driven, so that you can create your own customized game play with only a text editor and a
 minimal amount of espresso. Or simply use the set of rules already included, or the ones shared by other users.
-What follows is a summary description of the capabilities of the mod, and for a more detailed documentation the user
-is invited to read the **[Github wiki]**.
 
 ## ARCHITECTURE
 
@@ -81,18 +145,16 @@ the level of CO2 in the internal atmosphere below a threshold. Or the pressure c
 maintain a comfortable atmospheric pressure inside the vessel. In general, if you ever heard of some kind of apparatus
 used by space agencies to keep the crew alive, you will find it in this mod.
 
-## GREENHOUSE
-
-No life-support like mod would be complete without a greenhouse of some kind. The one included in this mod has a
-relatively complete set of input resources and by-products, in addition to some more unique characteristics like a lamp
-that adapts consumption to natural lighting, emergency harvesting, pressure requirements and radiation tolerance.
-
 ## ISRU
 
 The stock ISRU converters can host a set of reality-inspired chemical processes. The emerging chains provide a flexible
 and at the same time challenging system to keep your crew alive. The stock ISRU harvesters functionality has been
 replaced with an equivalent one that is easier to plan against, as it is now vital for long-term manned missions. The
 means to harvest from atmospheres and oceans is also present, given the importance of atmospheric resources in this regard.
+
+No life-support like mod would be complete without a greenhouse of some kind. The one included in this mod has a
+relatively complete set of input resources and by-products, and some more unique characteristics like a lamp that adapts consumption to natural lighting, emergency harvesting, pressure requirements and radiation tolerance.
+
 A planetary resource distribution that mimics the real solar system completes the package.
 
 ## RELIABILITY
@@ -148,15 +210,17 @@ and also the means to start and stop the module in an automation script.
 [Dev Builds]: https://github.com/Kerbalism/DevBuilds/releases
 [Mod Compatibility]: https://github.com/Kerbalism/Kerbalism/wiki/Home-~-Mod-Support
 [Changelog]: https://github.com/Kerbalism/Kerbalism/blob/master/CHANGELOG.md
+[Contributing]: https://github.com/Kerbalism/Kerbalism/blob/master/CONTRIBUTING.md
+[BuildSystem]: https://github.com/Kerbalism/Kerbalism/blob/master/BuildSystem/README.MD
 [System/API.cs]: https://github.com/Kerbalism/Kerbalism/blob/master/src/System/API.cs
 [KSP forums thread]: https://forum.kerbalspaceprogram.com/index.php?/topic/172400-131144-kerbalism-v171/
-[official Discord]: https://discord.gg/3JAE2JE
+[Discord]: https://discord.gg/3JAE2JE
 
 [Module Manager]: https://github.com/sarbian/ModuleManager/releases
 [CommunityResourcePack]: https://github.com/BobPalmer/CommunityResourcePack/releases
 [MiniAVC]: https://ksp.cybutek.net/miniavc/Documents/README.htm
 [KSP-AVC Plugin]: https://forum.kerbalspaceprogram.com/index.php?/topic/72169-13-12-ksp-avc-add-on-version-checker-plugin-1162-miniavc-ksp-avc-online-2016-10-13/
+[CKAN]: https://forum.kerbalspaceprogram.com/index.php?/topic/154922-ckan-the-comprehensive-kerbal-archive-network-v1264-orion/
 [Unlicense]: https://github.com/Kerbalism/Kerbalism/blob/master/LICENSE
 
 [KerbalismBanner]: https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/banner.png
-[build]: https://travis-ci.com/steamp0rt/Kerbalism.svg?style=flat-square&branch=master
