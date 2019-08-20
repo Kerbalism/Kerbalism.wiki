@@ -1,6 +1,6 @@
-<img align="left" height="350" src="https://i.imgur.com/yBifOFW.png">
+<img align="left" height="330" src="https://i.imgur.com/yBifOFW.png">
 
-# Welcome to Kerbalism
+### Welcome to Kerbalism
 
 ***Hundreds of Kerbals were killed in the making of this mod.***
 
