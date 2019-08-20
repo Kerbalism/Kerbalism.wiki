@@ -4,16 +4,30 @@ In addition to this list, you can have a look inside the [support folder](https:
 
 #### What can go wrong with mods that are not explicitly supported : 
 - Parts that don't use any custom plugin (*.dll file) will be usually fine.
-- Parts that have crew capacity will work, but can be unbalanced (habitat surface/volume, comforts bonuses...)
+- Parts that have crew capacity will work, but can be unbalanced (surface/volume, comforts bonuses...)
 - Parts that have custom experiments may have issues and the data sizes of the experiments may be unbalanced.
 - Parts that have stock resource generators or converters can prevent you from timewarping faster than 1000x
 - Parts that have custom resource generators or converters will get the same restriction, and they will not get any background processing, and it's likely they will cause other issues.
-- Parts that have antennas may be unbalanced.
 
 ## Major incompatible mods
 - All **life support mods** (TAC-LS, USI-LS, Snacks...)
 - **USI-MKS** : Some USI parts sub-mods are supported, but the MKS features are removed. There is too much feature overlap, integration is not possible.
 - **RP-0/RP-1** : Support is provided by [ROKerbalism](https://github.com/Standecco/ROKerbalism), a third-party configuration pack.
+
+## Why is Kerbalism messing up with my mods and the stock modules ?
+Kerbalism introduce something that is completely absent from the base game : processing of what happens on unloaded vessels. Unloaded vessels in KSP are a **placeholder object** containing only saved data about the state of the parts and modules.\ 
+The **only** thing that is processed on them is their position. 
+
+To allow our features to work on them we had to recreate everything from scratch, and in particular the **vessel environment conditions evaluation** and the **resource processing system**. We use that to compute the resources consumption and production needed for the life support features. This include ISRU, converters, fuel cells, RTGs...
+
+For that background simulation to work, we can either use our own modules or **hack at runtime** existing (stock and mods) modules and recreate their behavior and rules. This former solution has two major consequences : 
+1. This isn't viable for complex modules and in the case of mods, that mean any change require us to update our support code.
+2. This mean that for **loaded** vessels, the original module code will be used. That introduce an inconsistency between the loaded and unloaded vessel behavior, magnified by the **several major issues** that the stock resource processing system has. The most visible in-game consequence is random Kerbal death due to life support systems not being properly fed with the resources they need, like ElectricCharge.
+3. Some mods have their own fixes for the stock limitations, or even their own background processing. That usually conflicts with Kerbalism own resource processing.
+
+So to avoid all these issues and offer a **non-broken game experience**, we often use the first solution : replace stock and mods modules with our own. Depending on what the mod does, we can't always replicate all its features. 
+
+We are constantly improving mod compatibility, but for all the above reasons this is a lot of work. We also have plans to provide a code API so others mods can add support from their side, this is under investigation.
 
 ## Compatibility list
 List of supported, compatible and incompatible mods. The version is the one against which support configs were made or updated, or the last tested version.
