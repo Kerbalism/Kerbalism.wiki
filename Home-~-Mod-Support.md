@@ -2,7 +2,7 @@ Most mods work together with Kerbalism, others don't. Such is life.
 
 In addition to this list, you can have a look inside the [support folder](https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Support).
 
-#### Things can go wrong with not explicitly mods. Parts with...
+### Things can go wrong with unsupported mods. Parts with...
 - No custom plugin usage (*.dll file) will usually be fine.
 - Crew capacity can be unbalanced (surface/volume, comforts bonuses...)
 - Custom experiments may have issues and unbalanced experiment data sizes.
