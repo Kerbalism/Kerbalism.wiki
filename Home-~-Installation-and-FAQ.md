@@ -45,7 +45,7 @@ Don't combine packs unless there is explicit instructions to do so.
 
 Kerbalism does very custom stuff. This can break other mods. For a lot of mods that breaks or need balancing, we provide support code and configuration patches. However some mods are incompatible because there is too much feature overlap or support is too complex to implement.
 
-Checking the [mod compatibility] page is mandatory before installing Kerbalism on a heavily modded game.
+Checking the [mod compatibility] page is **mandatory before installing Kerbalism on a heavily modded game**.
 
 #### Creating support configs for my part mod
 
