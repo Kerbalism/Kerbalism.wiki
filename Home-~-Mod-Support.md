@@ -21,7 +21,9 @@ The **only** thing that is processed on them is their position.
 
 To allow our features to work on them we had to recreate everything from scratch, and in particular the **vessel environment conditions evaluation** and the **resource processing system**. They compute the resources consumption and production needed for life support and other features. This include ISRU, converters, fuel cells, RTGs, reactors...
 
-For that background simulation to work, we can either use our own modules or **hack at runtime** stock and mods modules to recreate their behavior. This former solution has major drawbacks : 
+For that background simulation to work, we can either use our own modules or **hack at runtime** stock and mods modules to recreate their behavior. 
+
+This last solution has major drawbacks : 
 1. This isn't viable for complex modules and in the case of mods, that mean any change require us to update our support code.
 2. For **loaded** vessels, the original module code will be used. This lead to an inconsistency between the loaded and unloaded vessel behavior, magnified by the **several major issues** that the stock resource processing system has. The usual in-game consequence is random Kerbal death due to life support systems not being properly fed with the resources they need, like ElectricCharge.
 3. Some mods have their own fixes for the stock limitations, or even their own background processing. That usually conflicts with Kerbalism own resource processing.
