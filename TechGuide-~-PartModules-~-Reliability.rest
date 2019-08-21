@@ -34,7 +34,7 @@ The part has the capability of module failure. This module disables other module
 |                            | warranty void if exceeded.                               |            |
 +----------------------------+----------------------------------------------------------+------------+
 
-`turnon_failure_probability`, `rated_operation_duration` and `rated_ignitions` work for engines only, specifically for `ModuleEngines` and `ModuleEnginesFX` (as well as `ModuleEnginesRO`, but there's some feature overlap with those).
+`turnon_failure_probability`, `rated_operation_duration` and `rated_ignitions` work for engines only, specifically for `ModuleEngines` and `ModuleEnginesFX` (as well as `ModuleEnginesRO`, but there's some feature overlap).
 
 Parts with the reliability module can optionally be set to high quality in the editor:
 
