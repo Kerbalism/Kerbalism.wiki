@@ -168,6 +168,9 @@ arbitrary modules. Manufacturing quality can be chosen in the editor, per-compon
 requires extra cost and mass. The crew can inspect and repair malfunctioned components. Redundancy now becomes a key aspect
 of the design phase.
 
+
+<img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/experiments.png" align="right">
+
 ## SIGNAL
 
 Transmission rates are realistic, and scale with distance to the point that it may take a long time to transmit data from
@@ -176,7 +179,9 @@ communication system is simple, yet it also results in more realistic vessel and
 
 ## SCIENCE
 
-<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/gui/file-manager.png" height="300" align="right">
+
+
+
 
 Experiments don't return their science output instantly, they require some time to run. Some complete in minutes, others
 will take months. Not to worry, experiments can run on vessels in the background, you don't have to keep that vessel loaded.
@@ -188,6 +193,8 @@ transparently to loaded and unloaded vessels alike, and can't be cheated to crea
 method is used to bridge existing stock and third-party experiments to the new science system, that works for most
 experiments without requiring ad-hoc support.
 
+<img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/telemetry-demo.gif" align="right">
+
 ## AUTOMATION
 
 Components can be automated using a minimalist scripting system, with a graphical editor. Scripts are triggered
@@ -196,9 +203,6 @@ visible anymore, or retract all solar panels as soon as you enter an atmosphere 
 
 ## USER INTERFACE
 
-<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/gui/monitor.png" height="350" align="right">
-<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/gui/planner.png" height="350" align="right">
-
 The UI provided by this mod took more than 5 minutes to write. A planner UI is available in the editor, to help the
 user design around all the new mechanics introduced. The planner analysis include resource estimates, habitat
 informations, redundancy analysis, connectivity simulation, multi-environment radiation details and more. To monitor
@@ -206,7 +210,7 @@ the status of vessels, the monitor UI is also provided. This looks like a simple
 click on it to discover an ingenuous little organizer that allow to watch vessel telemetry, control components, create
 scripts, manage your science data including transmission and analysis, and configure the alerts per-vessel.
 
-
+<img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/planner-demo.gif"  align="right">
 
 ## MODULES EMULATION
 
@@ -238,4 +242,4 @@ and also the means to start and stop the module in an automation script.
 [CKAN]: https://forum.kerbalspaceprogram.com/index.php?/topic/154922-ckan-the-comprehensive-kerbal-archive-network-v1264-orion/
 [Unlicense]: https://github.com/Kerbalism/Kerbalism/blob/master/LICENSE
 
-[KerbalismBanner]: https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/banner.png
+[KerbalismBanner]: https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/banner.png
