@@ -5,7 +5,7 @@ The part has the capability of module failure. This module disables other module
 +------------+--------------------------------------------------------------------------+------------+
 | PROPERTY   | DESCRIPTION                                                              | DEFAULT    |
 +============+==========================================================================+============+
-| string     | component module name                                                    |            |
+| type       | name of the component part module  (f.i. ModuleParachute)                |            |
 +------------+--------------------------------------------------------------------------+------------+
 | mtbf       | mean time between failures, in seconds                                   | 21600000.0 |
 +------------+--------------------------------------------------------------------------+------------+
@@ -19,3 +19,27 @@ The part has the capability of module failure. This module disables other module
 +------------+--------------------------------------------------------------------------+------------+
 | extra_mass | extra mass for high-quality, in proportion of part mass                  | 0.0        |
 +------------+--------------------------------------------------------------------------+------------+
+
+For engines only:
++----------------------------+----------------------------------------------------------+------------+
+| PROPERTY                   | DESCRIPTION                                              | DEFAULT    |
++============================+==========================================================+============+
+| turnon_failure_probability | probability of a failure upon ignition.                  |            |
++----------------------------+----------------------------------------------------------+------------+
+| rated_operation_duration   | burn duration that can be expected from an engine with a |            |
+|                            | reasonably low probability of breakdown                  |            |
++----------------------------+----------------------------------------------------------+------------+
+| rated_ignitions            | ignitions this engine is expected to sustain.            |            |
+|                            | warranty void if exceeded.                               |            |
++----------------------------+----------------------------------------------------------+------------+
+
+`turnon_failure_probability`, `rated_operation_duration` and `rated_ignitions` work for engines only, specifically for `ModuleEngines` and `ModuleEnginesFX` (as well as `ModuleEnginesRO`, but there's some feature overlap with those).
+
+Parts with the reliability module can optionally be set to high quality in the editor:
+
+* High quality parts will have the extra_coss added to the part cost
+* High quality parts will have the extra_mass added to the part mass
+* MTBF will be multiplied by the quality scale value (configured in Settings, `QualityScale`, default is 4)
+* turnon_failure_probability will be divided by the quality scale
+* rated_operation_duration will be multiplied by the quality scale
+* rated_ignitions will increase by a third of QualityScale percent
