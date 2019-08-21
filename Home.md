@@ -168,20 +168,15 @@ arbitrary modules. Manufacturing quality can be chosen in the editor, per-compon
 requires extra cost and mass. The crew can inspect and repair malfunctioned components. Redundancy now becomes a key aspect
 of the design phase.
 
-
-<img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/experiments.png" align="right">
-
 ## SIGNAL
 
 Transmission rates are realistic, and scale with distance to the point that it may take a long time to transmit data from
 the outer solar system. Data transmission happens transparently in loaded and unloaded vessels. The resulting
 communication system is simple, yet it also results in more realistic vessel and mission designs.
 
+<img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/experiments.png" align="left">
+
 ## SCIENCE
-
-
-
-
 
 Experiments don't return their science output instantly, they require some time to run. Some complete in minutes, others
 will take months. Not to worry, experiments can run on vessels in the background, you don't have to keep that vessel loaded.
@@ -210,7 +205,7 @@ the status of vessels, the monitor UI is also provided. This looks like a simple
 click on it to discover an ingenuous little organizer that allow to watch vessel telemetry, control components, create
 scripts, manage your science data including transmission and analysis, and configure the alerts per-vessel.
 
-<img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/planner-demo.gif"  align="right">
+<img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/planner-demo.gif"  align="left">
 
 ## MODULES EMULATION
 
