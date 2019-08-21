@@ -20,7 +20,7 @@ The part has the capability of module failure. This module disables other module
 | extra_mass | extra mass for high-quality, in proportion of part mass                  | 0.0        |
 +------------+--------------------------------------------------------------------------+------------+
 
-For engines only:
+*For engines only:*
 
 +----------------------------+----------------------------------------------------------+------------+
 | PROPERTY                   | DESCRIPTION                                              | DEFAULT    |
