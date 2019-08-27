@@ -103,21 +103,14 @@ The environment of space is modeled in a simple yet effective way. Temperature i
 flux, the indirect solar flux bouncing off from celestial bodies, and the radiative infrared cooling of their surfaces.
 
 The simulation of the latter is especially interesting, and contrary to popular models it is able to reproduce
-satisfactory results for both atmospheric and atmospheric-less worlds. Radiation is implemented using an overlapping
-hierarchy of 3D zones, modeled and rendered using signed distance fields. These are used to simulate inner and outer
-belts, magnetosphere and even the heliopause. Solar weather is represented by Coronal Mass Ejection events, that
-happen sporadically, increase radiation and cause communication blackouts.
+satisfactory results for both atmospheric and atmospheric-less worlds. Radiation is implemented using an overlapping hierarchy of 3D zones, modeled and rendered using signed distance fields. These are used to simulate inner and outer belts, magnetosphere and even the heliopause. Solar weather is represented by Coronal Mass Ejection events, that happen sporadically, increase radiation and cause communication blackouts.
 
-<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/rdr/radiation-fields-0.png" alt="Radiation model" height="250" align="right">
-
-<img src="https://github.com/Kerbalism/Kerbalism/blob/master/misc/img/rdr/radiation-fields-2.png" alt="Radiation model" height="250">
+[![Kerbalism Radiation Belts](https://img.youtube.com/vi/CXmeSMBzf1c/0.jpg)](https://img.youtube.com/vi/CXmeSMBzf1c)
 
 ## HABITAT
 
 The habitats of vessels are modeled in terms of internal volume, external surface, and a set of dedicated pseudo
-resources. These elements are then used to calculate such things as: living space per-capita, the pressure, CO2 and humidity
-levels of the internal atmosphere, and radiation shielding. Individual habitats can be enabled or disabled, in the
-editor and in flight, to reconfigure the internal space and everything associated with it during the mission.
+resources. These elements are then used to calculate such things as: living space per-capita, the pressure, CO2 and humidity levels of the internal atmosphere, and radiation shielding. Individual habitats can be enabled or disabled, in the editor and in flight, to reconfigure the internal space and everything associated with it during the mission.
 Inflatable habitats are driven directly by the part pressure.
 
 ## BIOLOGICAL NEEDS
@@ -127,34 +120,19 @@ unceremonious death. Configurable supply containers are provided.
 
 ## PSYCHOLOGICAL NEEDS
 
-The era of tin can interplanetary travel is over. Your crew need some living space, however minimal. Failure to provide
-enough living space will result in unforeseen events in the vessel, the kind that happen when operators lose
-concentration. While not fatal directly, they often lead to fatal consequences later on. Some basic comforts can be
-provided to delay the inevitable mental breakdown. Nothing fancy, just things like windows to look out, antennas to
-call back home, or gravity rings to generate artificial gravity. Finally, recent research points out that living in a
-pressurized environment is vastly superior to living in a suit. So bring some Nitrogen to compensate for leaks and keep
-the internal atmosphere at an acceptable pressure.
+The era of tin can interplanetary travel is over. Your crew need some living space, however minimal. Failure to provide enough living space will result in unforeseen events in the vessel, the kind that happen when operators lose concentration. While not fatal directly, they often lead to fatal consequences later on. Some basic comforts can be provided to delay the inevitable mental breakdown. Nothing fancy, just things like windows to look out, antennas to call back home, or gravity rings to generate artificial gravity. Finally, recent research points out that living in a pressurized environment is vastly superior to living in a suit. So bring some Nitrogen to compensate for leaks and keep the internal atmosphere at an acceptable pressure.
 
 ## ENVIRONMENTAL HAZARDS
 
-Your crew evolved in particular conditions of temperature, and at a very low level of radiation. You should reproduce
-these conditions wherever your crew go, no matter the external temperature or radiation at that point. Or else death
-ensues. The vessel habitat can be climatized at the expense of ElectricCharge. Environment radiation can be shielded by
-applying material layers to the hull, with obvious longevity vs mass trade off.
+Your crew evolved in particular conditions of temperature, and at a very low level of radiation. You should reproduce these conditions wherever your crew go, no matter the external temperature or radiation at that point. Or else death ensues. The vessel habitat can be climatized at the expense of ElectricCharge. Environment radiation can be shielded by applying material layers to the hull, with obvious longevity vs mass trade off.
 
 ## ECLSS
 
-A set of ECLSS components is available for installation in any pod. The scrubber for example, that must be used to keep
-the level of CO2 in the internal atmosphere below a threshold. Or the pressure control system, that can be used to
-maintain a comfortable atmospheric pressure inside the vessel. In general, if you ever heard of some kind of apparatus
-used by space agencies to keep the crew alive, you will find it in this mod.
+A set of ECLSS components is available for installation in any pod. The scrubber for example, that must be used to keep the level of CO2 in the internal atmosphere below a threshold. Or the pressure control system, that can be used to maintain a comfortable atmospheric pressure inside the vessel. In general, if you ever heard of some kind of apparatus used by space agencies to keep the crew alive, you will find it in this mod.
 
 ## ISRU
 
-The stock ISRU converters can host a set of reality-inspired chemical processes. The emerging chains provide a flexible
-and at the same time challenging system to keep your crew alive. The stock ISRU harvesters functionality has been
-replaced with an equivalent one that is easier to plan against, as it is now vital for long-term manned missions. The
-means to harvest from atmospheres and oceans is also present, given the importance of atmospheric resources in this regard.
+The stock ISRU converters can host a set of reality-inspired chemical processes. The emerging chains provide a flexible and at the same time challenging system to keep your crew alive. The stock ISRU harvesters functionality has been replaced with an equivalent one that is easier to plan against, as it is now vital for long-term manned missions. The means to harvest from atmospheres and oceans is also present, given the importance of atmospheric resources in this regard.
 
 No life-support like mod would be complete without a greenhouse of some kind. The one included in this mod has a
 relatively complete set of input resources and by-products, and some more unique characteristics like a lamp that adapts consumption to natural lighting, emergency harvesting, pressure requirements and radiation tolerance.
@@ -165,28 +143,20 @@ A planetary resource distribution that mimics the real solar system completes th
 
 Components don't last forever in the real world. This is modeled by a simple system that can trigger failures on
 arbitrary modules. Manufacturing quality can be chosen in the editor, per-component, and improve the MTBF but also
-requires extra cost and mass. The crew can inspect and repair malfunctioned components. Redundancy now becomes a key aspect
-of the design phase.
+requires extra cost and mass. The crew can inspect and repair malfunctioned components. Redundancy now becomes a key aspect of the design phase.
 
 ## SIGNAL
 
-Transmission rates are realistic, and scale with distance to the point that it may take a long time to transmit data from
-the outer solar system. Data transmission happens transparently in loaded and unloaded vessels. The resulting
-communication system is simple, yet it also results in more realistic vessel and mission designs.
+Transmission rates are realistic, and scale with distance to the point that it may take a long time to transmit data from the outer solar system. Data transmission happens transparently in loaded and unloaded vessels. The resulting communication system is simple, yet it also results in more realistic vessel and mission designs.
 
 <img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/experiments.png" align="left">
 
 ## SCIENCE
 
-Experiments don't return their science output instantly, they require some time to run. Some complete in minutes, others
-will take months. Not to worry, experiments can run on vessels in the background, you don't have to keep that vessel loaded.
+Experiments don't return their science output instantly, they require some time to run. Some complete in minutes, others will take months. Not to worry, experiments can run on vessels in the background, you don't have to keep that vessel loaded.
 There are two different kinds of experiments: sensor readings and samples. Sensor readings are just plain
 data that can be transferred between vessels without extra vehicular activities, they also can be transmitted back directly.
-Samples however require the delicate handling by kerbals, and cannot be transmitted but have to be recovered instead. They
-also can be analyzed in a lab, which converts it to data that can be transmitted. Analyzing takes a long time, happens
-transparently to loaded and unloaded vessels alike, and can't be cheated to create science out of thin air. An interesting
-method is used to bridge existing stock and third-party experiments to the new science system, that works for most
-experiments without requiring ad-hoc support.
+Samples however require the delicate handling by kerbals, and cannot be transmitted but have to be recovered instead. They also can be analyzed in a lab, which converts it to data that can be transmitted. Analyzing takes a long time, happens transparently to loaded and unloaded vessels alike, and can't be cheated to create science out of thin air. An interesting method is used to bridge existing stock and third-party experiments to the new science system, that works for most experiments without requiring ad-hoc support.
 
 <img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/telemetry-demo.gif" align="right">
 
