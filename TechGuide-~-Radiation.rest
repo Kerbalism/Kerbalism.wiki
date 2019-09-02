@@ -71,21 +71,27 @@ Radiation Body
 --------------
 The *RadiationBody* associates a *RadiationModel* to a celestial body and defines the radiation contribution inside the zones delimited by the signed distance function. Radiation values in a zone can be negative, that is usually the case for a magnetopause's contribution.
 
-+-----------------+------------------------------------------------------------------+---------+
-| PROPERTY        | DESCRIPTION                                                      | DEFAULT |
-+=================+==================================================================+=========+
-| name            | Name of the celestial body                                       |         |
-+-----------------+------------------------------------------------------------------+---------+
-| model           | Name of the *RadiationModel* associated                          |         |
-+-----------------+------------------------------------------------------------------+---------+
-| radiation_inner | Radiation contribution inside the inner belt, in rad/h           |         |
-+-----------------+------------------------------------------------------------------+---------+
-| radiation_outer | Radiation contribution inside the outer belt, in rad/h           |         |
-+-----------------+------------------------------------------------------------------+---------+
-| radiation_pause | Radiation contribution inside the magnetopause, in rad/h         |         |
-+-----------------+------------------------------------------------------------------+---------+
-| reference       | Index of the body used to determine radiation fields orientation | 0       |
-+-----------------+------------------------------------------------------------------+---------+
++----------------------+------------------------------------------------------------------+---------+
+| PROPERTY             | DESCRIPTION                                                      | DEFAULT |
++======================+==================================================================+=========+
+| name                 | Name of the celestial body                                       |         |
++----------------------+------------------------------------------------------------------+---------+
+| model                | Name of the *RadiationModel* associated                          |         |
++----------------------+------------------------------------------------------------------+---------+
+| radiation_inner      | Radiation contribution inside the inner belt, in rad/h           |         |
++----------------------+------------------------------------------------------------------+---------+
+| radiation_outer      | Radiation contribution inside the outer belt, in rad/h           |         |
++----------------------+------------------------------------------------------------------+---------+
+| radiation_pause      | Radiation contribution inside the magnetopause, in rad/h         |         |
++----------------------+------------------------------------------------------------------+---------+
+| reference            | Index of the body used to determine radiation fields orientation | the Sun |
++----------------------+------------------------------------------------------------------+---------+
+| geomagnetic_pole_lat | Latitude of the geomagnetic north pole on the planets surface    | 90.0    |
++----------------------+------------------------------------------------------------------+---------+
+| geomagnetic_pole_lon | Longitude of the geomagnetic north pole on the planets surface   | 0.0     |
++----------------------+------------------------------------------------------------------+---------+
+| geomagnetic_offset   | Offset of the geomagnetic field from the center of the body      | 0.0     |
+|                      | along the axis of the geomagnetic field (in body radius)         |         |
++----------------------+------------------------------------------------------------------+---------+
 
 Radiation is *computed* at a point by walking the *body chain* and summing all contributions for that point from all the fields overlapping with that point. When the top of the chain is reached the radiation value parameter *ExternRadiation* from the settings_ file is added.
-
