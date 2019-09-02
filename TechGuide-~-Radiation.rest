@@ -95,3 +95,5 @@ The *RadiationBody* associates a *RadiationModel* to a celestial body and define
 +----------------------+------------------------------------------------------------------+---------+
 
 Radiation is *computed* at a point by walking the *body chain* and summing all contributions for that point from all the fields overlapping with that point. When the top of the chain is reached the radiation value parameter *ExternRadiation* from the settings_ file is added.
+
+Using ``geomagnetic_pole_lat``, ``geomagnetic_pole_lon`` and ``geomagnetic_offset`` it is possible to create rather interesting radiation field configurations (https://www.youtube.com/watch?v=UQPQKub2yk4)
