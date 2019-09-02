@@ -108,3 +108,7 @@ Mining stations
 ---------------
 
 .. |lfox| image:: common_img/lfox.png
+
+You will need two things to produce Liquid Fuel and Oxidizer on a mining station: CO2 and Hydrogen. CO2 can be extracted from ore or from the atmosphere, if it has any in it (hint: Duna does). Hydrogen can be gained from Water that you have to find somewhere.
+
+|lfox|
