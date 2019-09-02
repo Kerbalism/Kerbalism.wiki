@@ -3,17 +3,30 @@ HardDrive
 The part has an interface to access the vessel hard drive, where the science data files are stored.
 Only one HardDrive module can be defined per part.
 
-+----------------+------------------------------------------------------------+---------+
-| PROPERTY       | DESCRIPTION                                                | DEFAULT |
-+================+============================================================+=========+
-| dataCapacity   | Storage capacity for transmissible data, in Mb (=Mib)      | 102400  |
-+----------------+------------------------------------------------------------+---------+
-| sampleCapacity | Capacity for experiment samples, in slots (=Mib).          | 100     |
-|                | Note that Kerbalism will not display sample sizes in Mb,   |         |
-|                | but uses a virtual size unit instead (slots, bags) (TBD)   |         |
-+----------------+------------------------------------------------------------+---------+
-| title          | Name displayed in file manager                             |         |
-+----------------+------------------------------------------------------------+---------+
-| experiment_id  | If set, restricts write access to the experiment with that |         |
-|                | id ON THE SAME PART with the given experiment_id.          |         |
-+----------------+------------------------------------------------------------+---------+
++-------------------------+------------------------------------------------------------+----------+
+| PROPERTY                | DESCRIPTION                                                | DEFAULT  |
++=========================+============================================================+==========+
+| dataCapacity            | Base storage capacity for data, in Mb (=Mib)               | -1       |
+|                         | -1 = unlimited.                                            |          |
++-------------------------+------------------------------------------------------------+----------+
+| sampleCapacity          | Base capacity for experiment samples, in slots (=Mib).     | -1       |
+|                         | Note that Kerbalism will not display sample sizes in Mb,   |          |
+|                         | but uses a virtual size unit instead (slots, bags) (TBD)   |          |
+|                         | -1 = unlimited.                                            |          |
++-------------------------+------------------------------------------------------------+----------+
+| experiment_id           | If set, restricts write access to the experiment with that |          |
+|                         | id ON THE SAME PART with the given experiment_id.          |          |
++-------------------------+------------------------------------------------------------+----------+
+| maxDataCapacityFactor   | number of capacity increments available in the editor      | 4        |
++-------------------------+------------------------------------------------------------+----------+
+| dataCapacityCost        | cost factor for data capacity                              | 0.0      |
++-------------------------+------------------------------------------------------------+----------+
+| dataCapacityMass        | mass factor for data capacity                              | 0.0      |
++-------------------------+------------------------------------------------------------+----------+
+| maxSampleCapacityFactor | number of capacity increments available in the editor      | 4        |
++-------------------------+------------------------------------------------------------+----------+
+| sampleCapacityCost      | cost factor for sample capacity                            | 0.0      |
++-------------------------+------------------------------------------------------------+----------+
+| sampleCapacityMass      | mass factor for sample capacity                            | 0.0      |
++-------------------------+------------------------------------------------------------+----------+
+
