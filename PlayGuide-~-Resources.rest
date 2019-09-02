@@ -102,3 +102,9 @@ Fuel cells can be configured to use a number of resources to produce *ElectricCh
 +-------------+---------------------------+--------------------+
 | Monoprop+O2 | MonoPropellant and Oxygen | Water and Nitrogen |
 +-------------+---------------------------+--------------------+
+
+
+Mining stations
+---------------
+
+.. |lfox| image:: common_img/lfox.png
