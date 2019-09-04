@@ -94,7 +94,7 @@ from the number of vessels.
 ## RESOURCES
 
 This isn't your classic post-facto resource simulation. Consumption and production work for all vessels, all the time,
-and is coherent irregardless of warp speed or storage capacity. Complex chains of transformations just work. Enjoy
+and is coherent regardless of warp speed or storage capacity. Complex chains of transformations just work. Enjoy
 designing missions without the luxury of stopping the flow of time. No suspension of disbelief required.
 
 ## ENVIRONMENT
