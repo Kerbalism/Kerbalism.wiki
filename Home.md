@@ -4,23 +4,19 @@ Kerbalism is a mod for Kerbal Space Program that alters the game to add life sup
 
 Go beyond the routine of orbital mechanics and experience the full set of engineering challenges that space has to offer. All mechanics can be configured to some degree, or even disabled if you don't like some of them. A big part of the mod is fully data-driven, so that you can create your own customized game play with only a text editor and a minimal amount of espresso. Or simply use a set of rules shared by other users.
 
-## ARCHITECTURE
+## All vessels, all the time
 
-Contrary to popular belief, the observable universe is not a sphere of a 3km radius centered around the active vessel. All mechanics are simulated for loaded and unloaded vessels alike, without exception. Acceptable performance was obtained by a mix of smart approximations and common sense. The computational complexity is by and large independent from the number of vessels.
+Contrary to popular belief, the observable universe is not a sphere of a 3km radius centered around the active vessel. All mechanics are simulated for loaded and unloaded vessels alike, without exception. Acceptable performance was obtained by a mix of smart approximations and common sense. The performance impact on the game is by and large independent from the number of vessels.
 
-## RESOURCES
+## Resources
 
-This isn't your classic post-facto resource simulation. Consumption and production work for all vessels, all the time,
-and is coherent regardless of warp speed or storage capacity. Complex chains of transformations just work. Enjoy
-designing missions without the luxury of stopping the flow of time. No suspension of disbelief required.
+This isn't your classic post-facto resource simulation. Consumption and production work is coherent regardless of warp speed or storage capacity. Complex chains of transformations that you build for long-term life support or mining bases just work. 
 
-## ENVIRONMENT
+## Environment
 
-The environment of space is modeled in a simple yet effective way. Temperature is calculated using the direct solar
-flux, the indirect solar flux bouncing off from celestial bodies, and the radiative infrared cooling of their surfaces.
+The environment of space is modeled in a simple yet effective way. Temperature is calculated using the direct solar flux, the indirect solar flux bouncing off from celestial bodies, and the radiative infrared cooling off their surfaces.
 
-The simulation of the latter is especially interesting, and contrary to popular models it is able to reproduce
-satisfactory results for both atmospheric and atmospheric-less worlds. Radiation is implemented using an overlapping hierarchy of 3D zones, modeled and rendered using signed distance fields. These are used to simulate inner and outer belts, magnetosphere and even the heliopause. Solar weather is represented by Coronal Mass Ejection events, that happen sporadically, increase radiation and cause communication blackouts.
+The simulation of the latter is especially interesting and able to reproduce good results for worlds with and without atmosphere. Radiation is implemented using an overlapping hierarchy of 3D zones, modeled and rendered using signed distance fields. These are used to simulate inner and outer belts, magnetosphere and even the heliopause. Solar weather is represented by Coronal Mass Ejection events, that happen sporadically, increase radiation and cause communication blackouts.
 
 [![Kerbalism Radiation Belts](https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/radiation.png)](https://www.youtube.com/watch?v=CXmeSMBzf1c)
 
