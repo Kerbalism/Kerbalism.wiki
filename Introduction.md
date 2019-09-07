@@ -100,3 +100,5 @@ Most stock modules and some third-party ones are emulated for what concerns the 
 level of support depends on the specific module, and may include: simulation of resource consumption and production in
 unloaded vessels, fixing of timewarp issues in loaded vessels, the ability to disable the module after malfunctions,
 and also the means to start and stop the module in an automation script.
+
+[KerbalismBanner]: https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/banner.png
