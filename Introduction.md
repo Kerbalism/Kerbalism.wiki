@@ -1,17 +1,10 @@
-# INTRODUCTION
+Kerbalism is a mod for Kerbal Space Program that alters the game to add life support, radiation, failures and an entirely new way of doing science.
 
-Go beyond the routine of orbital mechanics and experience the full set of engineering challenges that space has to
-offer. This mod extends KSP by simulating the crew, components, resources and environment in a more complex way.
-All mechanics can be configured to some degree, or even disabled if you don't like some of them. A big part of the
-mod is fully data-driven, so that you can create your own customized game play with only a text editor and a
-minimal amount of espresso. Or simply use the set of rules already included, or the ones shared by other users.
+Go beyond the routine of orbital mechanics and experience the full set of engineering challenges that space has to offer. All mechanics can be configured to some degree, or even disabled if you don't like some of them. A big part of the mod is fully data-driven, so that you can create your own customized game play with only a text editor and a minimal amount of espresso. Or simply use a set of rules shared by other users.
 
 ## ARCHITECTURE
 
-Contrary to popular belief, the observable universe is not a sphere of a 3km radius centered around the active vessel.
-All mechanics are simulated for loaded and unloaded vessels alike, without exception. Acceptable performance was
-obtained by a mix of smart approximations and common sense. The computational complexity is by and large independent
-from the number of vessels.
+Contrary to popular belief, the observable universe is not a sphere of a 3km radius centered around the active vessel. All mechanics are simulated for loaded and unloaded vessels alike, without exception. Acceptable performance was obtained by a mix of smart approximations and common sense. The computational complexity is by and large independent from the number of vessels.
 
 ## RESOURCES
 
