@@ -3,4 +3,4 @@
 [FAQ]: https://github.com/Kerbalism/Kerbalism/wiki/FAQ
 [Documentation]: https://github.com/Kerbalism/Kerbalism/wiki/Introduction
 
-Kerbalism - [Documentation] - [FAQ] - [Changelog] - [Contributing]
+Kerbalism: Hundreds of Kerbals were killed in the making of this mod. - [Documentation] - [FAQ] - [Changelog] - [Contributing]
