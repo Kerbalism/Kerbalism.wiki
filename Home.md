@@ -56,9 +56,9 @@ Components don't last forever in the real world. This is modeled by a simple sys
 arbitrary modules. Manufacturing quality can be chosen in the editor, per-component, and improve the MTBF but also
 requires extra cost and mass. The crew can inspect and repair malfunctioned components. Redundancy now becomes a key aspect of the design phase.
 
-<img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/experiments.png" align="left">
-
 ## Science
+
+<img src="https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/experiments.png" align="left">
 
 Experiments don't return their science output instantly, they require some time to run. Some complete in minutes, others will take months. Not to worry, experiments can run on vessels in the background, you don't have to keep that vessel loaded.
 
