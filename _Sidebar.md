@@ -1,13 +1,15 @@
 [Contributing]: https://github.com/Kerbalism/Kerbalism/blob/master/CONTRIBUTING.md
 [Changelog]: https://github.com/Kerbalism/Kerbalism/blob/master/CHANGELOG.md
 [FAQ]: https://github.com/Kerbalism/Kerbalism/wiki/FAQ
+[Readme]: https://github.com/Kerbalism/Kerbalism/blob/master/README.md
 
 * [Home](Home)
 * [FAQ]
-* [Mod compatibility](Home-~-Mod-Support)
 * [Changelog]
 * [Contributing]
 * [About](Home-~-About)
+* [Readme]
+* [Mod compatibility](Home-~-Mod-Support)
 
 <details><summary><b>Play guide</b></summary><br/>
 
