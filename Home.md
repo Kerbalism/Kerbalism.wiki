@@ -81,7 +81,7 @@ It includes [MiniAVC]. If you opt-in, it will use the Internet to check whether 
 
 
 [Github releases]: https://github.com/Kerbalism/Kerbalism/releases
-[Github wiki]: https://github.com/Kerbalism/Kerbalism/wiki
+[Github wiki]: https://github.com/Kerbalism/Kerbalism/wiki/Introduction
 [GitHub issues]: https://github.com/Kerbalism/Kerbalism/issues
 [Dev Builds]: https://github.com/Kerbalism/DevBuilds/releases
 [Mod Compatibility]: https://github.com/Kerbalism/Kerbalism/wiki/Home-~-Mod-Support
