@@ -1,4 +1,4 @@
-Kerbalism was originally created by ShotgunNinja. It is now under active development by N70 and a number of contributors.
+Kerbalism was originally created by ShotgunNinja. It is now under active development by a number of contributors.
 
 CONTRIBUTORS
 ------------
