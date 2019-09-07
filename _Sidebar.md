@@ -4,11 +4,11 @@
 [Documentation]: https://github.com/Kerbalism/Kerbalism/wiki/Introduction
 
 * [Home](Home)
+* [FAQ]
 * [Documentation]
 * [Mod compatibility](Home-~-Mod-Support)
 * [Changelog]
 * [Contributing]
-* [FAQ]
 * [About](Home-~-About)
 
 <details><summary><b>Play guide</b></summary><br/>
