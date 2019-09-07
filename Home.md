@@ -31,7 +31,7 @@ Inflatable habitats are driven directly by the part pressure.
 Your crew need a constant intake of Food, Water and Oxygen. Failure to provide for these needs will result in
 unceremonious death. Configurable supply containers are provided.
 
-The kernels evolved in particular conditions of temperature, and at a very low level of radiation. You should reproduce these conditions wherever your crew go, no matter the external temperature or radiation at that point. Or else death ensues. The vessel habitat can be climatized at the expense of ElectricCharge. Environment radiation can be shielded by applying material layers to the hull, with obvious longevity vs mass trade off.
+Kerbals evolved in particular conditions of temperature, and at a very low level of radiation. You should reproduce these conditions wherever your crew go, no matter the external temperature or radiation at that point. Or else death ensues. The vessel habitat can be climatized at the expense of ElectricCharge. Environment radiation can be shielded by applying material layers to the hull, with obvious longevity vs mass trade off.
 
 ## Psychological needs
 
