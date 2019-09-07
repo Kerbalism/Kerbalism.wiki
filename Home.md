@@ -22,7 +22,7 @@ flux, the indirect solar flux bouncing off from celestial bodies, and the radiat
 The simulation of the latter is especially interesting, and contrary to popular models it is able to reproduce
 satisfactory results for both atmospheric and atmospheric-less worlds. Radiation is implemented using an overlapping hierarchy of 3D zones, modeled and rendered using signed distance fields. These are used to simulate inner and outer belts, magnetosphere and even the heliopause. Solar weather is represented by Coronal Mass Ejection events, that happen sporadically, increase radiation and cause communication blackouts.
 
-[![Kerbalism Radiation Belts](https://img.youtube.com/vi/CXmeSMBzf1c/0.jpg)](https://www.youtube.com/watch?v=CXmeSMBzf1c)
+[![Kerbalism Radiation Belts](https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/showcase/radiation.png)](https://www.youtube.com/watch?v=CXmeSMBzf1c)
 
 ## HABITAT
 
