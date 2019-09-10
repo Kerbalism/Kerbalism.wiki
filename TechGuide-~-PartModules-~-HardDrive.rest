@@ -33,5 +33,3 @@ Only one HardDrive module can be defined per part.
 If the capacities are >0, you can set up to ``maxDataCapacityFactor`` or ``maxSampleCapacityFactor`` times the base capacity in the editor.
 
 ``dataCapacityCost``, ``dataCapacityMass``, ``sampleCapacityCost`` and ``sampleCapacityMass`` are only effective for additional capacity only. The base ``dataCapacity`` / ``sampleCapacity`` is free, any additional capacity is *multiplied* with that value. A hard drive with 3 times the base capacity adds 3 times the cost factor to the part costs.
-
-Example: you have a drive with a capacity of 1.5MB, ``maxDataCapacityFactor`` is set to 3. This will let you select any value from these capacities: 1.5MB, 3MB, 4.5MB. The first option (1.5MB) will come at no additional cost. The second option will add the extra 1.5 * ``dataCapacityCost`` to the cost and 1.5 * ``dataCapacityMass`` to the mass, the third option will cost 3 * ``dataCapacityCost`` etc.
