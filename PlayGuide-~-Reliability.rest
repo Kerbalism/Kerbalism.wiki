@@ -14,7 +14,9 @@ Most engines have a limited number of ignitions, that means that you can turn th
 
 For these reasons it is highly adviseable to think about launch abort systems that will rescue your crew if anything should go wrong during liftoff!
 
-Running engines induces a lot of stress on the materials of the engines, so you can't do that indefinitely either. Many engines have a limited rated burn duration, which is no guarantee that it actually will last that long (but odds are they do). Once an engine reaches its operational limits, chances of permanent engine damage or engine loss rise exponentially.
+Since a running engine imposes immense loads on the engine itself, it won't keep burning forever. Many engines have a limited rated burn duration, which is no guarantee that it actually will last that long (but odds are they do). Once an engine reaches its operational limits, chances of permanent engine damage or engine loss rise exponentially.
+
+Good news is that Kerbals (on EVA) can inspect and repair engines, which restores the available ignitions and burn duration - at least to a degree.
 
 Quality
 -------
