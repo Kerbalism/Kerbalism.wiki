@@ -38,7 +38,6 @@ These settings can be used to select a profile, enable/disable features, fine-tu
 | SafeModeChance          | proportion of malfunctions fixed remotely for unmanned vessels                              | 0.5     |
 | IncentiveRedundancy     | if true, each malfunction will increase the MTBF of components in the same redundancy group | false   |
 | EnforceCoherency        | detect and avoid issues at high timewarp in external modules                                | true    |
-| TrackingPivot           | simulate tracking solar panel around the pivot                                              | true    |
 | HeadLampsCost           | EC/s cost if Eva headlamps are on                                                           | 0.002   |
 | DeathReputation         | reputation to remove in case of death                                                       | 100     |
 | BreakdownReputation     | reputation to remove in case of breakdown                                                   | 10      |
