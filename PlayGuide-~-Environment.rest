@@ -29,7 +29,7 @@ Frequency and intensity of CME events depends on the current level of solar acti
 
 During a CME event it is advisable to take extra care for all affected vessels with crew. For best protection, orient the vessel in such a way that the crew habitats are shielded from the sun by other parts of the vessel, like engines or big tanks. The bigger the mass, the better the shielding. This will reduce some of the particle radiation, but it also will generate `bremsstrahlung <https://en.wikipedia.org/wiki/Bremsstrahlung>`_ in the form of gamma rays. For optimal results, place a very heavy part at the biggest possible distance away from the crew compartements. You might want to consider this when designing vessels for crewed missions outside a magnetopause.
 
-uring phases of high solar activity, try to limit EVA missions to a minimum, and try to stay in the shadow.
+During phases of high solar activity, try to limit EVA missions to a minimum, and try to stay in the shadow.
 
 Radioactive parts
 -----------------
