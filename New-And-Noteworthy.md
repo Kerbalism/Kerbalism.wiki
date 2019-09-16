@@ -1,10 +1,10 @@
-Description of what happened in the last version
+Summary of the latest changes
 
 ## Kerbalism 3.1
 
-Elevator pitch sentence here
+Kopernicus support, radiation overhaul, reliable failures and a UI face lift!
 
-https://www.youtube.com/watch?v=RenfJb_T8DU
+[![New in Kerbalism 3.1](common_img/news/new_in_31.png)](https://www.youtube.com/watch?v=RenfJb_T8DU)
 
 
 ### Solar panels and resource simulation
@@ -67,4 +67,3 @@ engines can fail on or shortly after launch, always build with a LES!
 * SSTU solar panels (Version 0.11.49.161 and above)
 * Tarsier Space Technology #486
 * CommNet Constellation #439
-
