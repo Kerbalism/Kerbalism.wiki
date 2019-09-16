@@ -10,7 +10,7 @@
 
 The simulation of the solar panels finally got the overhaul it deserved. Gone are the days of unpredictable electricity blackouts during **time warp** that killed half your crew. While unloaded, all solar panels will now assumed to be oriented at a constant angle to the sun, which means that you finally can time warp probes with fixed solar panels - without suddenly running out of electricity half a year later.
 
-With this new implementation, Kerbalism finally supports **Kopernicus** star systems with **multiple suns**, as well as a wide variety of different solar panels - including the ones provided by SSTU (Version 0.11.49.161 and above). The new system even supports features that are crucial to RealismOverhaul (RO), like decaying panel efficiency over time!
+With this new implementation, Kerbalism now can support **Kopernicus** star systems with **multiple suns**, as well as a wide variety of different solar panels - including the ones provided by SSTU (Version 0.11.49.161 and above). The new system even supports features that are crucial to RealismOverhaul (RO), like decaying panel efficiency over time!
 
 
 ## Radiation
