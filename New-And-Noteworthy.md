@@ -18,16 +18,16 @@ tooltips show which processes generate / consume resources
 
 ### Radiation
 
-solar cycle, surface radiation, storms with varying intensity and frequency depend on solar cycle
-part shielding, bremsstrahlung
-EVAs irradiated by nearby emitters
-radiation damage
+The radiation model in Kerbalism was improved by a lot: **radiation belts** now can be **tilted** and no longer are fixed to bealigned with the planetary axis, there are **solar cycles** of activity that will affect frequency and intensity of coronal mass ejections, and celestial bodies can emit gamma radiation. In the case of the sun, the radiation levels will also be affected by the current solar activity.
 
+Radiation now also plays into **reliability**: some components are very sensitive and can fail sooner than expected if they're exposed to high radiation for too long.
 
-* Lead was replaced by a lighter alloy composite as a shielding material
-* Tilted radiation belts
-* Better formula for shielding efficiency calculation
-* EVAs will receive radiation from nearby emitters
+Kerbalism now looks closely at your vessel and **where you place radioactive parts**. If you build vessels with nuclear engines or reactors, make sure to put those components at the maximum possible distance from your habitats to minimize the amount of radiation to your crew. Also watch out on EVA missions: getting too close to a NERV engine will inflict considerable radiation on your kerbal!
+
+There is more: during a coronal mass ejection (CME) event, you now can try to hide the crew from the sun by putting the bulk of your vessel between the sun and the habitat. By doing that you can use the body of your vessel as a passive shield against the ionized radiation from the sun. The bigger the parts, the greater the effect - but there is a caveat: because of the [bremsstrahlung effect](https://en.wikipedia.org/wiki/Bremsstrahlung), the parts that absorbe the ionized radiation will emit gamma radiation. The only way to protect your crew from gamma radiation is by keeping your distance from it. Keep that in mind when building your interplanetary ships!
+
+Speaking of radiation shielding: Kerbalism now uses a high tech and light layered alloy composite as shielding material. It provides the same shielding effect while being three times lighter.
+
 
 ### Reliability
 
