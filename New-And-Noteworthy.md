@@ -53,7 +53,7 @@ Engine failures are new to Kerbalism. Many rocket motors cannot run for too long
 
 ## Other mods
 
-Some effort was done to support the following mods, either by adding support configurations or changes to Kerbalism:
+Some effort went into supporting the following mods, by configuration or code changes:
 
 * Sounding Rockets
 * Universal Storage 2 fuel cells 
