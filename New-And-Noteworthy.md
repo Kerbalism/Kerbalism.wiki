@@ -15,7 +15,7 @@ With this new implementation, Kerbalism now can support **Kopernicus** star syst
 
 ## Radiation
 
-The radiation model in Kerbalism was improved by a lot: **radiation belts** now can be **tilted** and no longer are fixed to bealigned with the planetary axis, there are **solar cycles** of activity that will affect frequency and intensity of coronal mass ejections, and celestial bodies can emit gamma radiation. In the case of the sun, the radiation levels will also be affected by the current solar activity.
+The radiation model in Kerbalism was improved by a lot: **radiation belts** now can be **tilted** and no longer are fixed to be aligned with the planetary axis. There are **solar cycles** of activity that will affect frequency and intensity of coronal mass ejections, and celestial bodies can emit gamma radiation. In the case of the sun, the radiation levels will also be affected by the current solar activity.
 
 Radiation now also plays into **reliability**: some components are very sensitive and can fail sooner than expected if they're exposed to high radiation for too long.
 
