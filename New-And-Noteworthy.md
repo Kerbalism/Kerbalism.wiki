@@ -50,6 +50,9 @@ Engine failures are new to Kerbalism. Many rocket motors cannot run for too long
 * Asteroid surface samples work again #458
 * Gravity ring no longer disappears with Community Category Kit 
 
+## RemoteTech
+
+There are a few issues with **RemoteTech** and unfortunately noone willing to look into it. Until that changes, we no longer recommend using it.
 
 ## Other mods
 
