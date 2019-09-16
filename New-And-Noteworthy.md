@@ -1,5 +1,5 @@
 
-# Kerbalism 3.1
+# Kerbalism 3.1 _(currently in development)_
 
 **Kopernicus support, radiation overhaul, improved reliability and more!**
 
@@ -10,7 +10,7 @@
 
 The simulation of the solar panels finally got the overhaul it deserved. Gone are the days of unpredictable electricity blackouts during **time warp** that killed half your crew. While unloaded, all solar panels will now assumed to be oriented at a constant angle to the sun, which means that you finally can time warp probes with fixed solar panels - without suddenly running out of electricity half a year later.
 
-With this new implementation, Kerbalism finally supports **Kopernicus** star systems with **multiple suns**, as well as a wide variety of different solar panels - including the ones provided by SSTU. The new system even supports features that are crucial to RealismOverhaul (RO), like decaying panel efficiency over time!
+With this new implementation, Kerbalism finally supports **Kopernicus** star systems with **multiple suns**, as well as a wide variety of different solar panels - including the ones provided by SSTU (Version 0.11.49.161 and above). The new system even supports features that are crucial to RealismOverhaul (RO), like decaying panel efficiency over time!
 
 
 ## Radiation
@@ -28,39 +28,38 @@ Speaking of radiation shielding: Kerbalism now uses a high tech and light layere
 
 ## Reliability
 
-reliability UI, engine ignition limit + burn limit
-engines can fail on or shortly after launch, always build with a LES!
+There now is a window dedicated to part failures, which you can use to see which parts are failed, which ones can still be repaired and which parts need inspection and maintenance... yes, maintenance: you can do maintenance on EVA. Go to any part, inspect it for damages, and if something seems odd you can repair the part before it breaks down. Finally something useful to do on your EVA missions!
 
-* Broken antennas / data transmitters will no longer transmit data 
-* engine failures depending on ignitions and burn duration
-* radiation damage to solar panels, transmitters and reaction wheels
+Engine failures are new to Kerbalism. Many rocket motors cannot run for too long, some can be ignited only a limited number of times, and there is no guarantee that an igintion works every time. So dust off your launch escape tower, you'll need it! The time will come when your main engine explodes 5 seconds after liftoff, and that will be the time when your finger that was cirling above the abort button will come down, yanking your crew capsule away from the emerging explosion.
 
 
-## Misc
+## Various other things
 
-* Warn users about incompatible mods or missing CommunityResourcePack
-* Implemented resource rate per consumer/producer information tooltip in the Supply section of the vessel telemetry panel
-* When transmitting data, prioritize the file with the highest value
-* Science summary UI in telemetry
+* Tooltips in the monitor will now show which components / process use up or produce resources
+* Kerbalism will now check for mods that are known to cause problems and give out a warning if one is detected. A the same time, it will display a warning if CommunityResourcePack (CRP) could not be found, or if there are multiple Kerbalism configurations installed at the same time.
+* When transmitting data, the file with the highest scientific value is transmitted first
+* Science summary UI in telemetry will tell you when your probe transmitted the last bit of science, and how much it did in total
 * Show experiment result description in finished message and file manager tooltip #488
+* General UI face lifting. You'll see for yourself.
 * Tweakable hard drive capacity
 
 ## Bugfixes
 
-* Breaking ground contracts, rovers
-* Asteroid surface sample #458
-* gravity ring disappearing with Community Category Kit 
+* **Breaking ground** sample return contracts are fixed
+* Breaking ground rover arm experiments are doable
+* Asteroid surface samples work again #458
+* Gravity ring no longer disappears with Community Category Kit 
 
 
 ## Other mods
 
-* Kopernicus multi-star support
+Some effort was done to support the following mods, either by adding support configurations or changes to Kerbalism:
+
 * Sounding Rockets
-* Presisted rotation and background simulation
 * Universal Storage 2 fuel cells 
 * Unkerballed start tech tree
-* ReStock+ adds a new probe core, now it has storage
+* ReStock+ (new probe core, now it has storage)
 * Kerbal Atomics engines now emit radiation
-* SSTU solar panels (Version 0.11.49.161 and above)
+* SSTU solar panels (requires Version 0.11.49.161 and above)
 * Tarsier Space Technology #486
 * CommNet Constellation #439
