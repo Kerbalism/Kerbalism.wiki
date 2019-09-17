@@ -4,6 +4,9 @@ Kerbalism is a mod for Kerbal Space Program that alters the game to add life sup
 
 Go beyond the routine of orbital mechanics and experience the full set of engineering challenges that space has to offer. All mechanics can be configured to some degree, or even disabled if you don't like some of them. A big part of the mod is fully data-driven, so that you can create your own customized game play with only a text editor and a minimal amount of espresso. Or simply use a set of rules shared by other users.
 
+**Download** from **[Github releases]** or **[CKAN]**, Requires [Module Manager] and [CommunityResourcePack] (see [Readme])
+
+
 ## All vessels, all the time
 
 Contrary to popular belief, the observable universe is not a sphere of a 3km radius centered around the active vessel. All mechanics are simulated for loaded and unloaded vessels alike, without exception. Acceptable performance was obtained by a mix of smart approximations and common sense. The performance impact on the game is by and large independent from the number of vessels.
@@ -86,3 +89,8 @@ Kerbalism has a nice user interface. A planner UI is available in the editor, to
 Most stock modules and some third-party ones are emulated for what concerns the mechanics introduced by the mod. The level of support depends on the specific module, and may include: simulation of resource consumption and production in unloaded vessels, fixing of timewarp issues in loaded vessels, the ability to disable the module after malfunctions, and also the means to start and stop the module in an automation script.
 
 [KerbalismBanner]: https://github.com/Kerbalism/Kerbalism/raw/master/misc/img/banner.png
+[CKAN]: https://forum.kerbalspaceprogram.com/index.php?/topic/154922-ckan-the-comprehensive-kerbal-archive-network-v1264-orion/
+[Github releases]: https://github.com/Kerbalism/Kerbalism/releases
+[Module Manager]: https://github.com/sarbian/ModuleManager/releases
+[CommunityResourcePack]: https://github.com/BobPalmer/CommunityResourcePack/releases
+[Readme]: https://github.com/Kerbalism/Kerbalism/edit/master/README.md
