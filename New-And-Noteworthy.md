@@ -52,7 +52,7 @@ Engine failures are new to Kerbalism. Many rocket motors cannot run for too long
 
 ## RemoteTech
 
-There are a few issues with **RemoteTech** and unfortunately noone willing to look into it. Until that changes, we no longer recommend using it.
+We dropped support for **RemoteTech**. There are a few issues with it and unfortunately noone willing to look into them. Until that changes, we no longer recommend using it, and Kerbalism will display a warning message to tell the user about it.
 
 ## Other mods
 
