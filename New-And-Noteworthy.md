@@ -6,7 +6,7 @@
 [![New in Kerbalism 3.1](common_img/news/new_in_31.png)](https://www.youtube.com/watch?v=RenfJb_T8DU)
 
 
-## Solar panels and multiple suns
+## Solar panels and Kopernicus
 
 The simulation of the solar panels finally got the overhaul it deserved. Gone are the days of unpredictable electricity blackouts during **time warp** that killed half your crew. While unloaded, all solar panels will now assumed to be oriented at a constant angle to the sun, which means that you finally can time warp probes with fixed solar panels - without suddenly running out of electricity half a year later.
 
