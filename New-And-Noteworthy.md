@@ -17,7 +17,11 @@ With this new implementation, Kerbalism now can support **Kopernicus** star syst
 
 The radiation model in Kerbalism was improved by a lot: **radiation belts** now can be **tilted** and no longer are fixed to be aligned with the planetary axis. There are **solar cycles** of activity that will affect frequency and intensity of coronal mass ejections, and celestial bodies can emit gamma radiation. In the case of the sun, the radiation levels will also be affected by the current solar activity.
 
+Shape and location of the radiation belts around Kerbin changed considerably. The model is now a lot closer to how the Van Allen Belts around earth. This means that the inner belt moved a lot closer to the surface, and the outer belt extends a lot farther out than it used to. So watch out if you have any crewed vessels in orbit!
+
 Radiation now also plays into **reliability**: some components are very sensitive and can fail sooner than expected if they're exposed to high radiation for too long.
+
+In combination with the now extended outer radiation belt this means that you really should invest in high quality parts for stationary satellites, because the geostationary orbit now skims along the border of the outer radiation belt!
 
 Kerbalism now looks closely at your vessel and **where you place radioactive parts**. If you build vessels with nuclear engines or reactors, make sure to put those components at the maximum possible distance from your habitats to minimize the amount of radiation to your crew. Also watch out on EVA missions: getting too close to a NERV engine will inflict considerable radiation on your kerbal!
 
