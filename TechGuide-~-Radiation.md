@@ -7,9 +7,10 @@ Modding Kerbalism's Radiation Model
 ---------------
 A *RadiationModel* defines the signed distance function parameters that determine the shapes of the inner belt, outer belt and magnetopause. The model can be assigned to one or more celestial bodies using *RadiationBody*.
 
-The inner belt is a torus. The *a* radius defines the distance from the section center to the origin. The *b* radius defines the radius of the section.
+A belt is a torus with a distance, a radius and a deform_xy parameter. Distance defines the distance from the section center to the center of the body. The radius defines the size of the section. With deform_xy you can stretch or flatten the torus (1 is a perfect circle).
+From that torus, you can substract another torus border, it has the same parameters.
 
-The outer belt is the boolean subtraction of a torus with another torus. The second torus is equal to the first, except for the fact that the *b* radius is reduced by a border factor. This in turn is not constant everywhere but fades from the *outer_border_start* at the origin to the *outer_border_end* at the domain boundary.
+You can use this page to tweak the values and see what it is going to look like in the game: https://www.desmos.com/calculator/rxhsef6cxq
 
 The magnetopause is simply a sphere, possibly deformed along the *body->star* vector to define a magnetotail.
 
