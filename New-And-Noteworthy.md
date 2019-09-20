@@ -17,7 +17,7 @@ With this new implementation, Kerbalism now can support **Kopernicus** star syst
 
 The radiation model in Kerbalism was improved by a lot: **radiation belts** now can be **tilted** and no longer are fixed to be aligned with the planetary axis. There are **solar cycles** of activity that will affect frequency and intensity of coronal mass ejections, and celestial bodies can emit gamma radiation. In the case of the sun, the radiation levels will also be affected by the current solar activity.
 
-![Radiation Belts](common_img/rdr/belts-2.png)
+![Radiation Belts](common_img/rdr/belts-2.png|width=250)
 
 **Shape and location of the radiation belts** around Kerbin **changed considerably**. The model is now a lot closer to the Van Allen Belts around earth. This means that the inner belt was moved closer to the surface, and the outer belt extends a lot farther out than it used to. So **check the orbits of your crewed vessels** after update, they now might be in a radiation field!
 
