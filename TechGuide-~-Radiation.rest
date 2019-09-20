@@ -1,5 +1,5 @@
 .. _settings: ../Settings
-.. |RadiationField| image:: common_img/rdr/radiation-fields-0.png
+.. |RadiationField| image:: common_img/rdr/belts-3.png
 
 |RadiationField|
 
