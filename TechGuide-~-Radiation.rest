@@ -11,6 +11,7 @@ A belt is a torus with a distance, a radius and a deform_xy parameter. Distance 
 From that torus, you can substract another torus border, it has the same parameters.
 
 Modelling Kerbins radiation belts
+
 * Inner belt: https://www.desmos.com/calculator/rxhsef6cxq
 * Outer belt: https://www.desmos.com/calculator/ocj0mqx2m0
 
