@@ -39,6 +39,11 @@ There now is a window dedicated to part failures. It gives a nice overview over 
 Engine failures are new to Kerbalism. Many rocket motors cannot run for too long, some can be ignited only a limited number of times, and there is no guarantee that an igintion works every time. The time will come when your main engine explodes 5 seconds after liftoff, so dust off your launch escape towers - you'll need them!
 
 
+## Science
+
+The science implementation got a good shake down that should improve the overall performance (read: frame rate) a bit. Also, some of the most often reported quirks should be fixed with this - and the UI now looks really great!
+
+
 ## Various other things
 
 * Tooltips in the monitor will now show which components / process use up or produce resources
