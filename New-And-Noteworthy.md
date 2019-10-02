@@ -57,10 +57,14 @@ The science implementation got a good shake down that should improve the overall
 
 ## Bugfixes
 
+Just the ones that stand out the most:
+
 * **Breaking ground** sample return contracts are fixed
 * Breaking ground rover arm experiments are doable
 * Asteroid surface samples work again #458
 * Gravity ring no longer disappears with Community Category Kit 
+
+The list of fixes is very long, I suggest to check out the issues page on GitHub.
 
 ## RemoteTech
 
