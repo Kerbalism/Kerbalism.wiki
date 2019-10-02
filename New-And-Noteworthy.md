@@ -36,7 +36,7 @@ Speaking of radiation shielding: Kerbalism now uses a high tech and light layere
 
 There now is a window dedicated to part failures. It gives a nice overview over busted parts, parts that still can be repaired and which parts need inspection and maintenance... yes, maintenance: you can do maintenance on EVA. Go to any part, inspect it for damages, and if something seems odd you can repair the part before it breaks down. Finally something useful to do on your EVA missions!
 
-Engine failures are new to Kerbalism. Many rocket motors cannot run for too long, some can be ignited only a limited number of times, and there is no guarantee that an igintion works every time. The time will come when your main engine explodes 5 seconds after liftoff, so dust off your launch escape towers - you'll need them!
+*Engine failures* are new, and no longer depend on MTBF. Many rocket motors cannot run for too long, some can be ignited only a limited number of times, and there is no guarantee that an igintion works every time. Planning for redundancy is highly recommended. The time will come when your main engine explodes 5 seconds after liftoff, so dust off your launch escape towers - you'll need them!
 
 
 ## Science
@@ -62,7 +62,7 @@ Just the ones that stand out the most:
 * **Breaking ground** sample return contracts are fixed
 * Breaking ground rover arm experiments are doable
 * Asteroid surface samples work again #458
-* Gravity ring no longer disappears with Community Category Kit 
+* Gravity ring no longer disappears with Community Category Kit
 
 The list of fixes is very long, I suggest to check out the issues page on GitHub.
 
