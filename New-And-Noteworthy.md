@@ -46,6 +46,7 @@ The science implementation got a good shake down that should improve the overall
 
 ## Various other things
 
+* Humidity is gone. There are no more humidity controllers, and there won't be any condense water that can cause issues.
 * Tooltips in the monitor will now show which components / process use up or produce resources
 * Kerbalism will now check for mods that are known to cause problems and give out a warning if one is detected. A the same time, it will display a warning if CommunityResourcePack (CRP) could not be found, or if there are multiple Kerbalism configurations installed at the same time.
 * When transmitting data, the file with the highest scientific value is transmitted first
