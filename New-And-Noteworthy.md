@@ -1,7 +1,7 @@
 
 # Kerbalism 3.1 _(currently in development)_
 
-**Kopernicus support, radiation overhaul, improved reliability and more!**
+**Kopernicus support, radiation overhaul, science, improved reliability and more!**
 
 [![New in Kerbalism 3.1](common_img/news/new_in_31.png)](https://www.youtube.com/watch?v=RenfJb_T8DU)
 
@@ -12,6 +12,9 @@ The simulation of the solar panels finally got the overhaul it deserved. Gone ar
 
 With this new implementation, Kerbalism now can support **Kopernicus** star systems with **multiple suns**, as well as a wide variety of different solar panels - including the ones provided by SSTU (Version 0.11.49.161 and above). The new system even supports features that are crucial to RealismOverhaul (RO), like decaying panel efficiency over time!
 
+## Science
+
+Again, the Kerbalism science system got an update. There is a new UI that really helps in planning and running those experiments, many little issues and oddities have been fixed. Rumor has it you will get an overview about which science has been done where, and - most importantly - where it hasn't. 
 
 ## Radiation
 
