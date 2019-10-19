@@ -14,7 +14,7 @@ With this new implementation, Kerbalism now can support **Kopernicus** star syst
 
 ## Science
 
-Again, the Kerbalism science system got an update. There is a new UI that really helps in planning and running those experiments, many little issues and oddities have been fixed. Rumor has it you will get an overview about which science has been done where, and - most importantly - where it hasn't. 
+The science implementation got a good shake down that should improve the overall performance (read: frame rate) a bit. Also, some of the most often reported quirks should be fixed with this - and the UI now looks really great! The new science archive helps in planning and running all those experiments. Additionally, many little issues and oddities have been fixed.
 
 ## Radiation
 
@@ -40,11 +40,6 @@ Speaking of radiation shielding: Kerbalism now uses a high tech and light layere
 There now is a window dedicated to part failures. It gives a nice overview over busted parts, parts that still can be repaired and which parts need inspection and maintenance... yes, maintenance: you can do maintenance on EVA. Go to any part, inspect it for damages, and if something seems odd you can repair the part before it breaks down. Finally something useful to do on your EVA missions!
 
 **Engine failures** are new, and no longer depend on MTBF. Many rocket motors cannot run for too long, some can be ignited only a limited number of times, and there is no guarantee that an igintion works every time. Planning for redundancy is highly recommended. The time will come when your main engine explodes 5 seconds after liftoff, so dust off your launch escape towers - you'll need them!
-
-
-## Science
-
-The science implementation got a good shake down that should improve the overall performance (read: frame rate) a bit. Also, some of the most often reported quirks should be fixed with this - and the UI now looks really great!
 
 
 ## Various other things
