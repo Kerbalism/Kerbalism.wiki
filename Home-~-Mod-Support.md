@@ -128,10 +128,11 @@ If you encounter an issue with a mod, please let us know on the [official Discor
 | Stock Size Real Solar System    | 0.0.3.1  | Supported     | Radiation definitions |
 
 ## Science mods
-|  Mod                       | Version | Compatibility | Notes                                |
-| -------------------------- | ------- | ------------- | ------------------------------------ |
-| DMagic Orbital Science     | 1.4.2   | Supported     | Antenna configs                      |
-| Surface Experiment Package | ?       | Supported     | Configs : experiment value rebalance |
+|  Mod                       | Version | Compatibility    | Notes                                |
+| -------------------------- | ------- | ---------------- | ------------------------------------ |
+| DMagic Orbital Science     | 1.4.2   | Supported        | Antenna configs                      |
+| Surface Experiment Package | ?       | Supported        | Configs: experiment value rebalance  |
+| FieldResearch Contracts    | any     | **Incompatible** | AllScienceSubjects* functions broken |
 
 ## Other supported mods
 TODO : add those to the tables
