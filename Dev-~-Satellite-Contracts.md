@@ -91,6 +91,17 @@ All these contracts should be renewable, with better rewards for renewal, to enc
 #### Survey telescopes
 The most important features of a survey telescope are field of view and exposure duration. Orbits are chosen based off of a balance of availability of portions of the sky and ease of bringing data back down.
 
+- TESS's 13.7 day Lunar Resonant Orbit (P/2) is a good exotic orbit case study:
+  - Extended observations
+  - Thermal stability (lack of eclipses, theoretically convenient earth and moon positions)
+  - Low Earth/Moon stray light level compared with LEO(!)
+  - Low radiation (never gets low enough to be inside the Van Allen belts)
+  - Excellent pointing stability (lack of atmospheric drag or gravity gradient, much like an earth leading/trailing orbit)
+  - Kozai mechanism induced stability(!?) here, meaning no need for stationkeeping
+  - High downlink rates (apogee is not much farther than the Moon, perigee is slightly closer than GEO, so very easy with 34 m dishes on the DSN)
+Notable slide: https://photos.app.goo.gl/4K8g8HG32cGENk8z9
+sourced from an STScI talk: https://cloudproject.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=768b2761-a534-4026-b644-a9e40150ccd2
+
 #### Special considerations for infrared astronomy
 Compared with optical telescopes, the primary problem is cooling. Aside perhaps from [Hubble](https://en.wikipedia.org/wiki/Hubble_Space_Telescope) (which only goes out to 1.6 μm, and only gained that ability after the second servicing mission) and early iterations of [SIRTF](https://en.wikipedia.org/wiki/Spitzer_Space_Telescope) (which would have been brought back to earth for maintenance and refilling coolant every few weeks), infrared instruments make extensive use of passive cooling, and are exclusively placed in orbits to mitigate heating from the Earth and Sun. Several orbits are used to this end.
 
