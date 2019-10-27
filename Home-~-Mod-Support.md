@@ -11,7 +11,7 @@ In addition to this list, you can have a look inside the [support folder](https:
 
 ## Major incompatible mods
 - All **life support mods** (TAC-LS, USI-LS, Snacks...)
-- **USI-MKS** : Some USI parts sub-mods are supported, but the MKS features are removed. There is too much feature overlap, integration is not possible.
+- **USI-MKS** : Some USI parts sub-mods are supported, but the MKS features are removed. There is too much feature overlap, integration is not possible. Asking for MKS support is a good way to get ignored.
 - **RP-0/RP-1** : Support is provided by [ROKerbalism](https://github.com/Standecco/ROKerbalism), a third-party configuration pack.
 
 ## Why is Kerbalism messing with mods and stock modules ?
