@@ -126,6 +126,7 @@ If you encounter an issue with a mod, please let us know on the [official Discor
 | Outer Planets (OPM)             | Jul 2018 | Supported     | Radiation definitions |
 | Quarter Sized Real Solar System | 1.0      | Supported     | Radiation definitions |
 | Stock Size Real Solar System    | 0.0.3.1  | Supported     | Radiation definitions |
+| JNSQ                            | 0.8.5    | Supported     | Radiation definitions, support is on their side|
 
 ## Science mods
 |  Mod                       | Version | Compatibility    | Notes                                |
