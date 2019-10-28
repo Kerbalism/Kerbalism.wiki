@@ -23,7 +23,7 @@ Radiation Models can be modified, see the "Modding Kerbalism's Radiation Models"
 
 Coronal Mass Ejection (CME)
 ---------------------------
-`Coronal Mass Ejection <https://en.wikipedia.org/wiki/Coronal_mass_ejection>`_ events are generated in a stars corona, and move toward either a planetary system or a star-orbiting vessel. A warning will be issued as soon as a relevant CME event is detected that will hit any vessel. When the CME hits a planetary system or a star-orbiting vessel, all vessels outside of a magnetopause and in direct line of sight of a Star will receive extra radiation. Vessels inside of a magnetopause will instead suffer a communications *blackout*. The effects last for some time until the situation returns to normality.
+[Coronal Mass Ejection](https://en.wikipedia.org/wiki/Coronal_mass_ejection) events are generated in a stars corona, and move toward either a planetary system or a star-orbiting vessel. A warning will be issued as soon as a relevant CME event is detected that will hit any vessel. When the CME hits a planetary system or a star-orbiting vessel, all vessels outside of a magnetopause and in direct line of sight of a Star will receive extra radiation. Vessels inside of a magnetopause will instead suffer a communications *blackout*. The effects last for some time until the situation returns to normality.
 
 Frequency and intensity of CME events depends on the current level of solar activity, which again changes over time according to a solar cycle duration. So does the surface radiation emitted by the sun, if there is any.
 
