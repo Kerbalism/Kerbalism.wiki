@@ -11,7 +11,7 @@ In addition to this list, you can have a look inside the [support folder](https:
 
 ## Major incompatible mods
 - All **life support mods** (TAC-LS, USI-LS, Snacks...)
-- **USI-MKS** : Some USI parts sub-mods are supported, but the MKS features are removed. There is too much feature overlap, integration is not possible.
+- **USI-MKS** : Some USI parts sub-mods are supported, but the MKS features are removed. There is too much feature overlap, integration is not possible. Asking for MKS support is a good way to get ignored.
 - **RP-0/RP-1** : Support is provided by [ROKerbalism](https://github.com/Standecco/ROKerbalism), a third-party configuration pack.
 
 ## Why is Kerbalism messing with mods and stock modules ?
@@ -126,12 +126,14 @@ If you encounter an issue with a mod, please let us know on the [official Discor
 | Outer Planets (OPM)             | Jul 2018 | Supported     | Radiation definitions |
 | Quarter Sized Real Solar System | 1.0      | Supported     | Radiation definitions |
 | Stock Size Real Solar System    | 0.0.3.1  | Supported     | Radiation definitions |
+| JNSQ                            | 0.8.5    | Supported     | Radiation definitions, support is on their side|
 
 ## Science mods
-|  Mod                       | Version | Compatibility | Notes                                |
-| -------------------------- | ------- | ------------- | ------------------------------------ |
-| DMagic Orbital Science     | 1.4.2   | Supported     | Antenna configs                      |
-| Surface Experiment Package | ?       | Supported     | Configs : experiment value rebalance |
+|  Mod                       | Version | Compatibility    | Notes                                |
+| -------------------------- | ------- | ---------------- | ------------------------------------ |
+| DMagic Orbital Science     | 1.4.2   | Supported        | Antenna configs                      |
+| Surface Experiment Package | ?       | Supported        | Configs: experiment value rebalance  |
+| FieldResearch Contracts    | any     | **Incompatible** | AllScienceSubjects* functions broken |
 
 ## Other supported mods
 TODO : add those to the tables

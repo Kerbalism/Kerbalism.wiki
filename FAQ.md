@@ -24,3 +24,19 @@ A: Can't be done, sorry. Kerbalism replaces (almost) all of the science part mod
 ## Q: How can i turn off Kerbalisms science system?
 
 A: You need to edit ``GameData/KerbalismConfig/Settings.cfg`` and find the line that says ``Science = true`` - change it to ``Science = false``.
+
+## Q: There is massive power drain when ResearchBodies is installed
+
+A: Delete the file `GameData/REPOSoftTech/ResearchBodies/ResearchBodiesMMRemoteTech.cfg`
+
+## Q: Why don't you support RemoteTech any more?
+
+A: We discontinued the support of RemoteTech. It still has support code in Kerbalism, and it works to a degree, but you will get a warning message if you have RemoteTech installed.
+
+The main reason for this is that none of the active contributors had been using RT for a while, so it is not being looked after. On top of that, the folks at RealismOverhaul have two different alternatives to RT that work well with Kerbalism. Since there are issues regarding RT but noone will be working on resolving those, we let players know up front that they're using something that might not work very well instead of letting them find out later in the game, when it may be too late.
+
+If you still want to use RemoteTech and want to disable the warning, add the following line to the `Settings.cfg` file:
+
+```
+ModsWarning = none
+```

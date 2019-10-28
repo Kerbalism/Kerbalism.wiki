@@ -1,7 +1,7 @@
 
 # Kerbalism 3.1 _(currently in development)_
 
-**Kopernicus support, radiation overhaul, improved reliability and more!**
+**Kopernicus support, radiation overhaul, science, improved reliability and more!**
 
 [![New in Kerbalism 3.1](common_img/news/new_in_31.png)](https://www.youtube.com/watch?v=RenfJb_T8DU)
 
@@ -12,8 +12,13 @@ The simulation of the solar panels finally got the overhaul it deserved. Gone ar
 
 With this new implementation, Kerbalism now can support **Kopernicus** star systems with **multiple suns**, as well as a wide variety of different solar panels - including the ones provided by SSTU (Version 0.11.49.161 and above). The new system even supports features that are crucial to RealismOverhaul (RO), like decaying panel efficiency over time!
 
+## Science
+
+The science implementation got a good shake down that should improve the overall performance (read: frame rate) a bit. Also, some of the most often reported quirks should be fixed with this - and the UI now looks really great! The new science archive helps in planning and running all those experiments. Additionally, many little issues and oddities have been fixed.
 
 ## Radiation
+
+<img src="common_img/rdr/belts-2.png" width="400" align="right">
 
 The radiation model in Kerbalism was improved by a lot: **radiation belts** now can be **tilted** and no longer are fixed to be aligned with the planetary axis. There are **solar cycles** of activity that will affect frequency and intensity of coronal mass ejections, and celestial bodies can emit gamma radiation. In the case of the sun, the radiation levels will also be affected by the current solar activity.
 
@@ -34,11 +39,12 @@ Speaking of radiation shielding: Kerbalism now uses a high tech and light layere
 
 There now is a window dedicated to part failures. It gives a nice overview over busted parts, parts that still can be repaired and which parts need inspection and maintenance... yes, maintenance: you can do maintenance on EVA. Go to any part, inspect it for damages, and if something seems odd you can repair the part before it breaks down. Finally something useful to do on your EVA missions!
 
-Engine failures are new to Kerbalism. Many rocket motors cannot run for too long, some can be ignited only a limited number of times, and there is no guarantee that an igintion works every time. The time will come when your main engine explodes 5 seconds after liftoff, so dust off your launch escape towers - you'll need them!
+**Engine failures** are new, and no longer depend on MTBF. Many rocket motors cannot run for too long, some can be ignited only a limited number of times, and there is no guarantee that an igintion works every time. Planning for redundancy is highly recommended. The time will come when your main engine explodes 5 seconds after liftoff, so dust off your launch escape towers - you'll need them!
 
 
 ## Various other things
 
+* Humidity is gone. There are no more humidity controllers, and there won't be any condense water that can cause issues.
 * Tooltips in the monitor will now show which components / process use up or produce resources
 * Kerbalism will now check for mods that are known to cause problems and give out a warning if one is detected. A the same time, it will display a warning if CommunityResourcePack (CRP) could not be found, or if there are multiple Kerbalism configurations installed at the same time.
 * When transmitting data, the file with the highest scientific value is transmitted first
@@ -49,10 +55,14 @@ Engine failures are new to Kerbalism. Many rocket motors cannot run for too long
 
 ## Bugfixes
 
+Just the ones that stand out the most:
+
 * **Breaking ground** sample return contracts are fixed
 * Breaking ground rover arm experiments are doable
 * Asteroid surface samples work again #458
-* Gravity ring no longer disappears with Community Category Kit 
+* Gravity ring no longer disappears with Community Category Kit
+
+The list of fixes is very long, I suggest to check out the issues page on GitHub.
 
 ## RemoteTech
 
