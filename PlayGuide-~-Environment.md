@@ -27,9 +27,11 @@ Coronal Mass Ejection (CME)
 
 Frequency and intensity of CME events depends on the current level of solar activity, which again changes over time according to a solar cycle duration. So does the surface radiation emitted by the sun, if there is any.
 
-During a CME event it is advisable to take extra care for all affected vessels with crew. For best protection, orient the vessel in such a way that the crew habitats are shielded from the sun by other parts of the vessel, like engines or big tanks. The bigger the mass, the better the shielding. This will reduce some of the particle radiation, but it also will generate `bremsstrahlung <https://en.wikipedia.org/wiki/Bremsstrahlung>`_ in the form of gamma rays. For optimal results, place a very heavy part at the biggest possible distance away from the crew compartements. You might want to consider this when designing vessels for crewed missions outside a magnetopause.
+During a CME event it is advisable to take extra care for all affected vessels with crew. For best protection, orient the vessel in such a way that the crew habitats are shielded from the sun by other parts of the vessel, like engines or big tanks. The bigger the mass, the better the shielding. This will reduce some of the particle radiation, but it also will generate [bremsstrahlung](https://en.wikipedia.org/wiki/Bremsstrahlung) in the form of gamma rays. For optimal results, place a very heavy part at the biggest possible distance away from the crew compartements. You might want to consider this when designing vessels for crewed missions outside a magnetopause.
 
 During phases of high solar activity, try to limit EVA missions to a minimum, and try to stay in the shadow.
+
+![Protecting habitats against CME events](https://raw.githubusercontent.com/wiki/Kerbalism/Kerbalism/common_img/rdr/deep_space_station.png)
 
 Radioactive parts
 -----------------
