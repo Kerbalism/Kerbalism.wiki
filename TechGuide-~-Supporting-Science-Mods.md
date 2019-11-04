@@ -69,7 +69,7 @@ Mods that implement new custom experiments have two options :
     !MODULE[MyNonKerbalismScienceModule] {}
 }
 ```
-You can find examples using this template in the [DMagic Orbital Science patch](https://github.com/Kerbalism/Kerbalism/blob/dev/GameData/KerbalismConfig/System/ScienceRework/ModSupport/DMagicOrbitalScience.cfg)
+You can find examples using this template in the [DMagic Orbital Science patch](https://github.com/Kerbalism/Kerbalism/blob/4a7316b4645a44aff0db504588be7000becc0812/GameData/KerbalismConfig/System/ScienceRework/ModSupport/DMagicOrbitalScience.cfg)
 
 ## `KERBALISM_EXPERIMENT` documentation
 
