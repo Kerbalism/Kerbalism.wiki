@@ -47,26 +47,14 @@ Here is a list of currently supported requirements:###
 | TemperatureMin, TemperatureMax | min./max. Temperature in Kelvin |
 | AltitudeMin, AltitudeMax | min./max. Altitude in Meters |
 | RadiationMin, RadiationMax | min./max. radiation in rad/h |
-| Microgravity | not on a surface, not in atmosphere. |
-| Body | body on which the experiment can run. More than one name can be given (separate with semicolon), to exclude a body prefix it with ! (f.i. `Body:Eve;Duna;!Kerbin`) |
 | Shadow | vessel must not be exposed to sunlight |
 | Sunlight | vessel must be in the presence of a supreme being that radiates warmth and light upon it |
-| Surface | vessel must be on a surface |
-| Atmosphere | vessel must be within an atmosphere |
-| AtmosphereBody | vessel must be within the SOI of a body with atmosphere |
 | AtmosphereAltMin, AtmosphereAltMax | Altitude of vessel as a multiplier of atmosphere thickness. On Kerbin, AtmosphereAltMin:1 equals 70km. |
-| Vacuum | the opposite of Atmosphere |
-| BodyWithAtmosphere, BodyWithoutAtmosphere | does what it says on the tin. |
-| Ocean | vessel must be submerged |
-| PlanetarySpace | in planetary space, i.e. not around the sun |
 | AbsoluteZero | temperature < 30 K |
 | InnerBelt | vessel must be in a inner Van Allen Belt |
 | OuterBelt | vessel must be in a outer Van Allen Belt |
 | MagneticBelt | vessel must be in any Van Allen Belt |
 | Magnetosphere | vessel must be inside a magnetosphere |
-| Thermosphere | vessel must be inside a thermosphere |
-| Exosphere | vessel must be inside an exosphere |
-| InterPlanetary | vessel must be in interplanetary space, i.e. in the SOI of the Sun |
 | InterStellar | vessel must be outside the sun magnetopause |
 | Greenhouse | there must be one greenhouse on the vessel. |
 | CrewMin, CrewMax | min./max. amount of crew on vessel |
