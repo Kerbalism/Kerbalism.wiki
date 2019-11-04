@@ -1,88 +1,142 @@
-Making a science mod work with Kerbalism needs a bit of configuration, because there are some numbers that you'll have to come up with. Like how much EC a sensor uses, how much data it generates, how long its going to take, the stuff that stock science doesn't have. It's not too hard, but it's a bit of work to do.
+## Overview
 
-## Adding a new mod
+Making a science mod work with Kerbalism needs a bit of configuration, because there are some numbers that you'll have to come up with. Like how much EC a sensor uses, how much data it generates, how long its going to take, the stuff that stock science doesn't have. It's not too hard, but it's a bit of work to do : 
+- A custom `KERBALISM_EXPERIMENT` node defined inside the stock `EXPERIMENT_DEFINITION` node use used to define global informations. The KERBALISM_EXPERIMENT node is optional.
+- The `Experiment` partmodule (see [documentation](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-PartModules-~-Experiment)) replace the stock `ModuleScienceExperiment`.
+- The `HardDrive` partmodule (see [documentation](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-PartModules-~-HardDrive)) replace the stock `ModuleScienceContainer`.
 
-If you would like to add support for another mod to Kerbalism, or maybe want to add Kerbalism configurations to your own mod, I suggest you copy one of the files in `GameData/KerbalismConfig/System/ScienceRework/ModSupport` and start from there. `StationScience.cfg` looks like it's a good start. Please try to follow the configuration principle in those files, they're there for a reason.
+Kerbalism uses a rather complex ModuleManager patching system that dynamically replace the stock experiments and add the `HardDrive` module to every pod and probe core. Thanks to those patches, you shouldn't have to care much about drives.
 
-Near the top of the file, define the desired behaviour of the individual experiments like this:
+Mods that implement new custom experiments have two options : 
+- Replace the stock or mod PartModule by a the Kerbalism `Experiment` module.
+- Keep their module and don't use the Kerbalism one. This can be preferred if you are using a custom module that has some specific gameplay mechanisms and doesn't make much sense to be turned in a long duration experiment. Kerbalism fully support the stock science system, but a few things may need to be tweaked : 
+  - Kerbalism uses limited capacity drives / sample slots. It's recommended to balance the `EXPERIMENT_DEFINITION` `dataScale` value so the data size is balanced for the drive capacities. Note that the data size of an experiment (in MB) is equal to `baseValue * dataScale`, and that a Kerbalism sample slot is equal to 1024 MB of data.
+  - The stock `ModuleScienceContainer` has a `xmitDataScalar` value. Stock (or modded) experiments that use `xmitDataScalar = 0` will produce a sample, any higher value will produce a file.
 
-```
-@KERBALISM_EXPERIMENT_VALUES:NEEDS[YourMod,FeatureScience]
-{
-        YourMod
-        {
-                yourExperiment
-                {
-                        ECCost = 3 // ec per second
-                        size = 0.5 // size in Mb
-                        value = 40 // science value
-                        duration = 3888000 // duration in seconds, this is 180 days
-                        requirements = Body:Kerbin,Microgravity // additional requirements, see docs
-                }
-                yourReturnSample
-                {
-                        ECCost = 3 // ec per second
-                        size = 0.5 // size in slots
-                        value = 40 // science value
-                        duration = 3888000 // duration in seconds, this is 180 days
-                        requirements = Body:Kerbin,Microgravity // additional requirements, see docs
-                        SampleMass = 4 // mass in Kg
-                }
-        }
-}
-```
-
-`KERBALISM_EXPERIMENT_VALUES` is only there to hold values that define attributes like scientific value, EC costs etc. for the individual experiments. They are not used at runtime, it's just helping with configuration to keep everything nicely in one place. If you don't do this you'll end up pulling your hair because it gets confusing very fast (been there, done that). Also, this makes it very easy to tweak any number (science points, duration, EC usage etc.) at a later time without having to look through the entire file.
-
-In the next step, those values need to be applied in two different places, with two slightly different semantics (which is what can make this so confusing): first, it needs to be applied to the `EXPERIMENT_DEFINITION` (that's what defines the experiment to KSP), and it needs to be applied to the parts the experiments run on. Kerbalism replaces the stock `ModuleScienceExperiment` part modules with its own `Experiment`.
+## Patch example : 
 
 ```
-// ============================================================================
-// Replace existing experiments with our own
-// ============================================================================
-@PART[*]:HAS[@MODULE:HAS[#experimentID[yourExperimentID]]]:NEEDS[YourMod,FeatureScience]
+// This node is handled by the kerbalism patching system
+// You can use it to define variables that can then be reused in individual patchs
+@KERBALISM_EXPERIMENT_VALUES:NEEDS[MyMod,FeatureScience]
 {
-        !MODULE:HAS[#experimentID[yourExperimentID]]  {}
-        MODULE
-        {
-                name = Experiment
-                experiment_id = yourExperimentID
-                ec_rate = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourExperiment/ECCost$
-                requires = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourExperiment/requirements$
-                data_rate = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourExperiment/size$
-                @data_rate /= #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourExperiment/duration$
-        }
+  %MyMod
+  {
+    MyExperimentID
+    {
+      size = 7250         // size in MB. If the experiment is a sample, this define how many slots it uses :  1024 MB = 1 slot.
+      duration = 453600   // duration in seconds
+    }
+  }
 }
 
-@PART[*]:HAS[@MODULE:HAS[#experimentID[yourReturnSampleID]]]:NEEDS[YourMod,FeatureScience]
+// You need to patch the experiment definition with the data size 
+// so the experiment module data_rate combined with it gives the right duration.
+// Note that even if you don't use Kerbalism's Experiment module, it is recommended to set this anyway
+// because data / sample size is usually not balanced against Kerbalism's drives capacities.
+@EXPERIMENT_DEFINITION:HAS[#id[MyExperimentID]]:NEEDS[MyMod,FeatureScience]:FOR[zzzKerbalismDefault]
 {
-        !MODULE:HAS[#experimentID[yourReturnSampleID]]  {}
-        MODULE
-        {
-                name = Experiment
-                experiment_id = yourReturnSampleID
-                ec_rate = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourReturnSample/ECCost$
-                requires = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourReturnSample/requirements$
-                data_rate = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourReturnSample/size$
-                @data_rate /= #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourReturnSample/duration$
-                sample_mass = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourReturnSample/SampleMass$
-                sample_reservoir = #$sample_mass$
-        }
+  @dataScale = #$@KERBALISM_EXPERIMENT_VALUES/MyMod/MyExperimentID/size$
+  @dataScale /= #$baseValue$
+  
+  // This is optional, see full documentation further in this document.
+  KERBALISM_EXPERIMENT
+  {
+    Situation = Surface@Biomes
+    Situation = FlyingLow@Biomes 
+  }
 }
 
-@EXPERIMENT_DEFINITION:HAS[#id[yourExperimentID]]:NEEDS[YourMod,FeatureScience]
+// Finally, patch your part
+@PART[MyPart]:NEEDS[MyMod,FeatureScience]:FOR[KerbalismDefault]
 {
-        @baseValue = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourExperiment/value$
-        @dataScale = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourExperiment/size$
-        @dataScale /= #$baseValue$
-}
-
-@EXPERIMENT_DEFINITION:HAS[#id[yourReturnSample]]:NEEDS[YourMod,FeatureScience]
-{
-        @baseValue = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourExperiment/value$
-        @dataScale = #$@KERBALISM_EXPERIMENT_VALUES/yourMod/yourExperiment/size$
-        @dataScale /= #$baseValue$
+    // Add Kerbalism's experiment module
+    // See https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-PartModules-~-Experiment
+    // for the full documentation
+    MODULE
+    {
+      name = Experiment
+      experiment_id = MyExperimentID
+      data_rate = #$@KERBALISM_EXPERIMENT_VALUES/MyMod/MyExperimentID/size$
+      @data_rate /= #$@KERBALISM_EXPERIMENT_VALUES/MyMod/MyExperimentID/duration$
+      // those values are optional, this is an example :
+      ec_rate = 3.2
+      allow_shrouded = False
+      requires = SunAngleMin:5,SunAngleMax:60
+    }
+    
+    // Delete the original module (usually it's a stock ModuleScienceExperiment)
+    !MODULE[MyNonKerbalismScienceModule] {}
 }
 ```
+You can find examples using this template in the [DMagic Orbital Science patch](https://github.com/Kerbalism/Kerbalism/blob/dev/GameData/KerbalismConfig/System/ScienceRework/ModSupport/DMagicOrbitalScience.cfg)
 
-Once you're done please let us know and we'll add it to the list above.
+## `KERBALISM_EXPERIMENT` documentation
+
+Full example : 
+
+```
+KERBALISM_EXPERIMENT
+{    
+  // SampleMass example : the full data set will weight 50 kg
+  SampleMass = 0.05
+
+  // Body restriction example : all bodies that have an atmosphere 
+  // excepted Duna and all suns (suns are atmospheric bodies)
+  BodyAllowed = Atmospheric
+  BodyNotAllowed = Suns
+  BodyNotAllowed = Duna
+ 
+  // VirtualBiome example : these 4 subjects will be available for 
+  // every situation defined with `@VirtualBiomes`
+  VirtualBiome = NoBiome
+  VirtualBiome = InnerBelt
+  VirtualBiome = OuterBelt
+  VirtualBiome = Magnetosphere
+                  
+
+  // Situation example : normal body biomes for the landed+splashed situation and flying low, 
+  // no biomes for flying high, and the virtual biomes for the space low+high situation
+  Situation = Surface@Biomes
+  Situation = FlyingLow@Biomes 
+  Situation = FlyingHigh
+  Situation = Space@VirtualBiomes
+}
+``` 
+
+#### `SampleMass`
+- Sample mass in tons (for a full data set). if undefined or 0, the experiment produce a file
+- If you are using a stock experiment module (ex : ModuleScienceExperiment or DMModuleScienceAnimate) you can choose wherever it will produce a file or a sample by setting the "xmitDataScalar" value.
+xmitDataScalar = 0 will produce a sample (with the SampleMass defined here), any higher value will produce a file.
+
+#### `BodyAllowed` and `BodyNotAllowed`
+You can use multiple lines, just don't use conflicting combinations.
+You can use either a body name or the following keywords :  
+Atmospheric, NonAtmospheric, Gaseous, Solid, Oceanic, HomeBody, HomeBodyAndMoons, Planets, Moons, Suns
+
+#### `VirtualBiome`
+Virtual biomes allow to create specific subjects that depend on specific conditions.
+The are enabled per situation and can't be combined with normal body biomes.
+When using multiple virtual biomes that may be available at the same time, the priority is hardcoded (see list)
+Note that virtual biomes subjects can cause incompatibilities with the contract system (especially dynamically generated Contract Configurator contracts), you may get contracts that are not doable.
+
+Multiple lines allowed, format is `VirtualBiome = VirtualBiomeKeyword`. Valid keywords are :
+- NoBiome : create a "biome-agostic" situation available when no virtual biome is available.
+- NorthernHemisphere : available when on/over the body north hemisphere. Lowest priority. Implemented DMOS contracts compatibility.
+- SouthernHemisphere : available when on/over the body south hemisphere. Lowest priority. Implemented DMOS contracts compatibility.
+- Storm : available during a solar storm. High priority.
+- InnerBelt : available when inside the body inner radiation belt
+- OuterBelt : available when inside the body outer radiation belt
+- Magnetosphere : available when inside the body magnetosphere. Lower priority than the belt biomes.
+- Interstellar : available when in a sun SOI and outside the heliopause
+- Reentry : available when descending rapidly in atmosphere over mach 5 while apoapsis is outside the atmosphere. 
+
+#### `Situation`
+Situation values will create-or-replace the stock situationMask/biomeMask values.
+Multiple lines allowed, format is `Situation = SituationKeyword`, and append `@Biomes` or `@VirtualBiomes` to allow biomes or virtual biomes
+Valid situation keyword :
+- `SrfLanded`, `SrfSplashed`, `FlyingLow`, `FlyingHigh`, `InSpaceLow`, `InSpaceHigh`
+- `Surface` : valid when landed or splashed, uses the SrfLanded science value. Incompatible with SrfLanded/SrfSplashed.
+- `Flying` : valid when in atmosphere, uses the FlyingHigh science value. Incompatible with FlyingLow/FlyingHigh.
+- `Space` : valid when in space, uses the InSpaceLow science value. Incompatible with InSpaceLow/InSpaceHigh.
+- `BodyGlobal` : always valid, uses the InSpaceLow science value. Incompatible with all other situations.
