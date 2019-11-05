@@ -6,12 +6,9 @@ A: Kerbalism changes some fundamental things in KSP. There are some mods that ca
 
 Unfortunately there is nothing much that the other mods authors can do about that, so please don't request any updates from them. Further details are in [Mod Support](https://github.com/Kerbalism/Kerbalism/wiki/Home-~-Mod-Support).
 
+## Q: My probes use 12 EC/s for comms and die within seconds!
 
-## Q: Where can I get experimental builds?
-
-A: Development builds can be downloaded from https://github.com/Kerbalism/DevBuilds/releases. They're bleeding edge, can contain save game breaking changes and are likely to contain untested and broken features.
-
-Warranty void if used in any way.
+A: You probably have ResearchBodies is installed. Delete the file `GameData/REPOSoftTech/ResearchBodies/ResearchBodiesMMRemoteTech.cfg`
 
 ## Q: Why do I constantly hear a noise when doing science?
 
@@ -25,9 +22,11 @@ A: Can't be done, sorry. Kerbalism replaces (almost) all of the science part mod
 
 A: You need to edit ``GameData/KerbalismConfig/Settings.cfg`` and find the line that says ``Science = true`` - change it to ``Science = false``.
 
-## Q: There is massive power drain when ResearchBodies is installed
+## Q: Where can I get experimental builds?
 
-A: Delete the file `GameData/REPOSoftTech/ResearchBodies/ResearchBodiesMMRemoteTech.cfg`
+A: Development builds can be downloaded from https://github.com/Kerbalism/DevBuilds/releases. They're bleeding edge, can contain save game breaking changes and are likely to contain untested and broken features.
+
+Warranty void if used in any way.
 
 ## Q: Why don't you support RemoteTech any more?
 
