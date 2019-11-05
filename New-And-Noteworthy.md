@@ -1,5 +1,5 @@
 
-# Kerbalism 3.1 _(currently in development)_
+# Kerbalism 3.1
 
 **Kopernicus support, radiation overhaul, science, improved reliability and more!**
 
