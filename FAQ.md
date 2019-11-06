@@ -9,6 +9,7 @@ Unfortunately there is nothing much that the other mods authors can do about tha
 ## Q: My probes use 12 EC/s for comms and die within seconds!
 
 A: You probably have ResearchBodies is installed. Delete the file `GameData/REPOSoftTech/ResearchBodies/ResearchBodiesMMRemoteTech.cfg`
+[See here](https://github.com/JPLRepo/ResearchBodies/issues/48) for additional info.
 
 ## Q: Why do I constantly hear a noise when doing science?
 
