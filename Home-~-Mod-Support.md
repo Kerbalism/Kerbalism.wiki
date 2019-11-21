@@ -1,6 +1,6 @@
 Most mods work together with Kerbalism, others don't. Such is life. 
 
-In addition to this list, you can have a look inside the [support folder](https://github.com/Kerbalism/Kerbalism/tree/master/GameData/Kerbalism/Support).
+In addition to this list, you can have a look inside the [support folder](https://github.com/Kerbalism/Kerbalism/tree/master/GameData/KerbalismConfig/Support).
 
 ### Things can go wrong with unsupported mods. Parts with...
 - No custom plugin usage (*.dll file) will usually be fine.
