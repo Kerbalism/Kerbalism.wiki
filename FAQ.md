@@ -22,9 +22,16 @@ A: Turn off the science transmission sound in chatterer.
 
 A: Can't be done, sorry. Kerbalism replaces (almost) all of the science part modules with its own when the Kerbalism science feature is turned on (you can turn it off, see below), which means that those mods cannot function properly. However, some of the functionality of those mods already is implemented in Kerbalism, like automatic triggering of science instruments.
 
-## Q: How can i turn off Kerbalisms science system?
+## Q: How can i turn off Kerbalisms science system? (or Failures or Radiation)
 
 A: You need to edit ``GameData/KerbalismConfig/Settings.cfg`` and find the line that says ``Science = true`` - change it to ``Science = false``.
+
+Same for Radiation and failures: to disable Radiation, set ``SpaceWeather = false``, to disable Failures, set ``Reliability = false``.
+
+## Q: Can I use the Kerbalism science system without all the rest, like like life support, failures and radiation?
+
+A: There is a configuration for a science-only Kerablism: https://github.com/Kerbalism/KerbalismScienceOnly/releases
+
 
 ## Q: Where can I get experimental builds?
 
