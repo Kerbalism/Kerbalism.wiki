@@ -32,6 +32,9 @@ Same for Radiation and failures: to disable Radiation, set ``SpaceWeather = fals
 
 A: There is a configuration for a science-only Kerablism: https://github.com/Kerbalism/KerbalismScienceOnly/releases
 
+## Q: Why is there no pressure in my MK1 pod?
+
+A: The MK1 pod is not designed to be pressurised. Ever. Your challenge is to keep those Kerbals alive and comfortable until you unlock bigger and better Pods. 
 
 ## Q: Where can I get experimental builds?
 
