@@ -1,6 +1,6 @@
 The SCANsat part module will be added to all SCANsat scanners, there is nothing that can, or should, be customized.
 
-## How ScanSAT works under the hood
+## How SCANsat works under the hood
 
 In a stock KSP game, SCANsat completely bypasses all data transmission while a probe is scanning a body and gernerating a map. The scanner part has a button that lets you generate data, it is that data you have to transmit back to Kerbin to get science points. But that is totally independent from the map generation itself. You can scan a body with a probe, never transmit anything back from that probe, and still see the map in the SCANsat windows.
 
