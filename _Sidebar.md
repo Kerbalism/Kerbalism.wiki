@@ -52,6 +52,7 @@
   * [ProcessController](TechGuide-~-PartModules-~-ProcessController)
   * [Reliability](TechGuide-~-PartModules-~-Reliability)
   * [Sensor](TechGuide-~-PartModules-~-Sensor)
+  * [SCANsat](Tech-Guide-~-Part-Modules-~%C2%A0SCANsat)
   * [SolarPanelFixer](TechGuide-~-PartModules-~-SolarPanelFixer)
 
 </details>
