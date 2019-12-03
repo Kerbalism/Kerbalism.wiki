@@ -14,6 +14,12 @@ A: You probably have ResearchBodies is installed. **Delete this file:**
 
 [See here](https://github.com/JPLRepo/ResearchBodies/issues/48) for additional info.
 
+## Q: I can't transfer samples from one part to another, why?
+
+A: Samples are physical things, you need a Kerbal to transfer them between parts (EVA or crew on board). However, there is a difficulty setting to _Always allow sample transfers_ even on unscrewed vessels.
+
+A: Turn off the science transmission sound in chatterer.
+
 ## Q: Why do I constantly hear a noise when doing science?
 
 A: Turn off the science transmission sound in chatterer.
