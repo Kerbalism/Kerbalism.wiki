@@ -1,6 +1,6 @@
 Harvester
 ---------
-The part harvests resources, similar to the stock resource harvester. The differences are that the output doesn't scale with concentration, instead it has the specified rate when above a threshold and zero below it.
+The part harvests resources, similar to the stock resource harvester (ModuleResourceHarvester). The differences are that the output doesn't scale with concentration, instead it has the specified rate when above a threshold and zero below it.
 
 +---------------+-----------------------------------------------------------------------------+---------+
 | PROPERTY      | DESCRIPTION                                                                 | DEFAULT |
