@@ -19,5 +19,7 @@ The part harvests resources, similar to the stock resource harvester. The differ
 +---------------+-----------------------------------------------------------------------------+---------+
 | ec_rate       | amount of EC consumed per-second, irregardless of abundance                 |         |
 +---------------+-----------------------------------------------------------------------------+---------+
-| drill         | the drill transform                                                         |         |
+| drill         | the drill transform (ImpactTransform in ModuleResourceHarvester)            |         |
++---------------+-----------------------------------------------------------------------------+---------+
+| length        | length of the extendible part (ImpactRange in ModuleResourceHarvester)      | 5       |
 +---------------+-----------------------------------------------------------------------------+---------+
