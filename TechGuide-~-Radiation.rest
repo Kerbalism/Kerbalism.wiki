@@ -3,6 +3,8 @@
 
 |RadiationField|
 
+Demo (slightly outdated): https://www.youtube.com/watch?v=CXmeSMBzf1c
+
 Modding Kerbalism's Radiation Model
 ---------------
 A *RadiationModel* defines the signed distance function parameters that determine the shapes of the inner belt, outer belt and magnetopause. The model can be assigned to one or more celestial bodies using *RadiationBody*.
