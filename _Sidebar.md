@@ -37,6 +37,7 @@
 * [Background simulation](TechGuide-~-Background-Simulation)
 * [Radiation](TechGuide-~-Radiation)
 * [Supporting Science Mods](TechGuide-~-Supporting-Science-Mods)
+* [Part Module API](TechGuide-~-Part-Module-API)
 * PartModules
   * [Comfort](TechGuide-~-PartModules-~-Comfort)
   * [Configure](TechGuide-~-PartModules-~-Configure)
