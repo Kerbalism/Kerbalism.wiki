@@ -74,9 +74,9 @@ public static void BackgroundUpdate(Vessel vessel,
 
 `vessel` will always be unloaded.
 
-`proto_part` and `proto_module` are _proto snapshots_ of your part and your part module. Proto snapshots contain the persisted state. All values that are declared with `[KSPField(isPersistant = true)]` will be in there - but _only the persisted values_. You can read and write those values using `Proto.GetBool` and `Proto.Set` methods from the helper class (see below).
+`proto_part` and `proto_module` are _proto snapshots_ of your part and your part module. Proto snapshots contain the persisted state, which means all variables that are declared with `[KSPField(isPersistant = true)]`. You can read and write those values using `Proto.GetBool` and `Proto.Set` methods from the helper class (see below).
 
-`part_module` and `part` are _prototypes_ of your part and your part module. You can read all values that are declared with `[KSPField]` - and _only those_. All other members will not be initialized. The part module will not have gone through any form of reasonable life cycle, so do not assume that OnLoad, OnAwake or anything has been called on that instance.
+`part_module` and `part` are _prototypes_ of your part and your part module. You can read all values that are declared with `[KSPField]` - and _only those_, not the persisted values (see above). Other members will not be initialized as your part module will not have gone through a full life cycle. The prototype _part_ has gone through an `Awake()` and an `OnLoad()` call during the LOADING game phase, and you can reference non-KSPField values IF you initialized them at that time. However, all values are from the LOADING scene and may have no bearing on the current scene/environment/settings.
 
 `elapsed_s` is the number of game-time seconds that passed since the last time the vessel was updated. Kerbalism will update only one unloaded vessel per update, so depending on the amount of vessels and especially the current time warp speed, this can be a very long time. You have to expect to be called only once every couple of days of game-time.
 
