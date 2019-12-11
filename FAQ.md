@@ -1,5 +1,13 @@
 # Frequently Asked Questions
 
+## Q: I get a warning about ResearchBodies whenever I start the game.
+
+A: The current release version of ResearchBodies includes a broken configuration file that leads to very high EC consumption. See below.
+
+## Q: I get a warning about RemoteTech whenever I start the game.
+
+A: RemoteTech is no longer officially supported. Please see near the end of this FAQ.
+
 ## Q: I get a warning another mod whenever I start the game.
 
 A: Kerbalism changes some fundamental things in KSP. There are some mods that cannot coexist with Kerbalism because they do the same or something quite similar. Obviously this list includes other life support mods, but also mods that deal with resource production and consumption, especially on unloaded vessels in background. 
