@@ -32,8 +32,6 @@ ModsWarning = none
 
 A: Samples are physical things, you need a Kerbal to transfer them between parts (EVA or crew on board). However, there is a difficulty setting to _Always allow sample transfers_ even on unscrewed vessels.
 
-A: Turn off the science transmission sound in chatterer.
-
 ## Q: Why do I constantly hear a noise when doing science?
 
 A: Turn off the science transmission sound in chatterer.
@@ -77,3 +75,7 @@ ModsWarning = none
 ## Q: The warnings about incoming solar storms prevent me from time warping all the time. How can I turn them off?
 
 A: Kerbalism will display a warning about solar storms when the affected planetary system contains at least one vessel with the "space weather" warning turned on. If you turn that warning off for _all_ vessels within a planetary system (including _all the vessels at all moons_), the warning will no longer appear and time warp won't be stopped any more.
+
+## Q: What happens if the stress level goes above 100%? Can Kerbals die of stress? 
+
+?
