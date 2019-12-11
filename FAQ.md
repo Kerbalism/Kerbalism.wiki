@@ -22,6 +22,12 @@ A: You probably have ResearchBodies is installed. **Delete this file:**
 
 [See here](https://github.com/JPLRepo/ResearchBodies/issues/48) for additional info.
 
+Once you deleted that file, you can disable this warning by adding the following line to the `Settings.cfg` file in your Kerbalism folder:
+
+```
+ModsWarning = none
+```
+
 ## Q: I can't transfer samples from one part to another, why?
 
 A: Samples are physical things, you need a Kerbal to transfer them between parts (EVA or crew on board). However, there is a difficulty setting to _Always allow sample transfers_ even on unscrewed vessels.
@@ -62,7 +68,7 @@ A: We discontinued the support of RemoteTech. It still has support code in Kerba
 
 The main reason for this is that none of the active contributors had been using RT for a while, so it is not being looked after. On top of that, the folks at RealismOverhaul have two different alternatives to RT that work well with Kerbalism. Since there are issues regarding RT but noone will be working on resolving those, we let players know up front that they're using something that might not work very well instead of letting them find out later in the game, when it may be too late.
 
-If you still want to use RemoteTech and want to disable the warning, add the following line to the `Settings.cfg` file:
+If you still want to use RemoteTech and want to disable the warning, add the following line to the `Settings.cfg` file in your Kerbalism folder:
 
 ```
 ModsWarning = none
