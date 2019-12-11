@@ -5,7 +5,7 @@
 [Readme]: https://github.com/Kerbalism/Kerbalism/blob/master/README.md
 
 * [Home](Home)
-* [FAQ]
+* **[FAQ]**
 * [New And Noteworthy]
 * [Changelog]
 * [Contributing]
