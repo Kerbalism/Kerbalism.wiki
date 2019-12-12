@@ -49,6 +49,7 @@
   * [HardDrive](TechGuide-~-PartModules-~-HardDrive)
   * [Harvester](TechGuide-~-PartModules-~-Harvester)
   * [Laboratory](TechGuide-~-PartModules-~-Laboratory)
+  * [PassiveShield](TechGuide-~-PartModules-~-PassiveShield)
   * [PlannerController](TechGuide-~-PartModules-~-PlannerController)
   * [ProcessController](TechGuide-~-PartModules-~-ProcessController)
   * [Reliability](TechGuide-~-PartModules-~-Reliability)
