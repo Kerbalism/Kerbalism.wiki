@@ -1,4 +1,4 @@
-# Kerbalism 3.0: For Science!
+# Science in Kerbalism
 
 ## Introduction
 
