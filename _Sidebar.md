@@ -39,6 +39,7 @@
 * [Supporting Science Mods](TechGuide-~-Supporting-Science-Mods)
 * [Part Module API](TechGuide-~-Part-Module-API)
 * PartModules
+  * [Crew Specifications](Tech-Guide-~-Crew-Specifications)
   * [Comfort](TechGuide-~-PartModules-~-Comfort)
   * [Configure](TechGuide-~-PartModules-~-Configure)
   * [Emitter](TechGuide-~-PartModules-~-Emitter)
