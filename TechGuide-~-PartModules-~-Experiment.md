@@ -21,6 +21,7 @@ Hooks experiments into the Kerbalism science system.
 | anim_deploy           | Name of the part animation to trigger when recording starts.                                                                                                                                                                                       |               |
 
 
+[See here for how crew specs work](Tech-Guide-~-Crew-Specifications).
 
 ### Requirements
 They work as additional filters, and work ON TOP OF what the underlying experiment uses. If you create a Kerbalism Experiment for `seismicScan`it won't work in orbit. The underlying experiment restrictions are checked first, then the additional requirements are checked.
