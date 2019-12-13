@@ -29,4 +29,3 @@ Use a positive radiation value for absorption.
 | crew_operate         | Crew requirements needed for activation           | true     |
 +----------------------+---------------------------------------------------+----------+
 
-[See here for how crew_operate works](Tech-Guide-~-Crew-Specifications).
