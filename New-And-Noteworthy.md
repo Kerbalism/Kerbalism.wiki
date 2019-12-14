@@ -1,3 +1,14 @@
+# Kerbalism 3.2
+
+Mostly a bug fixing update for Kerbalism 3.1, with some small additions. Most notably:
+
+* Spanish localization (elbuglione)
+* Improvements to engine reliability, failures and repair
+* Experiments replaced by KIS now work as expected
+* New supply container parts (some old ones are being phased out)
+
+As well as some bug fixes. Please see the issues page on GitHub for details.
+
 
 # Kerbalism 3.1
 
