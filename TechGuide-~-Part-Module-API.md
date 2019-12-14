@@ -86,9 +86,11 @@ During background simulation, Kebalism will call a static function on part modul
 The method must have exactly this signature:
 
 ```
-public static void BackgroundUpdate(Vessel vessel,
-    ProtoPartSnapshot proto_part, ProtoPartModuleSnapshot proto_module,
-    PartModule part_module, Part part, double elapsed_s)
+public static string BackgroundUpdate(Vessel v,
+	ProtoPartSnapshot part_snapshot, ProtoPartModuleSnapshot module_snapshot,
+	PartModule proto_part_module, Part proto_part,
+	Dictionary<string, double> availableResources, List<KeyValuePair<string, double>> resourceChangeRequest,
+	double elapsed_s)
 {
     // replicate part module behavior here
 }
