@@ -80,28 +80,72 @@ public static void BackgroundUpdate(Vessel vessel,
 
 `elapsed_s` is the number of game-time seconds that passed since the last time the vessel was updated. Kerbalism will update only one unloaded vessel per update, so depending on the amount of vessels and especially the current time warp speed, this can be a very long time. You have to expect to be called only once every couple of days of game-time.
 
-During background update, the stock resource interface for that vessel does not exist because the vessel will remain unloaded. To manipulate resources on the vessel, you absolutely must use the Kerbalism interface to do so. There is a helper class implementation available that contains the code needed to access the Kerbalism API without introducing a dependency, you can [get the latest version from here](https://github.com/Kerbalism/KerbalismContracts/blob/master/src/KerbalismContracts/Modules/KerbalismUtils.cs).
+During background update, the stock resource interface for that vessel does not exist because the vessel will remain unloaded. To manipulate resources on the vessel, you absolutely must use the Kerbalism interface to do so. There is a helper class implementation available that contains the code needed to access proto  modules or the Kerbalism API without introducing a dependency, you can [get the latest version from here](https://github.com/Kerbalism/KerbalismContracts/blob/master/src/KerbalismContracts/Modules/KerbalismUtils.cs).
 
-Example implementation using KerbalismUtils:
+Example implementation using KerbalismUtils (contains Proto):
 
 ```
-public static void BackgroundUpdate(Vessel vessel,
-  ProtoPartSnapshot proto_part, ProtoPartModuleSnapshot proto_module,
-  PartModule pm, Part p, double elapsed_s)
+/// <summary>
+/// We're always going to call you for resource handling.  You tell us what to produce or consume.  Here's how it'll look when your vessel is NOT loaded
+/// </summary>
+/// <param name="v">the vessel (unloaded)</param>
+/// <param name="part_snapshot">proto part snapshot (contains all non-persistant KSPFields)</param>
+/// <param name="module_snapshot">proto part module snapshot (contains all non-persistant KSPFields)</param>
+/// <param name="proto_part_module">proto part module snapshot (contains all non-persistant KSPFields)</param>
+/// <param name="proto_part">proto part snapshot (contains all non-persistant KSPFields)</param>
+/// <param name="availableResources">key-value pair containing all available resources and their currently available amount on the vessel. if the resource is not in there, it's not available</param>
+/// <param name="resourceChangeRequest">key-value pair that contains the resource names and the units per second that you want to produce/consume (produce: positive, consume: negative)</param>
+/// <param name="elapsed_s">how much time elapsed since the last time. note this can be very long, minutes and hours depending on warp speed</param>
+/// <returns>the title to be displayed in the resource tooltip</returns>
+public static string BackgroundUpdate(Vessel v,
+	ProtoPartSnapshot part_snapshot, ProtoPartModuleSnapshot module_snapshot,
+	PartModule proto_part_module, Part proto_part,
+	Dictionary<string, double> availableResources, List<KeyValuePair<string, double>> resourceChangeRequest,
+	double elapsed_s)
 {
-  MyModuleType module = pm as MyModuleType;
-  bool running = Proto.GetBool(proto_module, "running", false);
-  if (running) {
-    double rate = new KerbalismResourceBroker()
-      .Consume("ElectricCharge", 0.1)
-//    .Produce("ElectricCharge", 0.1)
-      .Execute(vessel, "UHF transmitter", elapsed_s);
+	KerbalismContractEquipment module = proto_part_module as KerbalismContractEquipment;
 
-    // rate will be < 1 if the process did not have enough
-    // input resources to run for the entire duration.
-    // set running to false if that happens.
-    if (rate < 0.99) Proto.Set(proto_module, "running", false);
-  }
+	bool running = Proto.GetBool(module_snapshot, "running", false);
+	if (running)
+	{
+		double ec = 0;
+		availableResources.TryGetValue("ElectricCharge", out ec);
+		if(ec <= 0) do_stuff_when_there_is_no_ec_available();
+
+		// tell Kerbalism to use 0.5 EC/s
+		resourceChangeRequest.Add(new KeyValuePair<string, double>("ElectricCharge", -0.5));
+	}
+
+	return "my module"; // be short, this needs to fit in a tiny tooltip
+}```
+
+## Resources on loaded vessels
+
+It's not an absolute must, but if you can please use the Kerbalism resource system on loaded vessels, too.
+
+Example:
+
+```
+/// <summary>
+/// We're also always going to call you when you're loaded.  Since you're loaded, this will be your PartModule, just like you'd expect in KSP. Will only be called while in flight, not in the editor
+/// </summary>
+/// <param name="availableResources">key-value pair containing all available resources and their currently available amount on the vessel. if the resource is not in there, it's not available</param>
+/// <param name="resourceChangeRequest">key-value pair that contains the resource names and the units per second that you want to produce/consume (produce: positive, consume: negative)</param>
+/// <returns></returns>
+public virtual string ResourceUpdate(Dictionary<string, double> availableResources, List<KeyValuePair<string, double>> resourceChangeRequest)
+{
+	kerbalismDetected = true; // use this to disable the stock resource consumption
+
+	if (running)
+	{
+		double ec = 0;
+		availableResources.TryGetValue(resourceName, out ec);
+		if(ec <= 0) do_stuff_when_there_is_no_ec_available();
+		// tell Kerbalism to consume 0.5 EC/s
+		resourceChangeRequest.Add(new KeyValuePair<string, double>("ElectricCharge", -0.5));
+	}
+
+	return "my module"; // be short, this needs to fit in a tiny tooltip
 }
 ```
 
@@ -109,107 +153,3 @@ public static void BackgroundUpdate(Vessel vessel,
 
 The following example works with and without Kerbalism. It uses `KerbalismUtils.cs` from above:
 
-```
-using System;
-using System.Collections.Generic;
-using UnityEngine;
-
-namespace Kerbalism.Contracts
-{
-	public class KerbalismContractEquipment: PartModule, IResourceConsumer
-	{
-		[KSPField] public string id;                    // id of associated experiment definition
-		[KSPField] public string title = string.Empty;  // PAW compatible name
-		[KSPField] public double data_rate;             // min. data_rate to operate
-
-		[KSPField] public string resourceName = "ElectricCharge";
-		[KSPField] public double resourceRate;
-
-		[KSPField(isPersistant = true)] public bool running = false;
-
-		private KerbalismResourceHandler resourceHandler;
-
-		public override void OnLoad(ConfigNode node)
-		{
-			if (resourceHandler == null)
-				resourceHandler = new KerbalismResourceHandler(this, title);
-			
-			resourceHandler.AddInputResource(resourceName, resourceRate);
-
-			if (running)
-				EquipmentStateTracker.Update(vessel, id, true);
-		}
-
-		public virtual void Update()
-		{
-			Events["ToggleEvent"].guiName = title + ": " + (running ? "running" : "disabled");
-		}
-
-		public override void OnAwake()
-		{
-			if (resourceHandler == null)
-				resourceHandler = new KerbalismResourceHandler(this, title);
-
-			resourceHandler.OnAwake();
-		}
-
-		public void FixedUpdate()
-		{
-			if (HighLogic.LoadedSceneIsFlight)
-			{
-				if (running)
-				{
-					string status = string.Empty;
-					var result = resourceHandler.FixedUpdate(ref status);
-				}
-			}
-		}
-
-		/// <summary>
-		/// This will be called by Kerbalism in flight while the vessel is unloaded. The Method must have exactly this name, must be static and must accept these parameters.
-		/// </summary>
-		public static void BackgroundUpdate(Vessel vessel, ProtoPartSnapshot proto_part, ProtoPartModuleSnapshot proto_module, PartModule pm, Part p, double elapsed_s)
-		{
-			KerbalismContractEquipment module = pm as KerbalismContractEquipment;
-
-			bool running = Proto.GetBool(proto_module, "running", false);
-			if (running)
-			{
-				double rate = new KerbalismResourceBroker()
-					.Consume(module.resourceName, module.resourceRate)
-					.Execute(vessel, module.title, elapsed_s);
-
-				// rate will be < 1 if the process did not have enough input resources to run for the entire duration
-        if(rate < 0.99) Proto.Set(proto_module, "running", false);
-			}
-		}
-
-		/// <summary>
-		/// This will be called by Kerbalism in the editor (VAB/SPH), possibly several times after a change to the vessel.
-    /// </summary>
-		public string PlannerUpdate(List<KeyValuePair<string, double>> resources, CelestialBody body, Dictionary<string, double> environment)
-		{
-			if (running)
-			{
-				// consume the resource if running
-				resources.Add(new KeyValuePair<string, double>(resourceName, -resourceRate));
-			}
-			return title;
-		}
-    
-		[KSPEvent(guiActiveUnfocused = true, guiActive = true, guiActiveEditor = true, guiName = "_", active = true, groupName = "Equipment", groupDisplayName = "Equipment")]
-		public void ToggleEvent()
-		{
-			running = !running;
-
-			// refresh VAB/SPH ui
-			if (HighLogic.LoadedSceneIsEditor) GameEvents.onEditorShipModified.Fire(EditorLogic.fetch.ship);
-		}
-
-		public List<PartResourceDefinition> GetConsumedResources()
-		{
-			return resourceHandler.GetConsumedResources();
-		}
-	}
-}
-```
