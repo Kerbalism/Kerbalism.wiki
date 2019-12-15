@@ -173,8 +173,3 @@ public virtual string ResourceUpdate(Dictionary<string, double> availableResourc
 	return "my module"; // be short, this needs to fit in a tiny tooltip
 }
 ```
-
-## Example
-
-The following example works with and without Kerbalism. It uses `KerbalismUtils.cs` from above:
-
