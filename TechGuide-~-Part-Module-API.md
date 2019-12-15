@@ -141,7 +141,8 @@ public static string BackgroundUpdate(Vessel v,
 	}
 
 	return "my module"; // be short, this needs to fit in a tiny tooltip
-}```
+}
+```
 
 ## Resources on loaded vessels
 
