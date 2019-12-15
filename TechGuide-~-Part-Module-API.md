@@ -1,6 +1,6 @@
-# Part Module API
+**This page is for modders who wish to make their part modules compatible with Kerbalism.**
 
-This page is for modders who wish to make their part modules compatible with Kerbalism.
+# Part Module API
 
 The goal is to add Kerbalism compatibility without adding a dependency to Kerablism itself. So a mod will be able to run without Kerbalism installed, but will also work properly when it is there.
 
