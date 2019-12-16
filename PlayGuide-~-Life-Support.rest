@@ -28,8 +28,6 @@ Kerbals will die if environmental conditions get out of hand, such as.
 
 - *CO2 poisoning* from being exposed to high *CO2* levels (above 2%) in the internal atmosphere for too long. *CO2* levels are maintained by using Scrubbers and/or Greenhouses.
 
-- Exposed to extreme levels of *humidity* (above 95%) in the internal atmosphere for too long. *Humidity* is maintained at a constant 60% by using the Humidity controllers.
-
 - Exposed to temperatures outside of the *survivable range*. The internal temperature in a vessel is maintained constantly within the *survivable range* if there is enough *ElectricCharge* present. The climatization system uses *ElectricCharge* in proportion to the volume of the habitat to climatize and the difference between the *external* temperature and the *survivable range*.
 
 - Exposed to extreme levels of *radiation*. Radiation belts have extremely high levels, and *solar storms* will dramatically increase the radiation for all vessels in a region temporarily. *Shielding* can be specified per-part in the VAB to reduce the environmental radiation reaching the internal habitat.
@@ -44,8 +42,6 @@ Each pod or the External LSS Unit (ECLSS) can be configured with Life Support Sy
 | Scrubber            | Sequester CO2 from the internal atmosphere                                      |                       |
 +---------------------+---------------------------------------------------------------------------------+-----------------------+
 | Pressure control    | Consume Nitrogen to keep the internal pressure at an acceptable level           | Engineering 101       |
-+---------------------+---------------------------------------------------------------------------------+-----------------------+
-| Humidity controller | Extract potable water from the internal atmosphere and maintain humidity at 60% | Survivability         |
 +---------------------+---------------------------------------------------------------------------------+-----------------------+
 | Water recycler      | Extract potable water, ammonia and CO2 out of waste water                       | Space Exploration     |
 +---------------------+---------------------------------------------------------------------------------+-----------------------+
