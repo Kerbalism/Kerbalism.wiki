@@ -13,8 +13,6 @@ Some pseudo-resources are added to each habitat. Each one is used to simulate th
 +-----------------+----------------+---------------------+--------------------------------------+
 | WasteAtmosphere | Set by volume  | CO2 level           | 1 m³ of CarbonDioxide at STP         |
 +-----------------+----------------+---------------------+--------------------------------------+
-| MoistAtmosphere | Set by volume  | Humidity level      | 1 m³ of Saturated water vapor at STP |
-+-----------------+----------------+---------------------+--------------------------------------+
 | Shielding       | Set by surface | Radiation shielding | 0.075 (alloy composite shielding)    |
 +-----------------+----------------+---------------------+--------------------------------------+
 
@@ -26,8 +24,6 @@ Each vessel has a number of configurable LSS slots that can be configured into a
 The internal atmospheric pressure is regulated by the Pressure Controller, this unit is used to overcome the losses from leaks and for pressurizing inflatable habitats.
 
 The CO2 level is regulated by the Scrubber, this unit is used to scrub from the atmosphere the CO2 that the Kerbal's exhale. The greenhouse can also be used to remove CO2 from the atmosphere.
-
-The humidity level is regulated by the Humidity Controller, this unit removes the excess moisture in the atmosphere and recycles the moisture into clean water.
 
 Radiation shielding
 -------------------
