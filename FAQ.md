@@ -76,7 +76,7 @@ ModsWarning = none
 
 A: Kerbalism will display a warning about solar storms when the affected planetary system contains at least one vessel with the "space weather" warning turned on. If you turn that warning off for _all_ vessels within a planetary system (including _all the vessels at all moons_), the warning will no longer appear and time warp won't be stopped any more.
 
-##Q: My fuel cells don't produce electricity, what can I do? 
+##  Q: My fuel cells don't produce electricity, what can I do? 
 
 A: try these:
 
