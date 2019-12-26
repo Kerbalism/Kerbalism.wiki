@@ -86,4 +86,8 @@ A: Try these:
 
 ## Q: What happens if the stress level goes above 100%? Can Kerbals die of stress? 
 
-?
+At 100% (I think? might be lower), a random bad thing happens, then stress goes back 
+down a good chunk and starts ticking up again. Reported examples of random bad things: 
+
+* accidentally dumping all water on the craft 
+* the deletion of the science data. 
