@@ -19,7 +19,9 @@ Hooks experiments into the Kerbalism science system.
 | hide_when_unavailable | Don't show the UI when the experiment is unavailable.                                                                                                                                                                                              |               |
 | anim_deploy | Name of the part animation to trigger when recording starts.|               |
 | anim_loop | Name of the part animation to play on loop while the experiment is active.|               |
-|use_animation_group| If set to true, the module will search for a ModuleAnimationGroup and use it for the deploy/retract animation. Use it in case the deploy animation changes the shape of the part enough to require a drag cube update, or if you have several experiment modules on the part the must share the same animation|false|
+| retractedDragCube| Name of the config-defined drag cube to be used while retracted | retracted |
+| deployedDragCube| Name of the config-defined drag cube to be used while extended|extended|
+|use_animation_group| If set to true, the module will search for a ModuleAnimationGroup and use it for the deploy/retract animation. Use it in case you have several experiment modules on the part that must share the same animation|false|
 
 [See here for how crew specs work](Tech-Guide-~-Crew-Specifications).
 
