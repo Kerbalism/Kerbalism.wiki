@@ -37,7 +37,7 @@
 * [Background simulation](TechGuide-~-Background-Simulation)
 * [Radiation](TechGuide-~-Radiation)
 * [Supporting Science Mods](TechGuide-~-Supporting-Science-Mods)
-* [C# API](TechGuide-~-C#-API)
+* [C# API](TechGuide-~-C%23-API)
 * PartModules
   * [Crew Specifications](Tech-Guide-~-Crew-Specifications)
   * [Comfort](TechGuide-~-PartModules-~-Comfort)
