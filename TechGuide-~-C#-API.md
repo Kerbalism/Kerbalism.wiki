@@ -6,7 +6,7 @@ The goal is to add Kerbalism compatibility without adding a dependency to Kerabl
 
 Kerbalism provides a collection of static methods to interact with it, take a look at the source for a list of available methods : https://github.com/Kerbalism/Kerbalism/blob/master/src/Kerbalism/System/API.cs
 
-This is an example of how you can import these methods to use in your mod :  
+This is an example of how you can import these methods to use in your plugin :  
 
 ```
 public static class KerbalismAPI
