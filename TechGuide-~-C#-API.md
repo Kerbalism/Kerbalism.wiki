@@ -1,9 +1,39 @@
-**This page is for modders who wish to make their part modules compatible with Kerbalism.**
+**This page is for coders who wish to make their PartModule or mod compatible with Kerbalism.**
 
-# Part Module API
+# General API
 
 The goal is to add Kerbalism compatibility without adding a dependency to Kerablism itself. So a mod will be able to run without Kerbalism installed, but will also work properly when it is there.
 
+Kerbalism provides a collection of static methods to interact with it, take a look at the source for a list of available methods : https://github.com/Kerbalism/Kerbalism/blob/master/src/Kerbalism/System/API.cs
+
+This is an example of how you can import these methods to use in your mod :  
+
+```
+public static class KerbalismAPI
+{
+	// delegate for the following API method (return value -> use Func) :
+	// public static bool IsOuterBeltVisible(CelestialBody body)
+	public static Func<CelestialBody, bool> IsOuterBeltVisible;
+
+	// delegate for the following API method (void return value -> use Action) : 
+	// public static void SetMagnetopauseVisible(CelestialBody body, bool visible)
+	public static Action<CelestialBody, bool> SetMagnetopauseVisible;
+
+	// You will need to call this method only once
+	public static void Init()
+	{
+		Type apiType = Type.GetType("KERBALISM.API");
+		IsOuterBeltVisible = (Func<CelestialBody, bool>)Delegate.CreateDelegate(typeof(Func<CelestialBody, bool>), apiType.GetMethod("IsOuterBeltVisible"));
+		SetMagnetopauseVisible = (Action<CelestialBody, bool>)Delegate.CreateDelegate(typeof(Action<CelestialBody, bool>), apiType.GetMethod("SetMagnetopauseVisible"));
+	}
+
+	// Then from your code, call these delegate like static methods :
+	// bool outerBeltVisible = KerbalismAPI.IsOuterBeltVisible(FlightGlobals.currentMainBody);
+	// KerbalismAPI.SetMagnetopauseVisible(FlightGlobals.currentMainBody, true);
+}
+```
+
+# PartModule Resource system API
 
 ## Consuming resources at a fixed rate
 
