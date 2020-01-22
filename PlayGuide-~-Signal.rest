@@ -28,7 +28,7 @@ Transmitters will use more EC during transmission, since they have to power thei
 
 Extending antennas
 ------------------
-Deployable Antennas need to be extended to work. This can be used by the player to configure what antennas are used for transmission, at any time. Extending and retracting antennas is possible even when the vessel is not controllable.
+Deployable Antennas need to be extended to work. This can be used by the player to configure what antennas are used for transmission, at any time. Note that retracting your last antenna will possibly result in loss of control of that vessel.
 
 Control loss
 ------------
