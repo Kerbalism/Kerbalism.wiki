@@ -64,13 +64,14 @@ Warranty void if used in any way.
 
 A: We discontinued support for RemoteTech. It still has support code in Kerbalism, and it works to a degree, but you will get a warning message if you have RemoteTech installed.
 
-The main reason for this is that none of the active contributors had been using RT for a while, so it is not being looked after. On top of that, the folks at RealismOverhaul have two different alternatives to RT that work well with Kerbalism. Since there are issues regarding RT but noone will be working on resolving those, we let players know up front that they're using something that might not work very well instead of letting them find out later in the game, when it may be too late.
+The main reason for this is that none of the active contributors had been using RT for a while, so it is not being looked after. On top of that, the folks at RealismOverhaul have RealAntennas as an alternative to RT, which works well with Kerbalism. There are issues regarding RT but noone will be working on resolving those, so we let players know up front that they're using something that might not work very well. It is better to letting them know beforehand instead of having them find out the hard way, late in their career game.
 
 If you still want to use RemoteTech and want to disable the warning, add the following line to the `Settings.cfg` file in your Kerbalism folder:
 
 ```
 ModsWarning = none
 ```
+
 
 ## Q: The warnings about incoming solar storms prevent me from time warping all the time. How can I turn them off?
 
@@ -89,5 +90,6 @@ A: Try these:
 At 100% (I think? might be lower), a random bad thing happens, then stress goes back 
 down a good chunk and starts ticking up again. Reported examples of random bad things: 
 
-* accidentally dumping all water on the craft 
-* the deletion of the science data. 
+* accidentally dumping parts of a random resource (water, food, oxygen)
+* the deletion of the science data
+* the destruction of a part in a rage
