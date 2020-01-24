@@ -140,3 +140,14 @@ Valid situation keyword :
 - `Flying` : valid when in atmosphere, uses the FlyingHigh science value. Incompatible with FlyingLow/FlyingHigh.
 - `Space` : valid when in space, uses the InSpaceLow science value. Incompatible with InSpaceLow/InSpaceHigh.
 - `BodyGlobal` : always valid, uses the InSpaceLow science value. Incompatible with all other situations.
+
+#### Special experiment : resource survey 
+
+Use this definition to have the experiment completion and data retrieval unlock the body resource map (identical to what the stock M700 orbital scanner does) :
+```
+KERBALISM_EXPERIMENT
+{
+  UnlockResourceSurvey = true
+  Situation = BodyGlobal
+}
+```
