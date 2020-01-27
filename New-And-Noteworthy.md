@@ -1,11 +1,10 @@
 # Kerbalism 3.3
 
 * Science experiments in sandbox mode
-* Fixed a savegame loading crash
-* Better handling of fatal errors: show a message to the user instead of hard crashing without a hint
+* Fixed loading crashes, better handling of fatal errors (will display a message if something is bad)
 * Some UI tweaks (compacted module infos, more tooltips in automation, habitat volume in part info and others)
-* Tinygrox took on the herculanean task of localizing all of Kerbalism, which means that now a lot of strings can be localized that previously were not. Chinese localization included. 
-* Harvester automation fixed by asazernik
+* **Kerbalism knows chinese!** Tinygrox took on the herculanean task of localizing _all_ of Kerbalism, including parts of the user interface that previously were not localized. English and chinese localizations are complete, all others (german, spanish, russian, portugese) can be extended at any time. Contributions welcome!
+* Bugfixes: Harvester automation (asazernik), drill parts with restock installed (eberkain), and antenna automation
 * Updated support for: Beyond Home (radiation models), BDB (science configuration), RealAntennas, ROSolar, stock antenna configurations, Near Future Exploration (reflectors), US2 (rtg), SSPX (rotating gravity ring counterweights), ReStockPlus (the new nuclear engine now emits radiation)
 * [API updates](https://github.com/Kerbalism/Kerbalism/wiki/TechGuide-~-C%23-API) and exensions (in preparation for RPR compatibility, and part modules that need to produce/consume vessel resources)
 * Improved data transmitter module info, now includes effective data rates and EC consumption
