@@ -1,3 +1,7 @@
+# Kerbalism 3.4
+
+* Fixed a game crashing bug happening when the M700 scanner was configured with the GRAVMAX experiment.
+
 # Kerbalism 3.3
 
 * Science experiments in sandbox mode
