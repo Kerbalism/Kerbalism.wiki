@@ -197,9 +197,22 @@ Night-time imaging should probably be considered a separate experiment from the 
 
 #### Exotic systems (TRANSIT, 北斗一号)
 
+### TRANSIT
+
+See https://www.ion.org/museum/files/TransitBooklet.pdf.
+> A usable satellite pass will be above the horizon between 10 and 18 minutes, which determines the number of Doppler counts acquired. Typically 20 to 40 counts will be collected by modern equipment.
+
+The requirement is roughly "At latitudes lower than φ (or perhaps within some geographic region), within any Δt period (max time between fixes), be able to see a satellite for at least δt (pass duration), and during that time its radial velocity should change by Δv".
+There is a complication induced by the requirement of known altitude for positioning: passes at higher elevations will lead to a higher position error from the same error in altitude, so there is some sort of DOP thingy going on here. TODO(egg): derive a formula for that.
+
 #### Systems based on timing and ranging
 
 https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation)
+
+https://gssc.esa.int/navipedia/index.php/Positioning_Error
+HPDOP, VPDOP can be used to estimate the horizontal and vertical position error from the pseudorange error, where G is the matrix from https://gssc.esa.int/navipedia/index.php/Code_Based_Positioning_(SPS) (or equivalently the matrix A from the Wikipedia article).
+
+TODO(egg): I am not sure how to compute reasonable pseudorange errors; we should probably add several contributions together, and reduce some under some conditions; e.g., if the satellite broadcasts in two frequencies, the ionospheric error vanishes; in the presence of WAD SBAS, it should be somewhat reduced. See https://gssc.esa.int/navipedia/index.php/Ionospheric_Delay, https://gssc.esa.int/navipedia/index.php/SBAS_Fundamentals.
 
 TODO(egg): Note in particular the difference in stationkeeping strategies between GPS, whose orbits are heavily perturbed by resonances with the geopotential, and whose planes are not kept (variation in Ω by a couple of degrees within satellites that are nominally part of the same plane, irregular spacing along-plane), and the more tightly-controlled ГЛОНАСС and Galileo (which have longer recurrence cycles). This makes it clear that a contract ought not require closely adhering to specific orbits (lest the real GPS fail such a contract). 
 
