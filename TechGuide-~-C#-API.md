@@ -6,7 +6,31 @@ The goal is to add Kerbalism compatibility without adding a dependency to Kerabl
 
 Kerbalism provides a collection of static methods to interact with it, take a look at the source for a list of available methods : https://github.com/Kerbalism/Kerbalism/blob/master/src/Kerbalism/System/API.cs
 
-This is an example of how you can import these methods to use in your plugin :  
+## Checking if kerbalism is present :
+```
+public static class KerbalismAPI
+{
+  public static bool IsInstalled { get; private set; } = false;
+
+  // You will need to call this method only once, from a KSPAddon or a KSPScenario Start() for example.
+  public static void Init()
+  {
+    AssemblyName nameObject;
+    foreach (AssemblyLoader.LoadedAssembly kspAssembly in AssemblyLoader.loadedAssemblies)
+    {
+      nameObject = new AssemblyName(kspAssembly.assembly.FullName);
+      if (nameObject.Name == "Kerbalism")
+      {
+        IsInstalled = true;
+        break;
+      }
+    }
+  }
+}
+```
+
+## Importing API methods
+This is an example of how you can import these methods to use in your plugin : 
 
 ```
 public static class KerbalismAPI
