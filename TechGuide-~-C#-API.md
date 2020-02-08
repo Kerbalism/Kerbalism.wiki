@@ -12,7 +12,8 @@ public static class KerbalismAPI
 {
   public static bool IsInstalled { get; private set; } = false;
 
-  // You will need to call this method only once, from a KSPAddon or a KSPScenario Start() for example.
+  // You will need to call this method only once,
+  // from a KSPAddon or a KSPScenario Start() for example.
   public static void Init()
   {
     AssemblyName nameObject;
