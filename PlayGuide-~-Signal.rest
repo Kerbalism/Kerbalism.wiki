@@ -14,7 +14,8 @@ Range and Rate
 
 When transmitting science, the data rate of that transmission depends on the type of antenna and on the distance. Data rates will be very low for very long distances, and reasonably high over short distances. Keep this in mind when planning missions into deep space.
 
-Combining antennae will increase the communications range, but only to a very limited extend will it increase the data rate. When using multiple antennae at the same time, their combined data rate will be the geometric mean of their individual rates.
+Combining antennae will increase the communications range the same way as stock CommNet, but will not increase the maximum data rate: instead it help prevent the loss of data rate due to distance.
+When using multiple antennae at the same time, their combined data rate will be the geometric mean of their individual data rates, so combining antennae of very different data rates will be very detrimental.
 
 What this means in practice is this: if you combine 2 or more antennae of the same type, you will increase the total communication range of the vessel and at the same time decrease the loss of data rate with distance. When you compare a vessel with one antenna with another vessel that has two antennae, they will both be able to transmit (almost) equally fast over short distances. But at long range, the vessel with 2 antennae will have an advantage.
 
