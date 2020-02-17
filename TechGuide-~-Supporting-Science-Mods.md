@@ -141,6 +141,17 @@ Valid situation keyword :
 - `Space` : valid when in space, uses the InSpaceLow science value. Incompatible with InSpaceLow/InSpaceHigh.
 - `BodyGlobal` : always valid, uses the InSpaceLow science value. Incompatible with all other situations.
 
+#### `IncludeExperiment`
+
+- Add a `IncludeExperiment` config field to the `KERBALISM_EXPERIMENT` node
+- Set it to another `EXPERIMENT_DEFINITION` `id`, multiple values allowed
+- Any science transmitted/recovered for the experiment will also be collected for every experiment defined in `IncludeExperiment`
+- This is based on science value, and processed when science is retrieved, you won't see any file / data, and the science won't appear as "in flight" points for the included experiments
+- You can chain multiple experiments : if A include B and B include C, collecting science for A will collect it for B and C
+- Recovering points for an experiment will trigger the completion event (contracts) every time the included experiment science value is reached. Ex : if C value is 2 points and A value is 10 points, doing A will potentially trigger the completion event for C 5 times (at 2/4/6/8/10 points), if you are transmitting. If you recover it, the event will only be triggered once.
+- Situation/body restrictions can be different between chained experiments.
+- Included experiments are shown in the experiment part info / experiment popup / science archive UI
+
 #### Special experiment : resource survey 
 
 Use this definition to have the experiment completion and data retrieval unlock the body resource map (identical to what the stock M700 orbital scanner does) :
