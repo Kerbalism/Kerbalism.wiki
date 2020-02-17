@@ -152,6 +152,39 @@ Valid situation keyword :
 - Situation/body restrictions can be different between chained experiments.
 - Included experiments are shown in the experiment part info / experiment popup / science archive UI
 
+Example :
+
+```
+EXPERIMENT_DEFINITION
+{
+  id = myExpLvl1
+}
+```
+
+`myExpLvl2` will also collect `myExpLvl1`:
+```
+EXPERIMENT_DEFINITION
+{
+  id = myExpLvl2
+  KERBALISM_EXPERIMENT
+  {
+    IncludeExperiment = myExpLvl1
+  }
+}
+```
+
+`myExpLvl3` will also collect `myExpLvl1` and `myExpLvl2`:
+```
+EXPERIMENT_DEFINITION
+{
+  id = myExpLvl3
+  KERBALISM_EXPERIMENT
+  {
+    IncludeExperiment = myExpLvl2
+  }
+}
+```
+
 #### Special experiment : resource survey 
 
 Use this definition to have the experiment completion and data retrieval unlock the body resource map (identical to what the stock M700 orbital scanner does) :
