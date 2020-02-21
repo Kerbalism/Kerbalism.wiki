@@ -121,15 +121,15 @@ When using multiple virtual biomes that may be available at the same time, the p
 Note that virtual biomes subjects can cause incompatibilities with the contract system (especially dynamically generated Contract Configurator contracts), you may get contracts that are not doable.
 
 Multiple lines allowed, format is `VirtualBiome = VirtualBiomeKeyword`. Valid keywords are :
-- NoBiome : create a "biome-agostic" situation available when no virtual biome is available.
-- NorthernHemisphere : available when on/over the body north hemisphere. Lowest priority. Implemented DMOS contracts compatibility.
-- SouthernHemisphere : available when on/over the body south hemisphere. Lowest priority. Implemented DMOS contracts compatibility.
+- `NoBiome` : create a "biome-agostic" situation available when no virtual biome is available.
+- `NorthernHemisphere` : available when over the body north hemisphere. Lowest priority. Implemented for DMOS contracts compatibility.
+- `SouthernHemisphere` : available when over the body south hemisphere. Lowest priority. Implemented for DMOS contracts compatibility.
 - Storm : available during a solar storm. High priority.
-- InnerBelt : available when inside the body inner radiation belt
-- OuterBelt : available when inside the body outer radiation belt
-- Magnetosphere : available when inside the body magnetosphere. Lower priority than the belt biomes.
-- Interstellar : available when in a sun SOI and outside the heliopause
-- Reentry : available when descending rapidly in atmosphere over mach 5 while apoapsis is outside the atmosphere. 
+- `InnerBelt` : available when inside the body inner radiation belt
+- `OuterBelt` : available when inside the body outer radiation belt
+- `Magnetosphere` : available when inside the body magnetosphere. Lower priority than the belt biomes.
+- `Interstellar` : available when in a sun SOI and outside the heliopause
+- `Reentry` : available when descending rapidly in atmosphere over mach 5 while apoapsis is outside the atmosphere. 
 
 #### `Situation`
 Situation values will create-or-replace the stock situationMask/biomeMask values.
