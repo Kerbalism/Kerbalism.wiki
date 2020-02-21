@@ -124,7 +124,7 @@ Multiple lines allowed, format is `VirtualBiome = VirtualBiomeKeyword`. Valid ke
 - `NoBiome` : create a "biome-agostic" situation available when no virtual biome is available.
 - `NorthernHemisphere` : available when over the body north hemisphere. Lowest priority. Implemented for DMOS contracts compatibility.
 - `SouthernHemisphere` : available when over the body south hemisphere. Lowest priority. Implemented for DMOS contracts compatibility.
-- Storm : available during a solar storm. High priority.
+- `Storm` : available during a solar storm. High priority.
 - `InnerBelt` : available when inside the body inner radiation belt
 - `OuterBelt` : available when inside the body outer radiation belt
 - `Magnetosphere` : available when inside the body magnetosphere. Lower priority than the belt biomes.
