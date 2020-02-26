@@ -114,6 +114,7 @@ If you encounter an issue with a mod, please let us know on the [official Discor
 | Kopernicus              | ?        | Supported        | Code support for multi-star / reparented sun planet packs. SolarPanelFixer module has support for star selection/tracking, Kopernicus own module must be removed. |
 | Texture Unlimited       | ?        | Supported        | Plugin is compatible. Config tweaks to kerbalism parts                                                                                                            |
 | Tweakscale              | ?        | Supported        | Plugin is compatible. Config tweaks for habitat surface/volume scaling, other things may not be balanced.                                                         |
+| UbioWelding             | ?        | **Incompatible** | Changes and reloads the part database at runtime, which could lead to part modules (hard drives, process controllers) not being initialized properly.                                                         |
 
 ## Planet packs
 |  Mod                            | Version  | Compatibility | Notes                 |
