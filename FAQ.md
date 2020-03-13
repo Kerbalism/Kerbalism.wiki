@@ -8,7 +8,7 @@ A: The current release version of ResearchBodies includes a broken configuration
 
 A: RemoteTech is no longer officially supported. Please see near the end of this FAQ.
 
-## Q: How to disable timewarp-stopping notifications
+## Q: How to disable timewarp stopping notifications
 
 A: In the Kerbalism vessel UI, go to the "cfg" tab to disable notifications for a specific vessel.
 
