@@ -8,6 +8,12 @@ A: The current release version of ResearchBodies includes a broken configuration
 
 A: RemoteTech is no longer officially supported. Please see near the end of this FAQ.
 
+## Q: How to disable timewarp-stopping notifications
+
+A: In the Kerbalism vessel UI, go to the "cfg" tab to disable notifications for a specific vessel.
+
+You can also disable a specific notification globally for all new vessels from the Kerbalism section in KSP difficulty settings.
+
 ## Q: I get a warning about another mod whenever I start the game.
 
 A: Kerbalism changes some fundamental things in KSP. There are some mods that cannot coexist with Kerbalism because they offer similar features, or something quite similar. Obviously this list includes other life support mods, but also mods that deal with resource production and consumption, especially on unloaded vessels in the background. 
