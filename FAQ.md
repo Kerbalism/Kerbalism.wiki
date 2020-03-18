@@ -1,16 +1,16 @@
 # Frequently Asked Questions
 
-## Q: I get a warning about ResearchBodies whenever I start the game.
+## Q: I get a warning about ResearchBodies.
 
 A: The current release version of ResearchBodies includes a broken configuration file that leads to very high EC consumption. See below.
 
-## Q: I get a warning about RemoteTech whenever I start the game.
+## Q: I get a warning about RemoteTech.
 
 A: RemoteTech is no longer officially supported. Please see near the end of this FAQ.
 
-## Q: How to disable timewarp stopping notifications
+## Q: I get a warning about BackgroundResources.
 
-A: In the Kerbalism vessel UI, go to the "cfg" tab to disable notifications for a specific vessel.
+A: This plugin is packaged alongside some JPLRepo mods : DeepFreeze and TAC-LS. DeepFreeze is compatible and supported by Kerbalism, but you need to delete the `GameData\REPOSoftTech\BackgroundResources` folder to use it with Kerbalism.
 
 You can also disable a specific notification globally for all new vessels from the Kerbalism section in KSP difficulty settings.
 
@@ -19,6 +19,10 @@ You can also disable a specific notification globally for all new vessels from t
 A: Kerbalism changes some fundamental things in KSP. There are some mods that cannot coexist with Kerbalism because they offer similar features, or something quite similar. Obviously this list includes other life support mods, but also mods that deal with resource production and consumption, especially on unloaded vessels in the background. 
 
 Unfortunately there is nothing much that the authors of other mods can do about that, so please don't request any updates from them. Further details are in [Mod Support](https://github.com/Kerbalism/Kerbalism/wiki/Home-~-Mod-Support).
+
+## Q: How to disable timewarp stopping notifications
+
+A: In the Kerbalism vessel UI, go to the "cfg" tab to disable notifications for a specific vessel.
 
 ## Q: My probes use 12 EC/s for comms and die within seconds!
 
