@@ -42,9 +42,9 @@ ModsWarning = none
 
 A: Samples are physical things, you need a Kerbal to transfer them between parts (EVA or crew on board). However, there is a difficulty setting to _Always allow sample transfers_ even on uncrewed vessels.
 
-## Q: How about support for [x] Science! and others?
+## Q: How about support for [x]Science! and others?
 
-A: Can't be done, sorry. Kerbalism replaces (almost) all of the science part modules with its own when the Kerbalism science feature is turned on (you can turn it off, see below), which means that those mods cannot function properly. However, some of the functionality of those mods is already implemented in Kerbalism, like automatic triggering of science instruments.
+A: Most of the features those mods provide are implemented in Kerbalism, like automatic triggering of science instruments and information about what science subjects are available in the game. Supporting those mods can't be done as the Kerbalism science system differ too much from stock.
 
 ## Q: How can I turn off Kerbalism's science system? (or Failures or Radiation)
 
