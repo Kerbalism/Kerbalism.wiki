@@ -29,8 +29,6 @@ If you're going with fuel cells (recommended), attach a H2+O2 (Hydrogen+Oxygen) 
 
 While a H2+O2 fuel cell is running, it also produces some water. Kerbalism won't run any process if the output of that process cannot be stored or dumped, so set your fuel cell to dump the water that cannot be stored. You can do that in flight, so don't panic if you forgot to do that in the VAB. Excess water won't be a problem later since your crew will be drinking it.
 
-Other than that, you can build your vessel just like you did without Kerbalism. However, do not add any shielding to your command pod. You won't need it for Mun as the trip there is very short, and a fully shielded pod has its own issues. For instance, it won't float on water.
-
 Launch window
 -------------
 
