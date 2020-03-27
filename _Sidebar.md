@@ -15,14 +15,14 @@
 
 <details><summary><b>Play guide</b></summary><br/>
 
-* [Tutorial : Going to the Mun](PlayGuide-~-Basic-Tutorial)
-* [Tutorial : Doing science](PlayGuide-~-Science-Tutorial)
-* [User interface (GUI)](PlayGuide-~-GUI)
-* [Life support](PlayGuide-~-Life-Support)
-* [Habitat](PlayGuide-~-Habitat)
-* [Environment & radiation](PlayGuide-~-Environment)
-* [Processes and resources](PlayGuide-~-Resources)
-* [Science](PlayGuide-~-Science)
+[Tutorial : Going to the Mun](PlayGuide-~-Basic-Tutorial)<br/>
+[Tutorial : Doing science](PlayGuide-~-Science-Tutorial)<br/>
+[User interface (GUI)](PlayGuide-~-GUI)<br/>
+[Life support](PlayGuide-~-Life-Support)<br/>
+[Habitat](PlayGuide-~-Habitat)<br/>
+[Environment & radiation](PlayGuide-~-Environment)<br/>
+* [Processes and resources](PlayGuide-~-Resources)<br/>
+* [Science](PlayGuide-~-Science)<br/>
 * [Signal](PlayGuide-~-Signal)
 * [Reliability](PlayGuide-~-Reliability)
 * [Automation](PlayGuide-~-Automation)
