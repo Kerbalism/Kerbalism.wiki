@@ -4,14 +4,14 @@
 [New And Noteworthy]: https://github.com/Kerbalism/Kerbalism/wiki/New-And-Noteworthy
 [Readme]: https://github.com/Kerbalism/Kerbalism/blob/master/README.md
 
-* [Home](Home)
-* **[FAQ]**
-* [New And Noteworthy]
-* [Changelog]
-* [Contributing]
-* [About](Home-~-About)
-* [Readme]
-* [Mod compatibility](Home-~-Mod-Support)
+[Home](Home)
+**[FAQ]**
+[New And Noteworthy]
+[Changelog]
+[Contributing]
+[About](Home-~-About)
+[Readme]
+[Mod compatibility](Home-~-Mod-Support)
 
 <details><summary><b>Play guide</b></summary><br/>
 
