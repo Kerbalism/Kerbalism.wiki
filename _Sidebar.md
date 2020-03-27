@@ -38,8 +38,8 @@
 [Radiation](TechGuide-~-Radiation)<br/>
 [Supporting Science Mods](TechGuide-~-Supporting-Science-Mods)<br/>
 [C# API](TechGuide-~-C%23-API)<br/>
-PartModules
-•[Crew Specifications](Tech-Guide-~-Crew-Specifications)<br/>
+**PartModules:**<br/>
+• [Crew Specifications](Tech-Guide-~-Crew-Specifications)<br/>
 • [Comfort](TechGuide-~-PartModules-~-Comfort)<br/>
 • [Configure](TechGuide-~-PartModules-~-Configure)<br/>
 • [Emitter](TechGuide-~-PartModules-~-Emitter)<br/>
