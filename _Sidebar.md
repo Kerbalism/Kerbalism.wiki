@@ -6,16 +6,11 @@
 
 [Home](Home)<br/>
 **[FAQ]**<br/>
-[New And Noteworthy]
-
-[Changelog]
-
-[Contributing]
-
-[About](Home-~-About)
-
-[Readme]
-
+[New And Noteworthy]<br/>
+[Changelog]<br/>
+[Contributing]<br/>
+[About](Home-~-About)<br/>
+[Readme]<br/>
 [Mod compatibility](Home-~-Mod-Support)
 
 <details><summary><b>Play guide</b></summary><br/>
