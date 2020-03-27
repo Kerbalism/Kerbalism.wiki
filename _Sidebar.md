@@ -4,10 +4,8 @@
 [New And Noteworthy]: https://github.com/Kerbalism/Kerbalism/wiki/New-And-Noteworthy
 [Readme]: https://github.com/Kerbalism/Kerbalism/blob/master/README.md
 
-[Home](Home)
-
-**[FAQ]**
-
+[Home](Home)<br/>
+**[FAQ]**<br/>
 [New And Noteworthy]
 
 [Changelog]
