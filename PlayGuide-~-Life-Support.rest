@@ -12,6 +12,18 @@ Kerbals need a constant supply of basic resources, Food, Water and Oxygen otherw
 | Breathing | Oxygen  | WasteAtmosphere | 0.05287           | 37.5          |
 +-----------+---------+-----------------+-------------------+---------------+
 
+**In Real Solar System (23 h 56 m 4 s)** 
+
++-----------+---------+-----------------+-------------------+---------------+
+| RULE      | CONSUME | PRODUCE         | MASS PER-DAY (Kg) | UNITS PER-DAY |
++===========+=========+=================+===================+===============+
+| Eating    | Food    | Waste           | 0.29489           | 1.05          |
++-----------+---------+-----------------+-------------------+---------------+
+| Drinking  | Water   | WasteWater      | 0.55              | 0.55          |
++-----------+---------+-----------------+-------------------+---------------+
+| Breathing | Oxygen  | WasteAtmosphere | 1.26542           | 148.32        |
++-----------+---------+-----------------+-------------------+---------------+
+
 Individual consumption may vary.
 
 Psychological needs
