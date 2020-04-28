@@ -21,7 +21,7 @@ Kerbals need a constant supply of basic resources, Food, Water and Oxygen otherw
 +-----------+---------+-----------------+-------------------+---------------+
 | Drinking  | Water   | WasteWater      | 0.55              | 0.55          |
 +-----------+---------+-----------------+-------------------+---------------+
-| Breathing | Oxygen  | WasteAtmosphere | 1.26542           | 149           |
+| Breathing | Oxygen  | WasteAtmosphere | 1.26542           | 148.53        |
 +-----------+---------+-----------------+-------------------+---------------+
 
 Individual consumption may vary.
