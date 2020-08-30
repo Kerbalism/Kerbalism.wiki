@@ -17,3 +17,10 @@ Supported experiments
 ---------------------
 The Science system supports stock experiments and other experiments that use the Science Dialog. Stock experiments get some tweaks, the data is transmissible completely or not at all, situation and biome combinations have been altered, the need to repeat the same experiment in a situation multiple times has been removed and the science credits returned have been rebalanced.
 
+Kerbalism Experiments
+---------------------
+In Stock, almost all of the experiments you perform are focussed on what's external - soil samples, mystery goo observations, material studies, (post-1.10.1) magnetospheric measurement etc. However, the history of Crewed Space Flight has focused on the opposite. The second crewed flight in history, Vostok 2, focused on space adaptation. Gherman Titov tried to eat in space. He failed and set a new record. He was the first person to vomit in space. The act led to the discovery of, [Space Adaptation Syndrome](https://en.wikipedia.org/wiki/Space_adaptation_syndrome). They monitored his sleep, ocular changes etc. NASA performed similar experiments on Alan Shepard, Gus Grissom, and John Glenn. Every astronaut is a walking, medical case study. Some more dramatic than others.
+
+Kerbalism replicates this aspect of spaceflight for your crews. It gives your space stations, bases, and deep-space missions a purpose beyond collecting rocks and goo, as interesting those might be. The experiments are designed to last for long durations and have exacting requirements, giving different crews, different tasks as they venture outwards into the Kerbol system.
+
+Experiments are unlocked as you progress through the tech-tree. They can be logically grouped in terms of situations, i.e. orbital, landed, underwater etc,
