@@ -24,36 +24,36 @@ Kerbalism replicates this aspect of spaceflight for your crews. It gives your sp
 
 Experiments are unlocked as you progress through the tech-tree. They can be logically grouped in terms of situations, i.e. orbital, landed, underwater etc,
 
-### CLAM
+### C.L.A.M.
 _Closed Lifesupport Assessed Measurements_
 
 Apparently some Kerbals would prefer physical pressure to the psychological one.
 
-### FLIGHT
+### F.L.I.G.H.T.
 _Floating Lightly In Gravity while Holding Tightly_
 
-### FLOAT
+### F.L.O.A.T.
 _Focused Lazing on Orbital Analytic Testing_
 
 Long duration studies of sleeping, eating and watching the sunrises in microgravity.
 
-### HERRING
+### H.E.R.R.I.N.G.
 _Heliosphere Environment Resilience and Recuperation Intentional Naturalising Growth_
 
 Study on Kerbal physiological changes whilst in inter-planetary space.
 
-### LEAVE
+### L.E.A.V.E.
 _Long Experiment Affecting Volume Exposure_
 
 Ultra-long duration study on the effects of trapping Kerbals in a canned environment.
 
-### STAKE
+### S.T.A.K.E.
 _Situational Testing Advancing Kerbin Equality_
 
-### SHAKE
+### S.H.A.K.E.
 _Surface Hydrated Analysis of Kinetic Exposition_
 
 Kerbal Engineers testing if seismic activity could be used for shaking drinks.
 
-### WRECK
+### W.R.E.C.K.
 _Water Reconnaissance Experiment Comparing to Kerbin_
