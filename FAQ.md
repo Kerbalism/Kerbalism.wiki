@@ -2,7 +2,7 @@
 
 ## Q: I get a warning about ResearchBodies.
 
-A: The current release version of ResearchBodies includes a broken configuration file that leads to very high EC consumption. See below.
+A: The current release version of ResearchBodies includes a broken configuration file that leads to very high EC consumption. See [here](#q-my-probes-use-12-ecs-for-comms-and-die-within-seconds).
 
 ## Q: I get a warning about RemoteTech.
 
