@@ -6,7 +6,7 @@ A: The current release version of ResearchBodies includes a broken configuration
 
 ## Q: I get a warning about RemoteTech.
 
-A: RemoteTech is no longer officially supported. Please see near the end of this FAQ.
+A: RemoteTech is no longer officially supported. Please see [near the end of this FAQ](#q-why-dont-you-support-remotetech-any-more).
 
 ## Q: I get a warning about BackgroundResources.
 
