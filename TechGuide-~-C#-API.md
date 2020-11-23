@@ -90,7 +90,7 @@ Part modules that generate resources will possibly inhibit time warping at high 
 
 If you need to be dynamic with resource consumption, like using resources at rates that depend on a setting in your part module, you will need to write a bit of code.
 
-## Resource simulation stability considerations
+## Resource simulation limitations and stability considerations
 The Kerbalism resource simulation **doesn't work like the stock system**. Every production/consumption call is deferred and processed vessel-wide at the end of the frame, contrary to the stock simulation that process each request immediately. The main implication is that you can't know if a resource request will be satisfied or not. 
 
 Also, if you are using the following pattern : 
