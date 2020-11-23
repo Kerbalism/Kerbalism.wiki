@@ -86,9 +86,22 @@ In many cases, it is not necessary to write any code to make mods Kerbalism awar
 
 Part modules that generate resources will possibly inhibit time warping at high speeds - unless the resource is generated using the kerbalism resource system. The reason is that KSP handles resources poorly at high time warp, and with a little bit of bad luck this could quickly result in unexpected (and unwarranted) death of kerbals. This is why we implemented a separate resource system that works for time warp - and, most importantly, works on unloaded vessels, too.
 
-## consuming resources at dynamic rates
+## Consuming resources at dynamic rates
 
 If you need to be dynamic with resource consumption, like using resources at rates that depend on a setting in your part module, you will need to write a bit of code.
+
+## Resource simulation stability considerations
+The Kerbalism resource simulation **doesn't work like the stock system**. Every production/consumption call is deferred and processed vessel-wide at the end of the frame, contrary to the stock simulation that process each request immediately. The main implication is that you can't know if a resource request will be satisfied or not. 
+
+Also, if you are using the following pattern : 
+```
+if (resourceAmount > 0.0)
+{
+  ConsumeResource();
+  DoThings();
+}
+```
+Aside from not working correctly at high timewarp rates (independently of using it with the stock or Kerbalism simulation), that pattern will destabilize the whole simulation when the resource is input-starved.
 
 ## Planner support
 
