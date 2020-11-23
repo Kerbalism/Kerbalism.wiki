@@ -1,5 +1,9 @@
 **This page is for coders who wish to make their PartModule or mod compatible with Kerbalism.**
 
+# Kerbalism 4 note
+
+We are currently doing a deep rewrite of many of the core features of Kerbalism (see [project page](https://github.com/Kerbalism/Kerbalism/projects)). We have no ETA for a release and the project goals are a moving target, but be aware that it is very likely that the current API will entirely depreciated.
+
 # General API
 
 The goal is to add Kerbalism compatibility without adding a dependency to Kerablism itself. So a mod will be able to run without Kerbalism installed, but will also work properly when it is there.
