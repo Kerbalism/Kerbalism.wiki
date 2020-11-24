@@ -78,6 +78,22 @@ public static class KerbalismAPI
 
 # PartModule Resource system API
 
+## Limitations and stability considerations
+
+The Kerbalism resource simulation **doesn't work like the stock system**. Every production/consumption call is deferred and processed vessel-wide at the end of the frame, unlike the stock simulation executing each request immediately. There are a few implications :
+- The stock `double RequestResource(string name, double request)` method has no equivalent in Kerbalism, in the sense that you **cannot** know the returned effective consumption / production. Kerbalism has internal systems for those use cases, but they aren't exposed through the API.
+- All consumption / production is vessel-wide using a similar behavior as the stock `ALL_VESSEL_BALANCED` flow mode, but the stock flow modes / priorities / restrictions are entirely ignored. Only the part local `FlowState` is honored.
+
+Also, if you are using the following pattern : 
+```
+if (resourceAmount > 0.0)
+{
+  ConsumeResource();
+  DoThings();
+}
+```
+Aside from not working correctly at high timewarp rates (independently of using it with the stock or Kerbalism simulation), that pattern will destabilize the whole simulation when the resource is input-starved.
+
 ## Consuming resources at a fixed rate
 
 In many cases, it is not necessary to write any code to make mods Kerbalism aware, a lot of it can be done with configuration files. For instance, consuming resources at a constant rate, or at a rate depending on an [environment condition Kerbalism knows about](TechGuide-~-Profile), can be done by writing a ModuleManager config file that adds a [ProcessController](TechGuide-~-PartModules-~-ProcessController) part module to the part.
@@ -89,19 +105,6 @@ Part modules that generate resources will possibly inhibit time warping at high 
 ## Consuming resources at dynamic rates
 
 If you need to be dynamic with resource consumption, like using resources at rates that depend on a setting in your part module, you will need to write a bit of code.
-
-## Resource simulation limitations and stability considerations
-The Kerbalism resource simulation **doesn't work like the stock system**. Every production/consumption call is deferred and processed vessel-wide at the end of the frame, contrary to the stock simulation that process each request immediately. The main implication is that you can't know if a resource request will be satisfied or not. 
-
-Also, if you are using the following pattern : 
-```
-if (resourceAmount > 0.0)
-{
-  ConsumeResource();
-  DoThings();
-}
-```
-Aside from not working correctly at high timewarp rates (independently of using it with the stock or Kerbalism simulation), that pattern will destabilize the whole simulation when the resource is input-starved.
 
 ## Planner support
 
