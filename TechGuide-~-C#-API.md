@@ -82,7 +82,7 @@ public static class KerbalismAPI
 
 The Kerbalism resource simulation **doesn't work like the stock system**. Every production/consumption call is deferred and processed vessel-wide at the end of the frame, unlike the stock simulation executing each request immediately. There are a few implications :
 - The stock `double RequestResource(string name, double request)` method has no equivalent in Kerbalism, in the sense that you **cannot** know the returned effective consumption / production. Kerbalism has internal systems for those use cases, but they aren't exposed through the API.
-- All consumption / production is vessel-wide using a similar behavior as the stock `ALL_VESSEL_BALANCED` flow mode, but the stock flow modes / priorities / restrictions are entirely ignored. Only the part local `FlowState` is honored.
+- All consumption / production is vessel-wide using a similar behavior as the stock `ALL_VESSEL_BALANCED` flow mode, but the stock flow modes / priorities / crossfeed restrictions are entirely ignored. Only the part local `FlowState` is honored.
 
 Also, if you are using the following pattern : 
 ```
