@@ -110,7 +110,7 @@ If you encounter an issue with a mod, please let us know on the [official Discor
 | ----------------------- | -------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | B9 Part Switch          | Jul 2018 | Supported        | Plugin is compatible. Kerbalism containers will use it if present                                                                                                 |
 | Community Category Kit  | Apr 2019 | Supported        | Plugin is compatible. Kerbalism category added if present                                                                                                         |
-| Connected Living Space  | Nov 2018 | **Incompatible** | Plugin was compatible, but probably broken in latest Kerbalism/KSP versions                                                                                       |
+| Connected Living Space  | Nov 2018 | **Unsupported** | Plugin was compatible, but support is reportedly broken in latest Kerbalism/KSP versions                                                                                       |
 | ConfigurableContainers  | Jul 2018 | Supported        | Plugin is compatible. Tank definitions for Kerbalism resources are provided                                                                                       |
 | ContractConfigurator    | Nov 2018 | Supported        | Small config tweak so Laboratory are recognized. Some Kerbalism events are exposed to the CC API and can be used in contract definitions.                         |
 | CryoTanks               | Feb 2019 | Supported        | Code support for boiloff in the backgound. Config patches to use processes in place of the stock converters                                                       |
@@ -118,9 +118,9 @@ If you encounter an issue with a mod, please let us know on the [official Discor
 | GPOSpeedFuelPump        | 1.8.14   | Supported        | Plugin is compatible. Speed pumps added to Kerbalism containers                                                                                                   |
 | Kopernicus              | ?        | Supported        | Code support for multi-star / reparented sun planet packs. SolarPanelFixer module has support for star selection/tracking, Kopernicus own module must be removed. |
 | Kerbal Space Transport System| May 2020 | **Incompatible**| Compatibility would require a lot of special handling to handle KSTS creation of unloaded vessels, probably won't ever happen |
-| ResearchBodies          | ?        | **Needs Fix**    | Plugin is compatible, but comes with a broken config file. See the FAQ about ResearchBodies.                                                                                                            |
+| ResearchBodies          | 1.12     | Supported   |                                                                                                          |
 | Texture Unlimited       | ?        | Supported        | Plugin is compatible. Config tweaks to kerbalism parts                                                                                                            |
-| Tweakscale              | ?        | Supported        | Plugin is compatible. Config tweaks for habitat surface/volume scaling, other things may not be balanced.                                                         |
+| Tweakscale              | ?        | **[Known issues](https://github.com/Kerbalism/Kerbalism/issues/709)** | Plugin is compatible, but scaling parts handled by Kerbalism won't work as expected (habitats, stock converters, harvesters...) |
 | UbioWelding             | ?        | **Incompatible** | Changes and reloads the part database at runtime, which could lead to part modules (hard drives, process controllers) not being initialized properly.                                                         |
 
 ## Planet packs
