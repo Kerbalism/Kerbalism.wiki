@@ -1,9 +1,5 @@
 # Frequently Asked Questions
 
-## Q: I get a warning about ResearchBodies.
-
-A: The current release version of ResearchBodies includes a broken configuration file that leads to very high EC consumption. See [here](#q-my-probes-use-12-ecs-for-comms-and-die-within-seconds).
-
 ## Q: I get a warning about RemoteTech.
 
 A: RemoteTech is no longer officially supported. Please see [near the end of this FAQ](#q-why-dont-you-support-remotetech-any-more).
@@ -23,20 +19,6 @@ Unfortunately there is nothing much that the authors of other mods can do about 
 ## Q: How to disable timewarp stopping notifications
 
 A: In the Kerbalism vessel UI, go to the "cfg" tab to disable notifications for a specific vessel.
-
-## Q: My probes use 12 EC/s for comms and die within seconds!
-
-A: You probably have ResearchBodies installed. **Delete this file:**
-
-`GameData/REPOSoftTech/ResearchBodies/ResearchBodiesMMRemoteTech.cfg`
-
-[See here](https://github.com/JPLRepo/ResearchBodies/issues/48) for additional info.
-
-Once you have deleted that file, you can disable this warning by adding the following line to the `Settings.cfg` file in your Kerbalism folder:
-
-```
-ModsWarning = none
-```
 
 ## Q: I can't transfer samples from one part to another, why?
 
