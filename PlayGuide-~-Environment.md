@@ -2,10 +2,10 @@ Temperature
 -----------
 Temperatures in space range from ridiculously low to extremely high. The temperature model in Kerbalism considers
 
-- [Solar radiation](https://en.wikipedia.org/wiki/Solar_irradiance) *(the energy flux coming from a star, if not occluded)*
-- [Albedo radiation](https://en.wikipedia.org/wiki/Albedo) *(the energy flux reflected from a celestial body towards a vessel)*
-- [Body radiation](https://en.wikipedia.org/wiki/Radiative_cooling) *(the radiative cooling flux from a nearby celestial body)*
-- [Cosmic background radiation](https://en.wikipedia.org/wiki/Cosmic_microwave_background)
+- [Solar irradiance](https://en.wikipedia.org/wiki/Solar_irradiance) *(the energy flux coming from a star, if not occluded)*
+- [Albedo irradiance](https://en.wikipedia.org/wiki/Albedo) *(the energy flux reflected from a celestial body towards a vessel)*
+- [Body irradiance](https://en.wikipedia.org/wiki/Radiative_cooling) *(the radiative cooling flux from a nearby celestial body)*
+- [Cosmic background irradiance](https://en.wikipedia.org/wiki/Cosmic_microwave_background)
 
 The temperature is then obtained according to the [Stefan-Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law) assuming the vessel is a perfect [black body](https://en.wikipedia.org/wiki/Black_body). Inside an atmosphere, the stock atmospheric temperature model is used instead.
 
