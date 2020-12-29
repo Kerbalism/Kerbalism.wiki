@@ -2,10 +2,10 @@ Temperature
 -----------
 Temperatures in space range from ridiculously low to extremely high. The temperature model in Kerbalism considers
 
-- [Solar radiation](https://en.wikipedia.org/wiki/Solar_irradiance) *(the energy flux coming from a star, if not occluded)*
-- [Albedo radiation](https://en.wikipedia.org/wiki/Albedo) *(the energy flux reflected from a celestial body towards a vessel)*
-- [Body radiation](https://en.wikipedia.org/wiki/Radiative_cooling) *(the radiative cooling flux from a nearby celestial body)*
-- [Cosmic background radiation](https://en.wikipedia.org/wiki/Cosmic_microwave_background)
+- [Solar irradiance](https://en.wikipedia.org/wiki/Solar_irradiance) *(the energy flux coming from a star, if not occluded)*
+- [Albedo irradiance](https://en.wikipedia.org/wiki/Albedo) *(the energy flux reflected from a celestial body towards a vessel)*
+- [Body irradiance](https://en.wikipedia.org/wiki/Radiative_cooling) *(the radiative cooling flux from a nearby celestial body)*
+- [Cosmic background irradiance](https://en.wikipedia.org/wiki/Cosmic_microwave_background)
 
 The temperature is then obtained according to the [Stefan-Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law) assuming the vessel is a perfect [black body](https://en.wikipedia.org/wiki/Black_body). Inside an atmosphere, the stock atmospheric temperature model is used instead.
 
@@ -23,7 +23,7 @@ Radiation Models can be modified, see the "Modding Kerbalism's Radiation Models"
 
 Coronal Mass Ejection (CME)
 ---------------------------
-[Coronal Mass Ejection](https://en.wikipedia.org/wiki/Coronal_mass_ejection) events are generated in a stars corona, and move toward either a planetary system or a star-orbiting vessel. A warning will be issued as soon as a relevant CME event is detected that will hit any vessel. When the CME hits a planetary system or a star-orbiting vessel, all vessels outside of a magnetopause and in direct line of sight of a Star will receive extra radiation. Vessels inside of a magnetopause will instead suffer a communications *blackout*. The effects last for some time until the situation returns to normality.
+[Coronal Mass Ejection](https://en.wikipedia.org/wiki/Coronal_mass_ejection) events are generated in a stars corona, and move toward either a planetary system or a star-orbiting vessel. A warning will be issued as soon as a relevant CME event is detected that will hit any vessel. When the CME hits, all vessels in direct line of sight of the star will receive extra radiation. Vessels inside of a magnetopause will suffer a communications *blackout*. The effects last for some time until the situation returns to normality.
 
 Frequency and intensity of CME events depends on the current level of solar activity, which again changes over time according to a solar cycle duration. So does the surface radiation emitted by the sun, if there is any. One way to avoid CME events on interplanetary trips is to plan those trips during a time with little solar activity, which goes from low to high and back in a roughly 11 year cycle.
 
