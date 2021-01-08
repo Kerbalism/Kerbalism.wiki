@@ -6,7 +6,6 @@ Go beyond the routine of orbital mechanics and experience the full set of engine
 
 **Download** from **[Github releases]** or **[CKAN]**, Requires [Module Manager] and [CommunityResourcePack] (see [Readme])
 
-
 ## All vessels, all the time
 
 Contrary to popular belief, the observable universe is not a sphere of a 3km radius centered around the active vessel. All mechanics are simulated for loaded and unloaded vessels alike, without exception. Acceptable performance was obtained by a mix of smart approximations and common sense. The performance impact on the game is by and large independent from the number of vessels.
