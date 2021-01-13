@@ -135,7 +135,7 @@ Multiple lines allowed, format is `VirtualBiome = VirtualBiomeKeyword`. Valid ke
 Situation values will create-or-replace the stock situationMask/biomeMask values.
 Multiple lines allowed, format is `Situation = SituationKeyword`, and append `@Biomes` or `@VirtualBiomes` to allow biomes or virtual biomes
 Valid situation keyword :
-- `SrfLanded`, `SrfSplashed`, `FlyingLow`, `FlyingHigh`, `InSpaceLow`, `InSpaceHigh`
+- `SrfLanded`, `SrfSplashed`, `FlyingLow`, `FlyingHigh`, `InSpaceLow`, `InSpaceHigh` : stock situations.
 - `Surface` : valid when landed or splashed, uses the SrfLanded science value. Incompatible with SrfLanded/SrfSplashed.
 - `Flying` : valid when in atmosphere, uses the FlyingHigh science value. Incompatible with FlyingLow/FlyingHigh.
 - `Space` : valid when in space, uses the InSpaceLow science value. Incompatible with InSpaceLow/InSpaceHigh.
