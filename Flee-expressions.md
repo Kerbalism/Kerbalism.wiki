@@ -16,7 +16,7 @@ The expression language is a mix of elements of C# and VB.NET. The language is s
 | If                  | Conditional               | `If(a > 100, "greater", "less")`   |
 | Cast                | Cast and conversion       | `cast(100.25, int)`                |
 | []                  | Array index               | `1 + arr[i+1]`                     |
-| .                   | Member                    | `varA.varB.function("a")`          |
+| .                   | Owner / included type member | `varA.varB.function("a")`          |
 | String literal      |                           | `"string!"`                        |
 | Char literal        |                           | `'c'`                              |
 | Boolean literal     |                           | `true AND false`                   |
