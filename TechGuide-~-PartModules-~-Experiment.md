@@ -26,11 +26,11 @@ Hooks experiments into the Kerbalism science system.
 [See here for how crew specs work](Tech-Guide-~-Crew-Specifications).
 
 ### Requirements
-They work as additional filters, and work ON TOP OF what the underlying experiment uses. If you create a Kerbalism Experiment for `seismicScan`it won't work in orbit. The underlying experiment restrictions are checked first, then the additional requirements are checked.
+They work as additional filters on top of the `EXPERIMENT_DEFINITION` situation restrictions. For example, the `seismicScan` definition doesn't allow getting results in orbit. That definition level restriction is checked first, then the per experiment partmodule requirements are checked.
 
-The restrictions are case sensitive and comma-separated, and must ALL be met for recording. `restriction = Shadow,Space,Body:Kerbin` will only record data while in space near Kerbin AND in shadow. `restriction = AltitudeMin:250000,Surface` will never record anything for plainly obvious reasons.
+The restrictions are case sensitive and comma-separated, and must ALL be met for recording. `requires = Shadow,Space,Body:Kerbin` will only record data while in space near Kerbin AND in shadow. `requires = AltitudeMin:250000,Surface` will never record anything for plainly obvious reasons.
 
-Here is a list of currently supported requirements:### 
+Here is a list of currently supported requirements:
 
 | Requirement | Description |
 |-------------|-------------|
