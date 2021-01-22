@@ -57,8 +57,8 @@ Here is a list of currently supported requirements:
 | VolumePerCrewMin, VolumePerCrewMax | min./max. habitat volume per crew member |
 | MissionControlLevelMin, MissionControlLevelMax, AdministrationLevelMin,  AdministrationLevelMax, TrackingStationLevelMin,  TrackingStationLevelMax, AstronautComplexLevelMin,  AstronautComplexLevelMax | Facility building levels |
 | MaxAsteroidDistance | max. distance to the nearest asteroid. For unloaded vessels this only works if the asteroid is set as the target. |
-| Part | name (or any of multiple names, separated by comma) of a part that has to be anywhere on the vessel |
-| Module | name of a module that is required anywhere on the vessel |
+| Part | name of a part that has to be on the vessel |
+| Module | name of a partmodule that has to be on any part on the vessel |
 | SunAngleMin, SunAngleMax | min./max. angle of sunlight on the surface of the body |
 | **The following might or might not work for unloaded vessels...** | **...please update this list when you find out** |
 | SurfaceSpeedMin, SurfaceSpeedMax | Speed above surface |
