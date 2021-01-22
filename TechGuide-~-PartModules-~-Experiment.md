@@ -61,9 +61,9 @@ Here is a list of currently supported requirements:
 | Module | name of a partmodule that has to be on any part on the vessel |
 | SunAngleMin, SunAngleMax | min./max. angle of sunlight on the surface of the body |
 | **The following might or might not work for unloaded vessels...** | **...please update this list when you find out** |
-| SurfaceSpeedMin, SurfaceSpeedMax | Speed above surface |
+| SurfaceSpeedMin, SurfaceSpeedMax | Surface speed (corrected for body rotation) |
 | VerticalSpeedMin, VerticalSpeedMax | Vertical speed |
-| SpeedMin, SpeedMax | speed |
+| SpeedMin, SpeedMax | Orbital speed |
 | DynamicPressureMin, DynamicPressureMax | current dynamic pressure |
 | StaticPressureMin, StaticPressureMax | current static pressure |
 | AtmDensityMin, AtmDensityMax | current atmospheric density |
