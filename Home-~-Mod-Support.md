@@ -119,6 +119,7 @@ If you encounter an issue with a mod, please let us know on the [official Discor
 | Kopernicus              | ?        | Supported        | Code support for multi-star / reparented sun planet packs. SolarPanelFixer module has support for star selection/tracking, Kopernicus own module must be removed. |
 | Kerbal Space Transport System| May 2020 | **Incompatible**| Compatibility would require a lot of special handling to handle KSTS creation of unloaded vessels, probably won't ever happen |
 | ResearchBodies          | 1.12     | Supported   |                                                                                                          |
+| SimpleLogistics         | 2.0.3   | **Incompatible** | Conflicts with Kerbalism resource processing / simulation|
 | Texture Unlimited       | ?        | Supported        | Plugin is compatible. Config tweaks to kerbalism parts                                                                                                            |
 | Tweakscale              | ?        | **[Known issues](https://github.com/Kerbalism/Kerbalism/issues/709)** | Plugin is compatible, but scaling parts handled by Kerbalism won't work as expected (habitats, stock converters, harvesters...) |
 | UbioWelding             | ?        | **Incompatible** | Changes and reloads the part database at runtime, which could lead to part modules (hard drives, process controllers) not being initialized properly.                                                         |
