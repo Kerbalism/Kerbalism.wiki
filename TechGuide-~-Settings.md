@@ -30,7 +30,7 @@ These settings can be used to select a profile, enable/disable features, fine-tu
 | StormMinTime            | minimum interval between storms over a system, in seconds                                   | 2160000 |
 | StormMaxTime            | maximum interval between storms over a system, in seconds                                   | 8640000 |
 | StormDuration           | how long a storm last once it hit, in seconds                                               | 21600   |
-| StormEjectionSpeed      | CME speed in m/s                                                                            | 1000000 |
+| StormEjectionSpeed      | CME speed in light speed %                                                                  | 0.33    |
 | ScienceDialog           | keep the stock science results dialog around                                                | true    |
 | AsteroidSampleMassPerMB | mass (in t) per MB (baseValue * dataScale) of asteroid sample. 0.00002 => 34 Kg in stock    | 0.00002 |
 | QualityScale            | scale applied to MTBF for high-quality components                                           | 4.0     |
