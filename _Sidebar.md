@@ -63,6 +63,4 @@
 <details><summary><b>Development</b></summary><br/>
 
 [Parts-Needed](Dev-~-Parts-Needed)<br/>
-[Satellite-Contracts](Dev-~-Satellite-Contracts)<br/>
-[Unrealistic future plans](Unrealistic-future-plans)<br/>
 </details>
