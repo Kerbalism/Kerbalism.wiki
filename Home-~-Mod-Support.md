@@ -29,7 +29,20 @@ This last solution has major drawbacks :
 2. For **loaded** vessels, the original module code will be used. This lead to an inconsistency between the loaded and unloaded vessel behavior, magnified by the **several major issues** that the stock resource processing system has. The usual in-game consequence is random Kerbal death due to life support systems not being properly fed with the resources they need, like ElectricCharge.
 3. Some mods have their own fixes for the stock limitations, or even their own background processing. That usually conflicts with Kerbalism own resource processing.
 
-To avoid all these issues and offer a **non-broken game experience**, we often use the first solution : replace stock and mods modules with our own. Depending on what the mod does, we can't always replicate all its features. 
+To avoid all these issues and offer a **non-broken game experience**, we often use the first solution : replace stock and mods modules with our own. Depending on what the mod does, we can't always replicate all its features.
+
+## Warning: changing mods during gameplay
+
+Installing, removing or updating mods in an existing save can sometimes cause configurable parts (life support, convert-o-trons, and configurable science experiments) to revert to Scrubber/Pressure Control configuration. This can affect saved vessels and also missions that are currently in flight. Plan around this when launching long missions.
+
+The only known way to "restore" the configuration of these vessels is by editing save files directly.
+
+This is a bug in KSP which can't be fixed directly in Kerbalism.
+
+More info:
+
+ * https://github.com/KSPModdingLibs/KSPCommunityFixes/issues/14
+ * https://github.com/Kerbalism/Kerbalism/issues/759#issuecomment-956513145
 
 ## Creating support configs for mods
 
