@@ -17,6 +17,8 @@ The part harvests resources, similar to the stock resource harvester (ModuleReso
 +---------------+-----------------------------------------------------------------------------+---------+
 | rate          | amount of resource to extract per-second, when abundance is above threshold |         |
 +---------------+-----------------------------------------------------------------------------+---------+
+| abundance_rate | abundance, at which extraction rate is specified                           | 0.1     |
++---------------+-----------------------------------------------------------------------------+---------+
 | ec_rate       | amount of EC consumed per-second, irregardless of abundance                 |         |
 +---------------+-----------------------------------------------------------------------------+---------+
 | drill         | the drill transform (ImpactTransform in ModuleResourceHarvester)            |         |
