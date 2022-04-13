@@ -8,9 +8,13 @@ Science results can be flagged for transmission home and they will be sent to DS
 
 ## Samples
 
-Some experiment results are not transmissible, these are considered samples and need to be recovered or analyzed in a lab. Samples are stored in slots that can be flagged for analysis, and then will be analyzed over time in a laboratory. As the analysis proceeds the sample will be slowly converted into transmissible data.
+Some experiment results are not transmissible, these are considered samples and need to be recovered or analyzed in a lab. They have mass and occupies sample storage "slots".
 
-Samples have mass. Some Experiments like the Goo Container contain just a few grams of sampling material (mystery goo) that is used up while the goo observation takes place. Once the sampling material is used up, the experiment cannot be rerun. Other experiments will collect samples from the atmosphere or the surface. A surface sample for example will collect 25kg of mass that should be accounted for when it needs to be hauled off the surface.
+Some Experiments like the Goo Container contain just a few grams of sampling material (mystery goo) that is used up while the goo observation takes place. Once the sampling material is used up, the experiment cannot be rerun. Other experiments will collect samples from the atmosphere or the surface. A surface sample for example will collect 25kg of mass that should be accounted for when it needs to be hauled off the surface.
+
+## Laboratory
+
+The laboratory in Kerbalism doesn't generate additional science like in stock KSP. Instead, it is used to analyze samples, turning them into transmissible data. This process takes time, consume EC and requires a scientist. You can select which samples should be converted by flagging them for analysis in the data manager.
 
 ## Supported experiments
 
