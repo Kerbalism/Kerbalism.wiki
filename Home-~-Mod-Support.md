@@ -45,7 +45,7 @@ If you encounter an issue with a mod, please let us know on the [official Discor
 | ProbesBeforeCrew      | ?        | Supported     |       |
 
 
-## Post Kerbin Mining Corporation / Near future, aka *Nerteaverse*
+## Post Kerbin Mining Corporation / Near Future / *Nerteaverse*
 
 Post Kerbin Mining Corporation (PKMC) is a collection of popular mods by Nertea designed to work well together. This notably include :
 - Near Future Solar (solar panels)
