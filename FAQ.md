@@ -28,12 +28,6 @@ A: Most of the features those mods provide are implemented in Kerbalism, like au
 
 A: The MK1 pod is not designed to be pressurised. Ever. Your challenge is to keep those Kerbals alive and comfortable until you unlock bigger and better Pods. 
 
-## Q: Where can I get experimental builds?
-
-A: Development builds can be downloaded from https://github.com/Kerbalism/DevBuilds/releases. They're bleeding edge, can contain save game breaking changes and are likely to contain untested and broken features.
-
-Warranty void if used in any way.
-
 ## Q: The warnings about incoming solar storms prevent me from time warping all the time. How can I turn them off?
 
 A: Kerbalism will display a warning about solar storms when the affected planetary system contains at least one vessel with the "space weather" warning turned on. If you turn that warning off for _all_ vessels within a planetary system (including _all the vessels at all moons_), the warning will no longer appear and time warp won't be stopped any more.
