@@ -1,9 +1,5 @@
 # Frequently Asked Questions
 
-## Q: I get a warning about RemoteTech.
-
-A: RemoteTech is no longer officially supported. Please see [near the end of this FAQ](#q-why-dont-you-support-remotetech-any-more).
-
 ## Q: I get a warning about BackgroundResources.
 
 A: This plugin is packaged alongside some JPLRepo mods : DeepFreeze and TAC-LS. DeepFreeze is compatible and supported by Kerbalism, but you need to delete the `GameData\REPOSoftTech\BackgroundResources` folder to use it with Kerbalism.
@@ -28,16 +24,6 @@ A: Samples are physical things, you need a Kerbal to transfer them between parts
 
 A: Most of the features those mods provide are implemented in Kerbalism, like automatic triggering of science instruments and information about what science subjects are available in the game. Supporting those mods can't be done as the Kerbalism science system differ too much from stock.
 
-## Q: How can I turn off Kerbalism's science system? (or Failures or Radiation)
-
-A: You need to edit ``GameData/KerbalismConfig/Settings.cfg`` and find the line that says ``Science = true`` - change it to ``Science = false``.
-
-Same for Radiation and failures: to disable Radiation, set ``SpaceWeather = false``, to disable Failures, set ``Reliability = false``.
-
-## Q: Can I use the Kerbalism science system without all the rest, such as life support, failures and radiation?
-
-A: There is a configuration for a science-only Kerbalism: https://github.com/Kerbalism/KerbalismScienceOnly/releases
-
 ## Q: Why is there no pressure in my MK1 pod?
 
 A: The MK1 pod is not designed to be pressurised. Ever. Your challenge is to keep those Kerbals alive and comfortable until you unlock bigger and better Pods. 
@@ -47,19 +33,6 @@ A: The MK1 pod is not designed to be pressurised. Ever. Your challenge is to kee
 A: Development builds can be downloaded from https://github.com/Kerbalism/DevBuilds/releases. They're bleeding edge, can contain save game breaking changes and are likely to contain untested and broken features.
 
 Warranty void if used in any way.
-
-## Q: Why don't you support RemoteTech any more?
-
-A: We discontinued support for RemoteTech. It still has support code in Kerbalism, and it works to a degree, but you will get a warning message if you have RemoteTech installed.
-
-The main reason for this is that none of the active contributors had been using RT for a while, so it is not being looked after. On top of that, the folks at RealismOverhaul have RealAntennas as an alternative to RT, which works well with Kerbalism. There are issues regarding RT but noone will be working on resolving those, so we let players know up front that they're using something that might not work very well. It is better to letting them know beforehand instead of having them find out the hard way, late in their career game.
-
-If you still want to use RemoteTech and want to disable the warning, add the following line to the `Settings.cfg` file in your Kerbalism folder:
-
-```
-ModsWarning = none
-```
-
 
 ## Q: The warnings about incoming solar storms prevent me from time warping all the time. How can I turn them off?
 
