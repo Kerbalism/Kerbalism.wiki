@@ -49,8 +49,7 @@ These settings can be used to select a profile, enable/disable features, fine-tu
 | TransmitterPassiveEcFactor       | how much of the configured EC rate is used while transmitter is passive                                 | 0.04    |
 | TransmitterActiveEcFactorRT      | RemoteTech, how much of the configured EC rate is used while transmitter is active, (transmitting)      | 1.0     |
 | TransmitterPassiveEcFactorRT     | RemoteTech, how much of the configured EC rate is used while transmitter is passive, (idle)             | 1.0     |
-| DampingExponentOverride          | Kerbalism will calculate a damping exponent to achieve good data communication rates (see log file,     | 0.0     |
-|                                  | search for DataRateDampingExponent). If the calculated value is not good for you, you can set your own. |         |
+| DampingExponentOverride          | Kerbalism will calculate a damping exponent to achieve good data communication rates (see log file, search for DataRateDampingExponent). If the calculated value is not good for you, you can set your own. | 0.0     |
 | LaboratoryCrewLevelBonus         | factor for laboratory rate speed gain per crew level above minimum                                      | 0.2     |
 | MaxLaborartoryBonus              | max bonus to be gained by having skilled crew on a laboratory                                           | 2.0     |
 | HarvesterCrewLevelBonus          | factor for harvester speed gain per engineer level above minimum                                        | 0.1     |
