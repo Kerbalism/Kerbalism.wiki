@@ -10,7 +10,7 @@ These settings can be used to select a profile, enable/disable features, fine-tu
 | Science                          | enable/disable science data storage, transmission and analysis                                          | false   |
 | SpaceWeather                     | enable/disable coronal mass ejections                                                                   | false   |
 | Automation                       | enable/disable controlling vessel components using scripts                                              | false   |
-| LifeSupportAtmoLoss              | amount of pod atmosphere lost on EVA                                                                    | 50      |
+| LifeSupportAtmoLoss              | amount of pod nitrogen lost on EVA (do not set below 1)                                                 | 50      |
 | LifeSupportSurvivalTemperature   | centre of survivable temperature range, in Kelvin                                                       | 295     |
 | LifeSupportSurvivalRange         | survivable range is this many degrees + or -                                                            | 5       |
 | ComfortLivingSpace               | Ideal living space per-capita in m^3                                                                    | 20.0    |
