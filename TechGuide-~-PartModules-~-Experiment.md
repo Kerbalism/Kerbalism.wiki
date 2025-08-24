@@ -42,6 +42,7 @@ Here is a list of currently supported requirements:
 | TemperatureMin, TemperatureMax | min./max. Temperature in Kelvin |
 | AltitudeMin, AltitudeMax | min./max. Altitude in Meters |
 | RadiationMin, RadiationMax | min./max. radiation in rad/h |
+| CommSpeedMin, CommSpeedMax | min./max. achieved vessel to ground station transmission rate in MB/s |
 | Shadow | vessel must not be exposed to sunlight |
 | Sunlight | vessel must be in the presence of a supreme being that radiates warmth and light upon it |
 | AtmosphereAltMin, AtmosphereAltMax | Altitude of vessel as a multiplier of atmosphere thickness. On Kerbin, AtmosphereAltMin:1 equals 70km. |
