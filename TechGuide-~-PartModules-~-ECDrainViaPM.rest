@@ -1,0 +1,13 @@
+ECDrainViaPM
+-------
+The part drains arbitrary EC only when a certain PartModule is enabled. Use a negative EC value for generation.
+
++--------------+---------------------------------------------------+--------------------------+
+| PROPERTY     | DESCRIPTION                                       | DEFAULT                  |
++==============+===================================================+==========================+
+| moduleTitle  | Name of energy source in planner.                 |targetModule.name         |
++--------------+---------------------------------------------------+--------------------------+
+| ec_rate      | EC consumption rate per-second.                   | 0.0                      |
++--------------+---------------------------------------------------+--------------------------+
+| targetModule | the PartModule to monitor.                        |                          |
++--------------+---------------------------------------------------+--------------------------+
