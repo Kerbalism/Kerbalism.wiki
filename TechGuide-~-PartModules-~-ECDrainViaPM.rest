@@ -1,6 +1,6 @@
 ECDrainViaPM
 -------
-The part drains arbitrary EC only when a certain PartModule is enabled. Use a negative EC value for generation.
+The part drains arbitrary EC only when a certain PartModule is enabled. It determines this by the targetModules PartModule.moduleIsEnabled field.  Use a negative EC value for generation.
 
 +--------------+---------------------------------------------------+--------------------------+
 | PROPERTY     | DESCRIPTION                                       | DEFAULT                  |
