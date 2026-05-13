@@ -22,9 +22,11 @@ The simulation of the latter is especially interesting and able to reproduce goo
 
 ## Habitats
 
-The habitats of vessels are modeled in terms of internal volume, external surface, and a set of dedicated pseudo
-resources. These elements are then used to calculate such things as: living space per-capita, the pressure, CO2 and humidity levels of the internal atmosphere, and radiation shielding. Individual habitats can be enabled or disabled, in the editor and in flight, to reconfigure the internal space and everything associated with it during the mission.
+The habitats of vessels are modelled in terms of internal volume, external surface, and a set of dedicated pseudo
+resources. These elements are then used to calculate such things as: living space per-capita, the pressure, CO2, and humidity[^1] levels of the internal atmosphere, and radiation shielding. Individual habitats can be enabled or disabled, in the editor and in flight, to reconfigure the internal space and everything associated with it during the mission.
 Inflatable habitats are driven directly by the part pressure.
+
+[^1]: [Humidity is gone]<https://github.com/Kerbalism/Kerbalism/wiki/New-And-Noteworthy#various-other-things> (needs confirmation)
 
 ## Life support
 
